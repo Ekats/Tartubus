@@ -1,4776 +1,4720 @@
 [
   {
-    "gtfsId": "Viro:403421",
-    "name": "Lohkva katlamaja",
-    "code": "7820306-1",
-    "lat": 58.3704161,
-    "lon": 26.7913054
-  },
-  {
-    "gtfsId": "Viro:403463",
-    "name": "Lohkva katlamaja",
-    "code": "7820310-1",
-    "lat": 58.3702907,
-    "lon": 26.7927268
-  },
-  {
-    "gtfsId": "Viro:403464",
-    "name": "Uus-Veeriku",
-    "code": "7820311-1",
-    "lat": 58.356588,
-    "lon": 26.7943089
-  },
-  {
-    "gtfsId": "Viro:407003",
-    "name": "Kvartsi",
-    "code": "7820379-1",
-    "lat": 58.3512209,
-    "lon": 26.6886289
-  },
-  {
-    "gtfsId": "Viro:407121",
-    "name": "Soojuse tee",
-    "code": "7801401-1",
-    "lat": 58.370982,
-    "lon": 26.784992
-  },
-  {
-    "gtfsId": "Viro:407122",
-    "name": "Soojuse tee",
-    "code": "7801402-1",
-    "lat": 58.371063,
-    "lon": 26.785285
-  },
-  {
-    "gtfsId": "Viro:408151",
-    "name": "Ranna",
-    "code": "7800747-1",
-    "lat": 58.3588791,
-    "lon": 26.6401484
-  },
-  {
-    "gtfsId": "Viro:411636",
-    "name": "Betooni",
-    "code": "7820024-1",
-    "lat": 58.3836082,
-    "lon": 26.6913245
-  },
-  {
-    "gtfsId": "Viro:411637",
-    "name": "Betooni",
-    "code": "7820025-1",
-    "lat": 58.3835782,
-    "lon": 26.6915908
-  },
-  {
-    "gtfsId": "Viro:411654",
-    "name": "Kasteheina",
-    "code": "7820081-1",
-    "lat": 58.3493063,
-    "lon": 26.787719
-  },
-  {
-    "gtfsId": "Viro:411792",
-    "name": "Linnamuuseum",
-    "code": "7820093-1",
-    "lat": 58.3825316,
-    "lon": 26.7280689
-  },
-  {
-    "gtfsId": "Viro:412293",
-    "name": "Lõkketule",
-    "code": "7820137-1",
-    "lat": 58.3464111,
-    "lon": 26.7835032
-  },
-  {
-    "gtfsId": "Viro:413556",
-    "name": "Annemõisa",
-    "code": "7820017-1",
-    "lat": 58.3767549,
-    "lon": 26.7779143
-  },
-  {
-    "gtfsId": "Viro:415062",
-    "name": "Ranna",
-    "code": "7800746-1",
-    "lat": 58.3593002,
-    "lon": 26.6431716
-  },
-  {
-    "gtfsId": "Viro:423097",
-    "name": "Uhti",
-    "code": "7890031-1",
-    "lat": 58.289104,
-    "lon": 26.7289441
-  },
-  {
-    "gtfsId": "Viro:423099",
-    "name": "Kärkna",
-    "code": "7890011-1",
-    "lat": 58.4578966,
-    "lon": 26.6590734
-  },
-  {
-    "gtfsId": "Viro:423100",
-    "name": "Ropka",
-    "code": "7890021-1",
-    "lat": 58.3150318,
-    "lon": 26.6292131
-  },
-  {
-    "gtfsId": "Viro:423103",
-    "name": "Ülenurme",
-    "code": "7890043-1",
-    "lat": 58.3100124,
-    "lon": 26.7214652
-  },
-  {
-    "gtfsId": "Viro:423106",
-    "name": "Tartu",
-    "code": "7890025-1",
-    "lat": 58.3739301,
-    "lon": 26.7061845
-  },
-  {
-    "gtfsId": "Viro:423112",
-    "name": "Kirsi",
-    "code": "7890009-1",
-    "lat": 58.3575015,
-    "lon": 26.7153997
-  },
-  {
-    "gtfsId": "Viro:423113",
+    "gtfsId": "Viro:FTG:Quay:472990",
     "name": "Aardla",
     "code": "7890001-1",
     "lat": 58.3577123,
     "lon": 26.7145729
   },
   {
-    "gtfsId": "Viro:423131",
+    "gtfsId": "Viro:FTG:Quay:472991",
     "name": "Aardla",
     "code": "7890002-1",
     "lat": 58.3578674,
     "lon": 26.7148851
   },
   {
-    "gtfsId": "Viro:423132",
-    "name": "Ropka",
-    "code": "7890022-1",
-    "lat": 58.3148764,
-    "lon": 26.6286925
+    "gtfsId": "Viro:FTG:Quay:472994",
+    "name": "Kirsi",
+    "code": "7890009-1",
+    "lat": 58.3575015,
+    "lon": 26.7153997
   },
   {
-    "gtfsId": "Viro:423157",
-    "name": "Uhti",
-    "code": "7890032-1",
-    "lat": 58.2891282,
-    "lon": 26.7290707
-  },
-  {
-    "gtfsId": "Viro:423158",
-    "name": "Ülenurme",
-    "code": "7890044-1",
-    "lat": 58.3099966,
-    "lon": 26.7213647
-  },
-  {
-    "gtfsId": "Viro:423159",
+    "gtfsId": "Viro:FTG:Quay:472995",
     "name": "Kirsi",
     "code": "7890010-1",
     "lat": 58.357379,
     "lon": 26.7152482
   },
   {
-    "gtfsId": "Viro:423160",
-    "name": "Tartu",
-    "code": "7890026-1",
-    "lat": 58.3737919,
-    "lon": 26.7061322
+    "gtfsId": "Viro:FTG:Quay:472996",
+    "name": "Kärkna",
+    "code": "7890011-1",
+    "lat": 58.4578966,
+    "lon": 26.6590734
   },
   {
-    "gtfsId": "Viro:423161",
+    "gtfsId": "Viro:FTG:Quay:472997",
     "name": "Kärkna",
     "code": "7890012-1",
     "lat": 58.4579169,
     "lon": 26.6591756
   },
   {
-    "gtfsId": "Viro:424521",
-    "name": "Postimaja",
-    "code": "7820316-1",
-    "lat": 58.3453778,
-    "lon": 26.7146178
+    "gtfsId": "Viro:FTG:Quay:473006",
+    "name": "Ropka",
+    "code": "7890021-1",
+    "lat": 58.3150318,
+    "lon": 26.6292131
   },
   {
-    "gtfsId": "Viro:424522",
-    "name": "Postimaja",
-    "code": "7820317-1",
-    "lat": 58.3452509,
-    "lon": 26.7148811
+    "gtfsId": "Viro:FTG:Quay:473007",
+    "name": "Ropka",
+    "code": "7890022-1",
+    "lat": 58.3148764,
+    "lon": 26.6286925
   },
   {
-    "gtfsId": "Viro:424664",
+    "gtfsId": "Viro:FTG:Quay:473008",
+    "name": "Tartu",
+    "code": "7890025-1",
+    "lat": 58.3739301,
+    "lon": 26.7061845
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:473009",
+    "name": "Tartu",
+    "code": "7890026-1",
+    "lat": 58.3737919,
+    "lon": 26.7061322
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:473012",
+    "name": "Uhti",
+    "code": "7890031-1",
+    "lat": 58.289104,
+    "lon": 26.7289441
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:473013",
+    "name": "Uhti",
+    "code": "7890032-1",
+    "lat": 58.2891282,
+    "lon": 26.7290707
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:473016",
     "name": "Ülenurme",
-    "code": "7801166-1",
-    "lat": 58.3158026,
-    "lon": 26.7187858
+    "code": "7890043-1",
+    "lat": 58.3100124,
+    "lon": 26.7214652
   },
   {
-    "gtfsId": "Viro:424666",
+    "gtfsId": "Viro:FTG:Quay:473017",
     "name": "Ülenurme",
-    "code": "7801167-1",
-    "lat": 58.315651,
-    "lon": 26.7193643
+    "code": "7890044-1",
+    "lat": 58.3099966,
+    "lon": 26.7213647
   },
   {
-    "gtfsId": "Viro:424853",
-    "name": "Reola",
-    "code": "7800764-1",
-    "lat": 58.2965698,
-    "lon": 26.7201675
-  },
-  {
-    "gtfsId": "Viro:424930",
-    "name": "Reola",
-    "code": "7800763-1",
-    "lat": 58.2957727,
-    "lon": 26.7196794
-  },
-  {
-    "gtfsId": "Viro:425023",
-    "name": "Lootuse",
-    "code": "7820133-1",
-    "lat": 58.370784,
-    "lon": 26.72156
-  },
-  {
-    "gtfsId": "Viro:425025",
-    "name": "Teaduspark",
-    "code": "7820276-1",
-    "lat": 58.355021,
-    "lon": 26.6791405
-  },
-  {
-    "gtfsId": "Viro:425060",
-    "name": "Soinaste I",
-    "code": "7820243-1",
-    "lat": 58.3643735,
-    "lon": 26.6991973
-  },
-  {
-    "gtfsId": "Viro:425100",
-    "name": "Kaare",
-    "code": "7820059-1",
-    "lat": 58.3661407,
-    "lon": 26.7031089
-  },
-  {
-    "gtfsId": "Viro:425101",
-    "name": "Kaare",
-    "code": "7820061-1",
-    "lat": 58.3665285,
-    "lon": 26.7043633
-  },
-  {
-    "gtfsId": "Viro:425102",
-    "name": "Kabeli",
-    "code": "7820065-1",
-    "lat": 58.3591712,
-    "lon": 26.7213677
-  },
-  {
-    "gtfsId": "Viro:425103",
-    "name": "Rahu",
-    "code": "7820066-1",
-    "lat": 58.3583861,
-    "lon": 26.7219473
-  },
-  {
-    "gtfsId": "Viro:425110",
-    "name": "Teaduspark",
-    "code": "7820277-1",
-    "lat": 58.3550526,
-    "lon": 26.6795699
-  },
-  {
-    "gtfsId": "Viro:425111",
-    "name": "Pauluse",
-    "code": "7820177-1",
-    "lat": 58.3715285,
-    "lon": 26.7162841
-  },
-  {
-    "gtfsId": "Viro:425112",
-    "name": "Pauluse",
-    "code": "7820178-1",
-    "lat": 58.3710759,
-    "lon": 26.7156237
-  },
-  {
-    "gtfsId": "Viro:425124",
-    "name": "Raja",
-    "code": "7820200-1",
-    "lat": 58.3613576,
-    "lon": 26.6900322
-  },
-  {
-    "gtfsId": "Viro:425125",
-    "name": "Raja",
-    "code": "7820201-1",
-    "lat": 58.3617643,
-    "lon": 26.6914912
-  },
-  {
-    "gtfsId": "Viro:425126",
-    "name": "Riia ring",
-    "code": "7820218-1",
-    "lat": 58.3587233,
-    "lon": 26.6849223
-  },
-  {
-    "gtfsId": "Viro:425127",
-    "name": "Riiamäe",
-    "code": "7820220-1",
-    "lat": 58.3729612,
-    "lon": 26.7228707
-  },
-  {
-    "gtfsId": "Viro:425130",
-    "name": "Ept",
-    "code": "7800082-1",
-    "lat": 58.3210911,
-    "lon": 26.7170832
-  },
-  {
-    "gtfsId": "Viro:425131",
-    "name": "Aianduse",
-    "code": "7820006-1",
-    "lat": 58.3503351,
-    "lon": 26.7177342
-  },
-  {
-    "gtfsId": "Viro:425154",
+    "gtfsId": "Viro:FTG:Quay:474348",
     "name": "Ept",
     "code": "7800081-1",
     "lat": 58.3209409,
     "lon": 26.7175968
   },
   {
-    "gtfsId": "Viro:425359",
-    "name": "Tartu bussijaam",
-    "code": "7820271-1",
-    "lat": 58.3779553,
-    "lon": 26.7321419
+    "gtfsId": "Viro:FTG:Quay:474349",
+    "name": "Ept",
+    "code": "7800082-1",
+    "lat": 58.3210911,
+    "lon": 26.7170832
   },
   {
-    "gtfsId": "Viro:425360",
-    "name": "Aianduse",
-    "code": "7820005-1",
-    "lat": 58.3513379,
-    "lon": 26.7187442
+    "gtfsId": "Viro:FTG:Quay:474388",
+    "name": "Reola",
+    "code": "7800763-1",
+    "lat": 58.2957727,
+    "lon": 26.7196794
   },
   {
-    "gtfsId": "Viro:425361",
+    "gtfsId": "Viro:FTG:Quay:474389",
+    "name": "Reola",
+    "code": "7800764-1",
+    "lat": 58.2965698,
+    "lon": 26.7201675
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474418",
+    "name": "Ülenurme",
+    "code": "7801166-1",
+    "lat": 58.3158026,
+    "lon": 26.7187858
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474419",
+    "name": "Ülenurme",
+    "code": "7801167-1",
+    "lat": 58.315651,
+    "lon": 26.7193643
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474427",
     "name": "Aardla",
     "code": "7820001-1",
     "lat": 58.3544562,
     "lon": 26.7210501
   },
   {
-    "gtfsId": "Viro:425815",
+    "gtfsId": "Viro:FTG:Quay:474428",
+    "name": "Aianduse",
+    "code": "7820005-1",
+    "lat": 58.3513379,
+    "lon": 26.7187442
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474429",
+    "name": "Aianduse",
+    "code": "7820006-1",
+    "lat": 58.3503351,
+    "lon": 26.7177342
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474430",
+    "name": "Kaare",
+    "code": "7820059-1",
+    "lat": 58.3661407,
+    "lon": 26.7031089
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474431",
+    "name": "Kaare",
+    "code": "7820061-1",
+    "lat": 58.3665285,
+    "lon": 26.7043633
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474432",
+    "name": "Kabeli",
+    "code": "7820065-1",
+    "lat": 58.3591712,
+    "lon": 26.7213677
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474433",
+    "name": "Rahu",
+    "code": "7820066-1",
+    "lat": 58.3583861,
+    "lon": 26.7219473
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474434",
+    "name": "Lootuse",
+    "code": "7820133-1",
+    "lat": 58.370784,
+    "lon": 26.72156
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474435",
+    "name": "Pauluse",
+    "code": "7820177-1",
+    "lat": 58.3715285,
+    "lon": 26.7162841
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474436",
+    "name": "Pauluse",
+    "code": "7820178-1",
+    "lat": 58.3710759,
+    "lon": 26.7156237
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474437",
+    "name": "Raja",
+    "code": "7820200-1",
+    "lat": 58.3613576,
+    "lon": 26.6900322
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474438",
+    "name": "Raja",
+    "code": "7820201-1",
+    "lat": 58.3617643,
+    "lon": 26.6914912
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474439",
+    "name": "Riia ring",
+    "code": "7820218-1",
+    "lat": 58.3587233,
+    "lon": 26.6849223
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474440",
+    "name": "Riiamäe",
+    "code": "7820220-1",
+    "lat": 58.3729612,
+    "lon": 26.7228707
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474441",
+    "name": "Soinaste I",
+    "code": "7820243-1",
+    "lat": 58.3643735,
+    "lon": 26.6991973
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474442",
+    "name": "Tartu bussijaam",
+    "code": "7820271-1",
+    "lat": 58.3779553,
+    "lon": 26.7321419
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474443",
+    "name": "Teaduspark",
+    "code": "7820276-1",
+    "lat": 58.355021,
+    "lon": 26.6791405
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474444",
+    "name": "Teaduspark",
+    "code": "7820277-1",
+    "lat": 58.3550526,
+    "lon": 26.6795699
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474445",
+    "name": "Postimaja",
+    "code": "7820316-1",
+    "lat": 58.3453778,
+    "lon": 26.7146178
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:474446",
+    "name": "Postimaja",
+    "code": "7820317-1",
+    "lat": 58.3452509,
+    "lon": 26.7148811
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:475990",
     "name": "Maarjamõisa",
     "code": "7820140-1",
     "lat": 58.3696016,
     "lon": 26.7017286
   },
   {
-    "gtfsId": "Viro:425816",
+    "gtfsId": "Viro:FTG:Quay:475991",
     "name": "Lõuna",
     "code": "7820169-1",
     "lat": 58.3748658,
     "lon": 26.6970737
   },
   {
-    "gtfsId": "Viro:429663",
-    "name": "Järveotsa",
-    "code": "7800164-1",
-    "lat": 58.3183594,
-    "lon": 26.6194713
-  },
-  {
-    "gtfsId": "Viro:429664",
-    "name": "Järveotsa",
-    "code": "7800165-1",
-    "lat": 58.3186766,
-    "lon": 26.6191202
-  },
-  {
-    "gtfsId": "Viro:429665",
-    "name": "Juuristiku",
-    "code": "7800153-1",
-    "lat": 58.313336,
-    "lon": 26.6518555
-  },
-  {
-    "gtfsId": "Viro:429666",
-    "name": "Juuristiku",
-    "code": "7800152-1",
-    "lat": 58.3130116,
-    "lon": 26.6529815
-  },
-  {
-    "gtfsId": "Viro:429667",
-    "name": "Hobunurme",
-    "code": "7800118-1",
-    "lat": 58.3298304,
-    "lon": 26.607137
-  },
-  {
-    "gtfsId": "Viro:429672",
-    "name": "Optika",
-    "code": "7820171-1",
-    "lat": 58.3560777,
-    "lon": 26.672896
-  },
-  {
-    "gtfsId": "Viro:429673",
-    "name": "Optika",
-    "code": "7820172-1",
-    "lat": 58.3556317,
-    "lon": 26.6739143
-  },
-  {
-    "gtfsId": "Viro:429674",
-    "name": "Lõunakeskus",
-    "code": "7820139-1",
-    "lat": 58.358815,
-    "lon": 26.6732762
-  },
-  {
-    "gtfsId": "Viro:429677",
-    "name": "Liiva",
-    "code": "7820128-1",
-    "lat": 58.3909508,
-    "lon": 26.725116
-  },
-  {
-    "gtfsId": "Viro:429685",
-    "name": "Ülenurme gümnaasium",
-    "code": "7801169-1",
-    "lat": 58.3228746,
-    "lon": 26.7215161
-  },
-  {
-    "gtfsId": "Viro:429690",
-    "name": "Tuigo tee",
-    "code": "7801173-1",
-    "lat": 58.3179007,
-    "lon": 26.8178373
-  },
-  {
-    "gtfsId": "Viro:429691",
-    "name": "Tuigo tee",
-    "code": "7801174-1",
-    "lat": 58.3180524,
-    "lon": 26.8174822
-  },
-  {
-    "gtfsId": "Viro:429693",
-    "name": "Ülenurme gümnaasium",
-    "code": "7801175-1",
-    "lat": 58.321856,
-    "lon": 26.7212454
-  },
-  {
-    "gtfsId": "Viro:429694",
-    "name": "Männi",
-    "code": "7801176-1",
-    "lat": 58.3059907,
-    "lon": 26.7233808
-  },
-  {
-    "gtfsId": "Viro:429700",
-    "name": "Vasula aed",
-    "code": "7801181-1",
-    "lat": 58.461192,
-    "lon": 26.7299997
-  },
-  {
-    "gtfsId": "Viro:429701",
-    "name": "Vasula aed",
-    "code": "7801182-1",
-    "lat": 58.4608334,
-    "lon": 26.7300005
-  },
-  {
-    "gtfsId": "Viro:429704",
-    "name": "Lõunakeskus III",
-    "code": "7820139-3",
-    "lat": 58.3589116,
-    "lon": 26.6724386
-  },
-  {
-    "gtfsId": "Viro:429705",
-    "name": "Fi",
-    "code": "7820035-2",
-    "lat": 58.353355,
-    "lon": 26.6807575
-  },
-  {
-    "gtfsId": "Viro:429707",
-    "name": "Haagejärve",
-    "code": "7801191-1",
-    "lat": 58.3474739,
-    "lon": 26.6099439
-  },
-  {
-    "gtfsId": "Viro:429708",
-    "name": "Haagejärve",
-    "code": "7801192-1",
-    "lat": 58.348252,
-    "lon": 26.6099011
-  },
-  {
-    "gtfsId": "Viro:429709",
-    "name": "Avaste",
-    "code": "7801193-1",
-    "lat": 58.3387603,
-    "lon": 26.6036923
-  },
-  {
-    "gtfsId": "Viro:429710",
-    "name": "Avaste",
-    "code": "7801194-1",
-    "lat": 58.3384271,
-    "lon": 26.6030676
-  },
-  {
-    "gtfsId": "Viro:429711",
-    "name": "Kilgi tee",
-    "code": "7801195-1",
-    "lat": 58.4427944,
-    "lon": 26.8169536
-  },
-  {
-    "gtfsId": "Viro:429712",
-    "name": "Kilgi tee",
-    "code": "7801196-1",
-    "lat": 58.4416103,
-    "lon": 26.8189014
-  },
-  {
-    "gtfsId": "Viro:429715",
-    "name": "Salu tee",
-    "code": "7801199-1",
-    "lat": 58.3824282,
-    "lon": 26.7794758
-  },
-  {
-    "gtfsId": "Viro:429716",
-    "name": "Sahkapuu",
-    "code": "7801201-1",
-    "lat": 58.3944152,
-    "lon": 26.826515
-  },
-  {
-    "gtfsId": "Viro:429717",
-    "name": "Sahkapuu",
-    "code": "7801202-1",
-    "lat": 58.3941021,
-    "lon": 26.8240715
-  },
-  {
-    "gtfsId": "Viro:429718",
-    "name": "Kähri",
-    "code": "7801203-1",
-    "lat": 58.3957812,
-    "lon": 26.8568537
-  },
-  {
-    "gtfsId": "Viro:429719",
-    "name": "Kähri",
-    "code": "7801204-1",
-    "lat": 58.3959031,
-    "lon": 26.8564272
-  },
-  {
-    "gtfsId": "Viro:429722",
-    "name": "Ringtee I",
-    "code": "7820319-1",
-    "lat": 58.3417022,
-    "lon": 26.7148495
-  },
-  {
-    "gtfsId": "Viro:429723",
-    "name": "Rehe",
-    "code": "7801209-1",
-    "lat": 58.3330731,
-    "lon": 26.705919
-  },
-  {
-    "gtfsId": "Viro:429724",
-    "name": "Rehe",
-    "code": "7801210-1",
-    "lat": 58.3340986,
-    "lon": 26.704805
-  },
-  {
-    "gtfsId": "Viro:429725",
-    "name": "Ülevälja",
-    "code": "7801211-1",
-    "lat": 58.3387115,
-    "lon": 26.701688
-  },
-  {
-    "gtfsId": "Viro:429726",
-    "name": "Ülevälja",
-    "code": "7801212-1",
-    "lat": 58.3395057,
-    "lon": 26.7015236
-  },
-  {
-    "gtfsId": "Viro:429733",
-    "name": "Metsamaja",
-    "code": "7820313-1",
-    "lat": 58.3917563,
-    "lon": 26.6922302
-  },
-  {
-    "gtfsId": "Viro:429738",
-    "name": "Pikamäe",
-    "code": "7801227-1",
-    "lat": 58.4401438,
-    "lon": 26.7473186
-  },
-  {
-    "gtfsId": "Viro:429739",
-    "name": "Pikamäe",
-    "code": "7801228-1",
-    "lat": 58.4398212,
-    "lon": 26.7472656
-  },
-  {
-    "gtfsId": "Viro:429741",
-    "name": "Kaupmehe",
-    "code": "7801229-1",
-    "lat": 58.4074865,
-    "lon": 26.7462175
-  },
-  {
-    "gtfsId": "Viro:429742",
-    "name": "Kaupmehe",
-    "code": "7801230-1",
-    "lat": 58.4071951,
-    "lon": 26.7457689
-  },
-  {
-    "gtfsId": "Viro:429746",
-    "name": "Soola II",
-    "code": "7820249-3",
-    "lat": 58.3768359,
-    "lon": 26.7307058
-  },
-  {
-    "gtfsId": "Viro:429777",
-    "name": "Lennu tee",
-    "code": "7801259-1",
-    "lat": 58.3886007,
-    "lon": 26.8037687
-  },
-  {
-    "gtfsId": "Viro:429778",
-    "name": "Lennu tee",
-    "code": "7801244-1",
-    "lat": 58.3886175,
-    "lon": 26.8034107
-  },
-  {
-    "gtfsId": "Viro:429779",
-    "name": "Supsi",
-    "code": "7801200-1",
-    "lat": 58.4015217,
-    "lon": 26.8797464
-  },
-  {
-    "gtfsId": "Viro:429780",
-    "name": "Supsi",
-    "code": "7801253-1",
-    "lat": 58.401479,
-    "lon": 26.8792465
-  },
-  {
-    "gtfsId": "Viro:429783",
-    "name": "Kalamajandi",
-    "code": "7801262-1",
-    "lat": 58.3222667,
-    "lon": 26.8158674
-  },
-  {
-    "gtfsId": "Viro:429784",
-    "name": "Suurekivi",
-    "code": "7800907-1",
-    "lat": 58.32591,
-    "lon": 26.78401
-  },
-  {
-    "gtfsId": "Viro:429785",
-    "name": "Raamatu",
-    "code": "7801264-1",
-    "lat": 58.3249978,
-    "lon": 26.7877021
-  },
-  {
-    "gtfsId": "Viro:429789",
-    "name": "Vesneri keskus",
-    "code": "7801268-1",
-    "lat": 58.4329945,
-    "lon": 26.8449661
-  },
-  {
-    "gtfsId": "Viro:429790",
-    "name": "Männi",
-    "code": "7801269-1",
-    "lat": 58.3061255,
-    "lon": 26.7235918
-  },
-  {
-    "gtfsId": "Viro:429793",
-    "name": "Ilmatsalu kool",
-    "code": "7801270-1",
-    "lat": 58.3876555,
-    "lon": 26.5620527
-  },
-  {
-    "gtfsId": "Viro:429794",
-    "name": "Puupilli",
-    "code": "7801272-1",
-    "lat": 58.367194,
-    "lon": 26.798537
-  },
-  {
-    "gtfsId": "Viro:429797",
-    "name": "Pärna",
-    "code": "7801276-1",
-    "lat": 58.4035154,
-    "lon": 26.7415861
-  },
-  {
-    "gtfsId": "Viro:429798",
-    "name": "Pärna",
-    "code": "7801275-1",
-    "lat": 58.4036209,
-    "lon": 26.7419035
-  },
-  {
-    "gtfsId": "Viro:429812",
-    "name": "Ülenurme keskus",
-    "code": "7801288-1",
-    "lat": 58.3151296,
-    "lon": 26.7214768
-  },
-  {
-    "gtfsId": "Viro:429813",
-    "name": "Külitse järve",
-    "code": "7801289-1",
-    "lat": 58.3237567,
-    "lon": 26.6208662
-  },
-  {
-    "gtfsId": "Viro:429826",
-    "name": "Mileedi",
-    "code": "7820343-1",
-    "lat": 58.3631919,
-    "lon": 26.6750943
-  },
-  {
-    "gtfsId": "Viro:429834",
-    "name": "Mileedi",
-    "code": "7820344-1",
-    "lat": 58.3629794,
-    "lon": 26.6749446
-  },
-  {
-    "gtfsId": "Viro:429851",
-    "name": "Arroli",
-    "code": "7801327-1",
-    "lat": 58.33227,
-    "lon": 26.60171
-  },
-  {
-    "gtfsId": "Viro:429852",
-    "name": "Arroli",
-    "code": "7801328-1",
-    "lat": 58.33135,
-    "lon": 26.60225
-  },
-  {
-    "gtfsId": "Viro:429853",
-    "name": "Saariku",
-    "code": "7801330-1",
-    "lat": 58.3459,
-    "lon": 26.66475
-  },
-  {
-    "gtfsId": "Viro:429854",
-    "name": "Saariku",
-    "code": "7801329-1",
-    "lat": 58.34619,
-    "lon": 26.66631
-  },
-  {
-    "gtfsId": "Viro:429866",
-    "name": "Ropka tee",
-    "code": "7820373-1",
-    "lat": 58.3548759,
-    "lon": 26.7406899
-  },
-  {
-    "gtfsId": "Viro:429879",
-    "name": "Tõrvandi tee",
-    "code": "7801361-1",
-    "lat": 58.3223914,
-    "lon": 26.7205779
-  },
-  {
-    "gtfsId": "Viro:429885",
-    "name": "Külavahe",
-    "code": "7800391-1",
-    "lat": 58.3188339,
-    "lon": 26.6061909
-  },
-  {
-    "gtfsId": "Viro:429927",
-    "name": "Vahtrapuu tee",
-    "code": "7801414-1",
-    "lat": 58.4605641,
-    "lon": 26.6875066
-  },
-  {
-    "gtfsId": "Viro:429928",
-    "name": "Vahtrapuu tee",
-    "code": "7801415-1",
-    "lat": 58.4597131,
-    "lon": 26.6854568
-  },
-  {
-    "gtfsId": "Viro:429932",
-    "name": "Kullerkupu",
-    "code": "7801419-1",
-    "lat": 58.3246278,
-    "lon": 26.6120813
-  },
-  {
-    "gtfsId": "Viro:429933",
-    "name": "Kullerkupu",
-    "code": "7801420-1",
-    "lat": 58.3255105,
-    "lon": 26.6112125
-  },
-  {
-    "gtfsId": "Viro:429939",
-    "name": "Kivimetsa tee",
-    "code": "7801426-1",
-    "lat": 58.3568714,
-    "lon": 26.6592422
-  },
-  {
-    "gtfsId": "Viro:429940",
-    "name": "Kivimetsa tee",
-    "code": "7801427-1",
-    "lat": 58.356642,
-    "lon": 26.659276
-  },
-  {
-    "gtfsId": "Viro:429941",
-    "name": "Väike-Näki",
-    "code": "7801428-1",
-    "lat": 58.3218174,
-    "lon": 26.6725911
-  },
-  {
-    "gtfsId": "Viro:429942",
-    "name": "Väike-Näki",
-    "code": "7801429-1",
-    "lat": 58.3226659,
-    "lon": 26.6726231
-  },
-  {
-    "gtfsId": "Viro:429943",
-    "name": "Kuuse",
-    "code": "7801430-1",
-    "lat": 58.3302411,
-    "lon": 26.6740102
-  },
-  {
-    "gtfsId": "Viro:429944",
-    "name": "Kuuse",
-    "code": "7801431-1",
-    "lat": 58.3304885,
-    "lon": 26.6741841
-  },
-  {
-    "gtfsId": "Viro:429945",
-    "name": "Tiigrisilma",
-    "code": "7801432-1",
-    "lat": 58.3477766,
-    "lon": 26.6545052
-  },
-  {
-    "gtfsId": "Viro:429946",
-    "name": "Tiigrisilma",
-    "code": "7801433-1",
-    "lat": 58.3470005,
-    "lon": 26.6551924
-  },
-  {
-    "gtfsId": "Viro:429950",
-    "name": "Raudteejaam III",
-    "code": "7820384-1",
-    "lat": 58.3735,
-    "lon": 26.7079036
-  },
-  {
-    "gtfsId": "Viro:429951",
-    "name": "Raudteejaam IV",
-    "code": "7820385-1",
-    "lat": 58.3735562,
-    "lon": 26.7079272
-  },
-  {
-    "gtfsId": "Viro:429957",
-    "name": "Viljandi maantee",
-    "code": "7820386-1",
-    "lat": 58.3697202,
-    "lon": 26.6910031
-  },
-  {
-    "gtfsId": "Viro:429961",
-    "name": "Puupilli",
-    "code": "7801271-1",
-    "lat": 58.3657227,
-    "lon": 26.7984797
-  },
-  {
-    "gtfsId": "Viro:429963",
-    "name": "Aia",
-    "code": "7801454-1",
-    "lat": 58.3199324,
-    "lon": 26.7039685
-  },
-  {
-    "gtfsId": "Viro:429970",
-    "name": "Söödi",
-    "code": "7801461-1",
-    "lat": 58.3168112,
-    "lon": 26.6378699
-  },
-  {
-    "gtfsId": "Viro:429971",
-    "name": "Söödi",
-    "code": "7801462-1",
-    "lat": 58.3169938,
-    "lon": 26.6354627
-  },
-  {
-    "gtfsId": "Viro:429972",
-    "name": "Nõlva",
-    "code": "7801463-1",
-    "lat": 58.3375045,
-    "lon": 26.6608143
-  },
-  {
-    "gtfsId": "Viro:429973",
-    "name": "Nõlva",
-    "code": "7801464-1",
-    "lat": 58.337845,
-    "lon": 26.6602142
-  },
-  {
-    "gtfsId": "Viro:429974",
-    "name": "Hiieküla",
-    "code": "7801465-1",
-    "lat": 58.3730263,
-    "lon": 26.6430258
-  },
-  {
-    "gtfsId": "Viro:429980",
-    "name": "Haaslava kauplus",
-    "code": "7801447-1",
-    "lat": 58.3239953,
-    "lon": 26.8024771
-  },
-  {
-    "gtfsId": "Viro:429983",
-    "name": "Kvissentali tee",
-    "code": "7820117-1",
-    "lat": 58.4063374,
-    "lon": 26.708261
-  },
-  {
-    "gtfsId": "Viro:429984",
-    "name": "Ranna",
-    "code": "7800747-1",
-    "lat": 58.3588791,
-    "lon": 26.6401484
-  },
-  {
-    "gtfsId": "Viro:429985",
-    "name": "Peedimäe",
-    "code": "7800664-1",
-    "lat": 58.354985,
-    "lon": 26.570594
-  },
-  {
-    "gtfsId": "Viro:429987",
-    "name": "Näki",
-    "code": "7800624-1",
-    "lat": 58.3278517,
-    "lon": 26.6432212
-  },
-  {
-    "gtfsId": "Viro:429988",
-    "name": "Vorbuse",
-    "code": "7801132-1",
-    "lat": 58.420507,
-    "lon": 26.6567224
-  },
-  {
-    "gtfsId": "Viro:429998",
-    "name": "Sopaku",
-    "code": "7800899-1",
-    "lat": 58.4173241,
-    "lon": 26.762567
-  },
-  {
-    "gtfsId": "Viro:430008",
-    "name": "Oja",
-    "code": "7800627-1",
-    "lat": 58.3734759,
-    "lon": 26.8836498
-  },
-  {
-    "gtfsId": "Viro:430012",
-    "name": "Rahinge kool",
-    "code": "7800743-1",
-    "lat": 58.3857903,
-    "lon": 26.6099937
-  },
-  {
-    "gtfsId": "Viro:430013",
-    "name": "Rahinge kool",
-    "code": "7800742-1",
-    "lat": 58.3854933,
-    "lon": 26.6102428
-  },
-  {
-    "gtfsId": "Viro:430026",
-    "name": "Ülenurme keskus",
-    "code": "7801168-1",
-    "lat": 58.3151182,
-    "lon": 26.7209307
-  },
-  {
-    "gtfsId": "Viro:430036",
-    "name": "Poldri",
-    "code": "7800689-1",
-    "lat": 58.3287664,
-    "lon": 26.7424306
-  },
-  {
-    "gtfsId": "Viro:430037",
-    "name": "Tüki",
-    "code": "7800998-1",
-    "lat": 58.3884433,
-    "lon": 26.5809322
-  },
-  {
-    "gtfsId": "Viro:430041",
-    "name": "Külasüda",
-    "code": "7800388-1",
-    "lat": 58.421188,
-    "lon": 26.662015
-  },
-  {
-    "gtfsId": "Viro:430047",
-    "name": "Külitse",
-    "code": "7800393-1",
-    "lat": 58.3204387,
-    "lon": 26.6236713
-  },
-  {
-    "gtfsId": "Viro:430050",
-    "name": "Rahinge",
-    "code": "7800740-1",
-    "lat": 58.3817243,
-    "lon": 26.6196579
-  },
-  {
-    "gtfsId": "Viro:430051",
-    "name": "Rahinge",
-    "code": "7800741-1",
-    "lat": 58.3814844,
-    "lon": 26.6201957
-  },
-  {
-    "gtfsId": "Viro:430053",
-    "name": "Haava",
-    "code": "7800104-1",
-    "lat": 58.4602704,
-    "lon": 26.7879342
-  },
-  {
-    "gtfsId": "Viro:430054",
-    "name": "Papli",
-    "code": "7800651-1",
-    "lat": 58.3693409,
-    "lon": 26.8363943
-  },
-  {
-    "gtfsId": "Viro:430055",
-    "name": "Rähni",
-    "code": "7800803-1",
-    "lat": 58.4103702,
-    "lon": 26.6303418
-  },
-  {
-    "gtfsId": "Viro:430058",
-    "name": "Ilmatsalu kool",
-    "code": "7800137-1",
-    "lat": 58.387701,
-    "lon": 26.5622474
-  },
-  {
-    "gtfsId": "Viro:430060",
-    "name": "Poldri",
-    "code": "7800690-1",
-    "lat": 58.328755,
-    "lon": 26.7418885
-  },
-  {
-    "gtfsId": "Viro:430061",
-    "name": "Lao",
-    "code": "7800419-1",
-    "lat": 58.3684517,
-    "lon": 26.798118
-  },
-  {
-    "gtfsId": "Viro:430063",
-    "name": "Heinvaru",
-    "code": "7800112-1",
-    "lat": 58.3804893,
-    "lon": 26.6425181
-  },
-  {
-    "gtfsId": "Viro:430064",
-    "name": "Lennujaam",
-    "code": "7800431-1",
-    "lat": 58.3107563,
-    "lon": 26.6912048
-  },
-  {
-    "gtfsId": "Viro:430076",
-    "name": "Luunja",
-    "code": "7800476-1",
-    "lat": 58.360001,
-    "lon": 26.8939352
-  },
-  {
-    "gtfsId": "Viro:430078",
-    "name": "Veibri",
-    "code": "7801095-1",
-    "lat": 58.3485828,
-    "lon": 26.8059011
-  },
-  {
-    "gtfsId": "Viro:430079",
-    "name": "Jalaka",
-    "code": "7800145-1",
-    "lat": 58.3723692,
-    "lon": 26.8059178
-  },
-  {
-    "gtfsId": "Viro:430080",
-    "name": "Põvvatu",
-    "code": "7800732-1",
-    "lat": 58.3730395,
-    "lon": 26.8201439
-  },
-  {
-    "gtfsId": "Viro:430081",
-    "name": "Põvvatu",
-    "code": "7800733-1",
-    "lat": 58.3730769,
-    "lon": 26.8182514
-  },
-  {
-    "gtfsId": "Viro:430082",
-    "name": "Peruoja",
-    "code": "7800672-1",
-    "lat": 58.3729152,
-    "lon": 26.8638421
-  },
-  {
-    "gtfsId": "Viro:430101",
-    "name": "Liivaku",
-    "code": "7800438-1",
-    "lat": 58.3234217,
-    "lon": 26.8044502
-  },
-  {
-    "gtfsId": "Viro:430102",
-    "name": "Haaslava",
-    "code": "7800101-1",
-    "lat": 58.3230677,
-    "lon": 26.8141724
-  },
-  {
-    "gtfsId": "Viro:430103",
-    "name": "Haaslava",
-    "code": "7800099-1",
-    "lat": 58.3229216,
-    "lon": 26.8149975
-  },
-  {
-    "gtfsId": "Viro:430104",
-    "name": "Kurepalu",
-    "code": "7800339-1",
-    "lat": 58.3170019,
-    "lon": 26.8356673
-  },
-  {
-    "gtfsId": "Viro:430105",
-    "name": "Kurepalu",
-    "code": "7800340-1",
-    "lat": 58.3169888,
-    "lon": 26.8360519
-  },
-  {
-    "gtfsId": "Viro:430106",
-    "name": "Kure",
-    "code": "7800333-1",
-    "lat": 58.3118876,
-    "lon": 26.8453821
-  },
-  {
-    "gtfsId": "Viro:430134",
-    "name": "Märja",
-    "code": "7800588-1",
-    "lat": 58.3617858,
-    "lon": 26.6572461
-  },
-  {
-    "gtfsId": "Viro:430135",
-    "name": "Märja",
-    "code": "7800587-1",
-    "lat": 58.3620985,
-    "lon": 26.6592734
-  },
-  {
-    "gtfsId": "Viro:430173",
-    "name": "Lätiküla",
-    "code": "7800486-1",
-    "lat": 58.2919996,
-    "lon": 26.6883132
-  },
-  {
-    "gtfsId": "Viro:430176",
-    "name": "Õunaaia",
-    "code": "7801162-1",
-    "lat": 58.466069,
-    "lon": 26.7019557
-  },
-  {
-    "gtfsId": "Viro:430179",
-    "name": "Paju",
-    "code": "7800639-1",
-    "lat": 58.3800322,
-    "lon": 26.6548018
-  },
-  {
-    "gtfsId": "Viro:430188",
-    "name": "Aovere",
-    "code": "7800039-1",
-    "lat": 58.4461367,
-    "lon": 26.8071928
-  },
-  {
-    "gtfsId": "Viro:430189",
-    "name": "Aovere",
-    "code": "7800040-1",
-    "lat": 58.445302,
-    "lon": 26.8073343
-  },
-  {
-    "gtfsId": "Viro:430192",
-    "name": "Veibri",
-    "code": "7801094-1",
-    "lat": 58.3485612,
-    "lon": 26.8064752
-  },
-  {
-    "gtfsId": "Viro:430195",
-    "name": "Aiandi tee",
-    "code": "7800020-1",
-    "lat": 58.3753586,
-    "lon": 26.7851327
-  },
-  {
-    "gtfsId": "Viro:430198",
-    "name": "Aiandi tee",
-    "code": "7800021-1",
-    "lat": 58.3762884,
-    "lon": 26.7832924
-  },
-  {
-    "gtfsId": "Viro:430210",
-    "name": "Lemmatsi",
-    "code": "7800429-1",
-    "lat": 58.3396163,
-    "lon": 26.6536902
-  },
-  {
-    "gtfsId": "Viro:430217",
-    "name": "Härma",
-    "code": "7800124-1",
-    "lat": 58.425282,
-    "lon": 26.7809678
-  },
-  {
-    "gtfsId": "Viro:430221",
-    "name": "Härma",
-    "code": "7800125-1",
-    "lat": 58.4250281,
-    "lon": 26.7802486
-  },
-  {
-    "gtfsId": "Viro:430240",
-    "name": "Kõrveküla kool",
-    "code": "7800365-1",
-    "lat": 58.4244678,
-    "lon": 26.7640296
-  },
-  {
-    "gtfsId": "Viro:430241",
-    "name": "Kõrveküla kool",
-    "code": "7800364-1",
-    "lat": 58.423933,
-    "lon": 26.7636193
-  },
-  {
-    "gtfsId": "Viro:430242",
-    "name": "Arens",
-    "code": "7800047-1",
-    "lat": 58.4351131,
-    "lon": 26.7562077
-  },
-  {
-    "gtfsId": "Viro:430243",
-    "name": "Arens",
-    "code": "7800048-1",
-    "lat": 58.4341402,
-    "lon": 26.7578378
-  },
-  {
-    "gtfsId": "Viro:430244",
-    "name": "Lombi",
-    "code": "7800455-1",
-    "lat": 58.4441,
-    "lon": 26.7451533
-  },
-  {
-    "gtfsId": "Viro:430245",
-    "name": "Lombi",
-    "code": "7800454-1",
-    "lat": 58.4439283,
-    "lon": 26.7449899
-  },
-  {
-    "gtfsId": "Viro:430307",
+    "gtfsId": "Viro:FTG:Quay:479806",
     "name": "Aardla küla",
     "code": "7800003-1",
     "lat": 58.3147495,
     "lon": 26.7780124
   },
   {
-    "gtfsId": "Viro:430308",
+    "gtfsId": "Viro:FTG:Quay:479807",
     "name": "Aardla küla",
     "code": "7800004-1",
     "lat": 58.3146059,
     "lon": 26.7774739
   },
   {
-    "gtfsId": "Viro:430309",
-    "name": "Vangi",
-    "code": "7801065-1",
-    "lat": 58.3050041,
-    "lon": 26.7666878
+    "gtfsId": "Viro:FTG:Quay:479808",
+    "name": "Aardlapalu",
+    "code": "7800005-1",
+    "lat": 58.32765,
+    "lon": 26.76908
   },
   {
-    "gtfsId": "Viro:430310",
-    "name": "Vangi",
-    "code": "7801064-1",
-    "lat": 58.3048406,
-    "lon": 26.7663257
+    "gtfsId": "Viro:FTG:Quay:479809",
+    "name": "Aardlapalu",
+    "code": "7800006-1",
+    "lat": 58.32783,
+    "lon": 26.76716
   },
   {
-    "gtfsId": "Viro:430313",
-    "name": "Mõisavärava",
-    "code": "7800565-1",
-    "lat": 58.4020332,
-    "lon": 26.7417571
+    "gtfsId": "Viro:FTG:Quay:479823",
+    "name": "Aiandi tee",
+    "code": "7800020-1",
+    "lat": 58.3753586,
+    "lon": 26.7851327
   },
   {
-    "gtfsId": "Viro:430314",
-    "name": "Mõisavärava",
-    "code": "7800566-1",
-    "lat": 58.4010379,
-    "lon": 26.7397914
+    "gtfsId": "Viro:FTG:Quay:479824",
+    "name": "Aiandi tee",
+    "code": "7800021-1",
+    "lat": 58.3762884,
+    "lon": 26.7832924
   },
   {
-    "gtfsId": "Viro:430338",
-    "name": "Akvarelli",
-    "code": "7800529-1",
-    "lat": 58.3593665,
-    "lon": 26.7965148
+    "gtfsId": "Viro:FTG:Quay:479838",
+    "name": "Aovere",
+    "code": "7800039-1",
+    "lat": 58.4461367,
+    "lon": 26.8071928
   },
   {
-    "gtfsId": "Viro:430339",
-    "name": "Vanaaseme tee",
-    "code": "7801044-1",
-    "lat": 58.4108032,
-    "lon": 26.6070035
+    "gtfsId": "Viro:FTG:Quay:479839",
+    "name": "Aovere",
+    "code": "7800040-1",
+    "lat": 58.445302,
+    "lon": 26.8073343
   },
   {
-    "gtfsId": "Viro:430340",
-    "name": "Lange",
-    "code": "7800418-1",
-    "lat": 58.2924511,
-    "lon": 26.7641464
-  },
-  {
-    "gtfsId": "Viro:430341",
-    "name": "Lange",
-    "code": "7800417-1",
-    "lat": 58.2921063,
-    "lon": 26.7638868
-  },
-  {
-    "gtfsId": "Viro:430347",
-    "name": "Külitse järve",
-    "code": "7800394-1",
-    "lat": 58.3237933,
-    "lon": 26.6211099
-  },
-  {
-    "gtfsId": "Viro:430348",
-    "name": "Hobunurme",
-    "code": "7800119-1",
-    "lat": 58.3299216,
-    "lon": 26.6073119
-  },
-  {
-    "gtfsId": "Viro:430349",
-    "name": "Külavahe",
-    "code": "7800390-1",
-    "lat": 58.3187024,
-    "lon": 26.6060307
-  },
-  {
-    "gtfsId": "Viro:430359",
-    "name": "Lohkva",
-    "code": "7800450-1",
-    "lat": 58.3731376,
-    "lon": 26.7954723
-  },
-  {
-    "gtfsId": "Viro:430391",
-    "name": "Kõrveküla",
-    "code": "7800363-1",
-    "lat": 58.4196325,
-    "lon": 26.7626124
-  },
-  {
-    "gtfsId": "Viro:430392",
-    "name": "Kõrveküla",
-    "code": "7800362-1",
-    "lat": 58.4198511,
-    "lon": 26.7622699
-  },
-  {
-    "gtfsId": "Viro:430406",
-    "name": "Vanamõisa",
-    "code": "7801056-1",
-    "lat": 58.3638928,
-    "lon": 26.8487964
-  },
-  {
-    "gtfsId": "Viro:430413",
-    "name": "Vasula küla",
-    "code": "7801078-1",
-    "lat": 58.4522015,
-    "lon": 26.7371569
-  },
-  {
-    "gtfsId": "Viro:430414",
-    "name": "Vasula küla",
-    "code": "7801079-1",
-    "lat": 58.4521153,
-    "lon": 26.736982
-  },
-  {
-    "gtfsId": "Viro:430416",
-    "name": "Metsavahi",
-    "code": "7800539-1",
-    "lat": 58.4277029,
-    "lon": 26.7947399
-  },
-  {
-    "gtfsId": "Viro:430417",
-    "name": "Möllatsi",
-    "code": "7800591-1",
-    "lat": 58.4333574,
-    "lon": 26.8178417
-  },
-  {
-    "gtfsId": "Viro:430418",
-    "name": "Möllatsi",
-    "code": "7800592-1",
-    "lat": 58.4330913,
-    "lon": 26.8176744
-  },
-  {
-    "gtfsId": "Viro:430423",
-    "name": "Paju",
-    "code": "7800638-1",
-    "lat": 58.3798654,
-    "lon": 26.6555022
-  },
-  {
-    "gtfsId": "Viro:430454",
-    "name": "Arhitekti",
-    "code": "7820018-1",
-    "lat": 58.3681791,
-    "lon": 26.6827666
-  },
-  {
-    "gtfsId": "Viro:430455",
-    "name": "Arhitekti",
-    "code": "7820019-1",
-    "lat": 58.3681868,
-    "lon": 26.6832783
-  },
-  {
-    "gtfsId": "Viro:430456",
-    "name": "Atlantis",
-    "code": "7820020-1",
-    "lat": 58.3812279,
-    "lon": 26.7288961
-  },
-  {
-    "gtfsId": "Viro:430457",
-    "name": "Metsamaja",
-    "code": "7820026-1",
-    "lat": 58.3935765,
-    "lon": 26.6911426
-  },
-  {
-    "gtfsId": "Viro:430458",
-    "name": "Kannikese",
-    "code": "7820069-1",
-    "lat": 58.3767704,
-    "lon": 26.6835923
-  },
-  {
-    "gtfsId": "Viro:430459",
-    "name": "Fi",
-    "code": "7820036-1",
-    "lat": 58.353491,
-    "lon": 26.6808458
-  },
-  {
-    "gtfsId": "Viro:430460",
-    "name": "Kastani",
-    "code": "7820078-1",
-    "lat": 58.3657167,
-    "lon": 26.7215113
-  },
-  {
-    "gtfsId": "Viro:430461",
-    "name": "Kastani",
-    "code": "7820079-1",
-    "lat": 58.3647939,
-    "lon": 26.7211686
-  },
-  {
-    "gtfsId": "Viro:430465",
-    "name": "Kandiküla",
-    "code": "7800206-1",
-    "lat": 58.3793811,
-    "lon": 26.6698653
-  },
-  {
-    "gtfsId": "Viro:430470",
-    "name": "Tõrvandi",
-    "code": "7800991-1",
-    "lat": 58.3222429,
-    "lon": 26.7089895
-  },
-  {
-    "gtfsId": "Viro:430476",
-    "name": "Nõmmiku",
-    "code": "7800613-1",
-    "lat": 58.4194981,
-    "lon": 26.7003832
-  },
-  {
-    "gtfsId": "Viro:430477",
-    "name": "Nõmmiku",
-    "code": "7800614-1",
-    "lat": 58.420594,
-    "lon": 26.699338
-  },
-  {
-    "gtfsId": "Viro:430478",
-    "name": "Ranna tee",
-    "code": "7800748-1",
-    "lat": 58.4367729,
-    "lon": 26.6807404
-  },
-  {
-    "gtfsId": "Viro:430479",
-    "name": "Ranna tee",
-    "code": "7800749-1",
-    "lat": 58.4372938,
-    "lon": 26.6811933
-  },
-  {
-    "gtfsId": "Viro:430480",
-    "name": "Maramaa",
-    "code": "7800504-1",
-    "lat": 58.4451486,
-    "lon": 26.6793908
-  },
-  {
-    "gtfsId": "Viro:430481",
-    "name": "Maramaa",
-    "code": "7800503-1",
-    "lat": 58.4461219,
-    "lon": 26.6788449
-  },
-  {
-    "gtfsId": "Viro:430482",
-    "name": "Kärkna tee",
-    "code": "7801080-1",
-    "lat": 58.4539188,
-    "lon": 26.6742396
-  },
-  {
-    "gtfsId": "Viro:430483",
-    "name": "Kärkna tee",
-    "code": "7801083-1",
-    "lat": 58.4541535,
-    "lon": 26.6737582
-  },
-  {
-    "gtfsId": "Viro:430501",
-    "name": "Vahi tee",
-    "code": "7801030-1",
-    "lat": 58.4110804,
-    "lon": 26.7157659
-  },
-  {
-    "gtfsId": "Viro:430513",
-    "name": "Tuigo kalmistu",
-    "code": "7800969-1",
-    "lat": 58.3037955,
-    "lon": 26.793004
-  },
-  {
-    "gtfsId": "Viro:430543",
-    "name": "Männi",
-    "code": "7820254-1",
-    "lat": 58.3805794,
-    "lon": 26.7534698
-  },
-  {
-    "gtfsId": "Viro:430544",
-    "name": "Sõpruse puiestee",
-    "code": "7820255-1",
-    "lat": 58.3807097,
-    "lon": 26.7549169
-  },
-  {
-    "gtfsId": "Viro:430545",
-    "name": "Peruoja",
-    "code": "7800671-1",
-    "lat": 58.3731178,
-    "lon": 26.8620372
-  },
-  {
-    "gtfsId": "Viro:430555",
-    "name": "Haigla",
-    "code": "7820037-1",
-    "lat": 58.363475,
-    "lon": 26.6776625
-  },
-  {
-    "gtfsId": "Viro:430556",
-    "name": "Jänese",
-    "code": "7820058-1",
-    "lat": 58.3923433,
-    "lon": 26.7317795
-  },
-  {
-    "gtfsId": "Viro:430557",
-    "name": "Tarmeko",
-    "code": "7820268-1",
-    "lat": 58.3640689,
-    "lon": 26.7400788
-  },
-  {
-    "gtfsId": "Viro:430558",
-    "name": "Vene",
-    "code": "7820301-1",
-    "lat": 58.3866684,
-    "lon": 26.7268563
-  },
-  {
-    "gtfsId": "Viro:430559",
-    "name": "Tartu Näitused",
-    "code": "7820275-1",
-    "lat": 58.3888528,
-    "lon": 26.6943856
-  },
-  {
-    "gtfsId": "Viro:430560",
-    "name": "Tuglase",
-    "code": "7820287-1",
-    "lat": 58.3862124,
-    "lon": 26.694992
-  },
-  {
-    "gtfsId": "Viro:430561",
-    "name": "Tuglase",
-    "code": "7820288-1",
-    "lat": 58.386213,
-    "lon": 26.6947278
-  },
-  {
-    "gtfsId": "Viro:430566",
-    "name": "Kannikese",
-    "code": "7820071-1",
-    "lat": 58.3770031,
-    "lon": 26.6837968
-  },
-  {
-    "gtfsId": "Viro:430567",
-    "name": "Maarjamõisa haigla",
-    "code": "7820142-1",
-    "lat": 58.3693673,
-    "lon": 26.6982402
-  },
-  {
-    "gtfsId": "Viro:430568",
-    "name": "Orava",
-    "code": "7820173-1",
-    "lat": 58.391503,
-    "lon": 26.7303941
-  },
-  {
-    "gtfsId": "Viro:430569",
-    "name": "Peetri kirik",
-    "code": "7820180-1",
-    "lat": 58.3899605,
-    "lon": 26.7274399
-  },
-  {
-    "gtfsId": "Viro:430570",
-    "name": "Peetri",
-    "code": "7820181-1",
-    "lat": 58.3900765,
-    "lon": 26.7291326
-  },
-  {
-    "gtfsId": "Viro:430571",
-    "name": "Vahi",
-    "code": "7820294-1",
-    "lat": 58.4043314,
-    "lon": 26.708449
-  },
-  {
-    "gtfsId": "Viro:430572",
-    "name": "Vene",
-    "code": "7820302-1",
-    "lat": 58.3857865,
-    "lon": 26.7263942
-  },
-  {
-    "gtfsId": "Viro:430573",
-    "name": "Viljandi maantee",
-    "code": "7820305-1",
-    "lat": 58.3697298,
-    "lon": 26.6908057
-  },
-  {
-    "gtfsId": "Viro:430574",
-    "name": "Kandiküla",
-    "code": "7800207-1",
-    "lat": 58.3792119,
-    "lon": 26.670649
-  },
-  {
-    "gtfsId": "Viro:430579",
-    "name": "Rahumäe",
-    "code": "7820199-1",
-    "lat": 58.3790753,
-    "lon": 26.7732917
-  },
-  {
-    "gtfsId": "Viro:430580",
-    "name": "Ravila",
-    "code": "7820209-1",
-    "lat": 58.3697983,
-    "lon": 26.6892725
-  },
-  {
-    "gtfsId": "Viro:430581",
-    "name": "Ravila",
-    "code": "7820210-1",
-    "lat": 58.3699037,
-    "lon": 26.6898023
-  },
-  {
-    "gtfsId": "Viro:430582",
-    "name": "Nisu",
-    "code": "7820211-1",
-    "lat": 58.3730889,
-    "lon": 26.6853921
-  },
-  {
-    "gtfsId": "Viro:430583",
-    "name": "Riiamäe",
-    "code": "7820219-1",
-    "lat": 58.3738278,
-    "lon": 26.7218741
-  },
-  {
-    "gtfsId": "Viro:430586",
-    "name": "Küla",
-    "code": "7800387-1",
-    "lat": 58.3113782,
-    "lon": 26.7056478
-  },
-  {
-    "gtfsId": "Viro:430587",
-    "name": "Vana-Linnavere",
-    "code": "7801054-1",
-    "lat": 58.3337171,
-    "lon": 26.7170385
-  },
-  {
-    "gtfsId": "Viro:430588",
-    "name": "Vana-Linnavere",
-    "code": "7801055-1",
-    "lat": 58.3334171,
-    "lon": 26.7174227
-  },
-  {
-    "gtfsId": "Viro:430592",
-    "name": "Vorbuse tee",
-    "code": "7801134-1",
-    "lat": 58.3998266,
-    "lon": 26.6840538
-  },
-  {
-    "gtfsId": "Viro:430593",
-    "name": "Vorbuse tee",
-    "code": "7801133-1",
-    "lat": 58.4010657,
-    "lon": 26.6828207
-  },
-  {
-    "gtfsId": "Viro:430594",
-    "name": "Salvest",
-    "code": "7820232-1",
-    "lat": 58.398523,
-    "lon": 26.709011
-  },
-  {
-    "gtfsId": "Viro:430595",
-    "name": "Maarjamõisa haigla",
-    "code": "7820143-1",
-    "lat": 58.3699823,
-    "lon": 26.6980558
-  },
-  {
-    "gtfsId": "Viro:430601",
-    "name": "Kopli",
-    "code": "7800304-1",
-    "lat": 58.464686,
-    "lon": 26.7575145
-  },
-  {
-    "gtfsId": "Viro:430618",
-    "name": "Küla",
-    "code": "7800386-1",
-    "lat": 58.3113631,
-    "lon": 26.6968257
-  },
-  {
-    "gtfsId": "Viro:430620",
-    "name": "Keldri",
-    "code": "7800480-1",
-    "lat": 58.3592897,
-    "lon": 26.8900326
-  },
-  {
-    "gtfsId": "Viro:430621",
-    "name": "Keldri",
-    "code": "7800478-1",
-    "lat": 58.359623,
-    "lon": 26.8907899
-  },
-  {
-    "gtfsId": "Viro:430622",
-    "name": "Oja",
-    "code": "7800626-1",
-    "lat": 58.3730205,
-    "lon": 26.8839215
-  },
-  {
-    "gtfsId": "Viro:430623",
-    "name": "Reinu",
-    "code": "7800762-1",
-    "lat": 58.3784581,
-    "lon": 26.8848843
-  },
-  {
-    "gtfsId": "Viro:430637",
-    "name": "Vesneri",
-    "code": "7801103-1",
-    "lat": 58.4319812,
-    "lon": 26.8418407
-  },
-  {
-    "gtfsId": "Viro:430638",
-    "name": "Vesneri",
-    "code": "7801104-1",
-    "lat": 58.4311491,
-    "lon": 26.8434954
-  },
-  {
-    "gtfsId": "Viro:430639",
-    "name": "Rätsepa",
-    "code": "7800807-1",
-    "lat": 58.4238471,
-    "lon": 26.8598253
-  },
-  {
-    "gtfsId": "Viro:430640",
-    "name": "Rätsepa",
-    "code": "7800806-1",
-    "lat": 58.4231562,
-    "lon": 26.8609822
-  },
-  {
-    "gtfsId": "Viro:430641",
-    "name": "Aravuste",
-    "code": "7800044-1",
-    "lat": 58.4192416,
-    "lon": 26.8728408
-  },
-  {
-    "gtfsId": "Viro:430642",
+    "gtfsId": "Viro:FTG:Quay:479842",
     "name": "Aravuste",
     "code": "7800043-1",
     "lat": 58.4187526,
     "lon": 26.8738071
   },
   {
-    "gtfsId": "Viro:430655",
-    "name": "Haigla",
-    "code": "7820038-1",
-    "lat": 58.3635462,
-    "lon": 26.6779073
+    "gtfsId": "Viro:FTG:Quay:479843",
+    "name": "Aravuste",
+    "code": "7800044-1",
+    "lat": 58.4192416,
+    "lon": 26.8728408
   },
   {
-    "gtfsId": "Viro:430656",
-    "name": "Vanamõisa",
-    "code": "7801057-1",
-    "lat": 58.3633949,
-    "lon": 26.8493653
+    "gtfsId": "Viro:FTG:Quay:479844",
+    "name": "Arens",
+    "code": "7800047-1",
+    "lat": 58.4351131,
+    "lon": 26.7562077
   },
   {
-    "gtfsId": "Viro:430657",
-    "name": "Kabina tee",
-    "code": "7800181-1",
-    "lat": 58.3577023,
-    "lon": 26.8569785
+    "gtfsId": "Viro:FTG:Quay:479845",
+    "name": "Arens",
+    "code": "7800048-1",
+    "lat": 58.4341402,
+    "lon": 26.7578378
   },
   {
-    "gtfsId": "Viro:430658",
-    "name": "Aardlapalu",
-    "code": "7800006-1",
-    "lat": 58.327834,
-    "lon": 26.7668322
-  },
-  {
-    "gtfsId": "Viro:430659",
-    "name": "Suurekivi",
-    "code": "7800906-1",
-    "lat": 58.32641,
-    "lon": 26.78194
-  },
-  {
-    "gtfsId": "Viro:430682",
-    "name": "Musta tee",
-    "code": "7800555-1",
-    "lat": 58.4142097,
-    "lon": 26.7402779
-  },
-  {
-    "gtfsId": "Viro:430685",
-    "name": "Haage",
-    "code": "7800093-1",
-    "lat": 58.3564692,
-    "lon": 26.6195337
-  },
-  {
-    "gtfsId": "Viro:430686",
-    "name": "Pihva",
-    "code": "7800678-1",
-    "lat": 58.3539697,
-    "lon": 26.597204
-  },
-  {
-    "gtfsId": "Viro:430695",
-    "name": "Heinvaru",
-    "code": "7800113-1",
-    "lat": 58.380312,
-    "lon": 26.6430511
-  },
-  {
-    "gtfsId": "Viro:430700",
-    "name": "Haaslava tee",
-    "code": "7800103-1",
-    "lat": 58.3449494,
-    "lon": 26.8196825
-  },
-  {
-    "gtfsId": "Viro:430707",
-    "name": "Luunja",
-    "code": "7800477-1",
-    "lat": 58.3617001,
-    "lon": 26.8913679
-  },
-  {
-    "gtfsId": "Viro:430709",
-    "name": "Metsavahi",
-    "code": "7800538-1",
-    "lat": 58.42771,
-    "lon": 26.7940716
-  },
-  {
-    "gtfsId": "Viro:430715",
-    "name": "Eerika",
-    "code": "7800071-1",
-    "lat": 58.3660528,
-    "lon": 26.6740937
-  },
-  {
-    "gtfsId": "Viro:430716",
+    "gtfsId": "Viro:FTG:Quay:479866",
     "name": "Eerika",
     "code": "7800070-1",
     "lat": 58.3661711,
     "lon": 26.6750705
   },
   {
-    "gtfsId": "Viro:430722",
-    "name": "Lohkva",
-    "code": "7800451-1",
-    "lat": 58.3732078,
-    "lon": 26.7963705
+    "gtfsId": "Viro:FTG:Quay:479867",
+    "name": "Eerika",
+    "code": "7800071-1",
+    "lat": 58.3660528,
+    "lon": 26.6740937
   },
   {
-    "gtfsId": "Viro:430723",
-    "name": "Lätiküla",
-    "code": "7800485-1",
-    "lat": 58.2918925,
-    "lon": 26.688472
+    "gtfsId": "Viro:FTG:Quay:479880",
+    "name": "Haage",
+    "code": "7800093-1",
+    "lat": 58.3564692,
+    "lon": 26.6195337
   },
   {
-    "gtfsId": "Viro:430742",
-    "name": "Kopli",
-    "code": "7800305-1",
-    "lat": 58.4645476,
-    "lon": 26.7576794
+    "gtfsId": "Viro:FTG:Quay:479884",
+    "name": "Haaslava",
+    "code": "7800099-1",
+    "lat": 58.32276,
+    "lon": 26.81743
   },
   {
-    "gtfsId": "Viro:430743",
-    "name": "Joora",
-    "code": "7800149-1",
-    "lat": 58.3976199,
-    "lon": 26.8953147
+    "gtfsId": "Viro:FTG:Quay:479885",
+    "name": "Haaslava",
+    "code": "7800101-1",
+    "lat": 58.32309,
+    "lon": 26.81426
   },
   {
-    "gtfsId": "Viro:430755",
-    "name": "Õunaaia",
-    "code": "7801163-1",
-    "lat": 58.4663597,
-    "lon": 26.703722
-  },
-  {
-    "gtfsId": "Viro:430760",
-    "name": "Musta tee",
-    "code": "7800554-1",
-    "lat": 58.4140217,
-    "lon": 26.7375223
-  },
-  {
-    "gtfsId": "Viro:430763",
-    "name": "Kabina tee",
-    "code": "7800182-1",
-    "lat": 58.35789,
-    "lon": 26.8568259
-  },
-  {
-    "gtfsId": "Viro:430787",
-    "name": "Luunja kool",
-    "code": "7800481-1",
-    "lat": 58.3563544,
-    "lon": 26.8741752
-  },
-  {
-    "gtfsId": "Viro:430788",
-    "name": "Papli",
-    "code": "7800650-1",
-    "lat": 58.3690043,
-    "lon": 26.8369806
-  },
-  {
-    "gtfsId": "Viro:430790",
-    "name": "Ranna",
-    "code": "7800746-1",
-    "lat": 58.3593002,
-    "lon": 26.6431716
-  },
-  {
-    "gtfsId": "Viro:430795",
-    "name": "Liivaku",
-    "code": "7800439-1",
-    "lat": 58.3237151,
-    "lon": 26.8019381
-  },
-  {
-    "gtfsId": "Viro:430797",
-    "name": "Salvest",
-    "code": "7820233-1",
-    "lat": 58.3988563,
-    "lon": 26.7089571
-  },
-  {
-    "gtfsId": "Viro:430800",
-    "name": "Aardlapalu",
-    "code": "7800005-1",
-    "lat": 58.3276698,
-    "lon": 26.768803
-  },
-  {
-    "gtfsId": "Viro:430806",
-    "name": "Külasüda",
-    "code": "7800389-1",
-    "lat": 58.4209873,
-    "lon": 26.6621704
-  },
-  {
-    "gtfsId": "Viro:430807",
-    "name": "Rähni",
-    "code": "7800802-1",
-    "lat": 58.4104198,
-    "lon": 26.6296273
-  },
-  {
-    "gtfsId": "Viro:430808",
-    "name": "Tiksoja",
-    "code": "7800952-1",
-    "lat": 58.4083388,
-    "lon": 26.6538173
-  },
-  {
-    "gtfsId": "Viro:430841",
-    "name": "Kardla tee",
-    "code": "7800208-1",
-    "lat": 58.4135572,
-    "lon": 26.578872
-  },
-  {
-    "gtfsId": "Viro:430842",
-    "name": "Vanaaseme tee",
-    "code": "7801043-1",
-    "lat": 58.4106232,
-    "lon": 26.6075517
-  },
-  {
-    "gtfsId": "Viro:430843",
-    "name": "Tüki",
-    "code": "7800999-1",
-    "lat": 58.3884446,
-    "lon": 26.5822027
-  },
-  {
-    "gtfsId": "Viro:430846",
+    "gtfsId": "Viro:FTG:Quay:479886",
     "name": "Haaslava tee",
     "code": "7800102-1",
     "lat": 58.3448383,
     "lon": 26.8194236
   },
   {
-    "gtfsId": "Viro:430871",
-    "name": "Luunja kool",
-    "code": "7800482-1",
-    "lat": 58.3563469,
-    "lon": 26.8727138
+    "gtfsId": "Viro:FTG:Quay:479887",
+    "name": "Haaslava tee",
+    "code": "7800103-1",
+    "lat": 58.3449494,
+    "lon": 26.8196825
   },
   {
-    "gtfsId": "Viro:430888",
-    "name": "Kabina",
-    "code": "7800179-1",
-    "lat": 58.3442363,
-    "lon": 26.8384526
+    "gtfsId": "Viro:FTG:Quay:479888",
+    "name": "Haava",
+    "code": "7800104-1",
+    "lat": 58.4602704,
+    "lon": 26.7879342
   },
   {
-    "gtfsId": "Viro:430893",
-    "name": "Külitse",
-    "code": "7800392-1",
-    "lat": 58.3204748,
-    "lon": 26.6227864
+    "gtfsId": "Viro:FTG:Quay:479893",
+    "name": "Heinvaru",
+    "code": "7800112-1",
+    "lat": 58.3804893,
+    "lon": 26.6425181
   },
   {
-    "gtfsId": "Viro:430896",
-    "name": "Tuigo",
-    "code": "7800970-1",
-    "lat": 58.3114319,
-    "lon": 26.8165576
+    "gtfsId": "Viro:FTG:Quay:479894",
+    "name": "Heinvaru",
+    "code": "7800113-1",
+    "lat": 58.380312,
+    "lon": 26.6430511
   },
   {
-    "gtfsId": "Viro:430920",
-    "name": "Pihva",
-    "code": "7800677-1",
-    "lat": 58.3537367,
-    "lon": 26.6015852
+    "gtfsId": "Viro:FTG:Quay:479899",
+    "name": "Hobunurme",
+    "code": "7800118-1",
+    "lat": 58.3298304,
+    "lon": 26.607137
   },
   {
-    "gtfsId": "Viro:430923",
-    "name": "Tiksoja",
-    "code": "7800953-1",
-    "lat": 58.4085914,
-    "lon": 26.6533236
+    "gtfsId": "Viro:FTG:Quay:479900",
+    "name": "Hobunurme",
+    "code": "7800119-1",
+    "lat": 58.3299216,
+    "lon": 26.6073119
   },
   {
-    "gtfsId": "Viro:430933",
-    "name": "Peedimäe",
-    "code": "7800663-1",
-    "lat": 58.3549171,
-    "lon": 26.5728692
+    "gtfsId": "Viro:FTG:Quay:479905",
+    "name": "Härma",
+    "code": "7800124-1",
+    "lat": 58.425282,
+    "lon": 26.7809678
   },
   {
-    "gtfsId": "Viro:430943",
-    "name": "Akvarelli",
-    "code": "7800528-1",
-    "lat": 58.3597634,
-    "lon": 26.7966955
+    "gtfsId": "Viro:FTG:Quay:479906",
+    "name": "Härma",
+    "code": "7800125-1",
+    "lat": 58.4250281,
+    "lon": 26.7802486
   },
   {
-    "gtfsId": "Viro:430959",
-    "name": "Kardla tee",
-    "code": "7800209-1",
-    "lat": 58.4136048,
-    "lon": 26.5770682
+    "gtfsId": "Viro:FTG:Quay:479915",
+    "name": "Ilmatsalu kool",
+    "code": "7800137-1",
+    "lat": 58.387701,
+    "lon": 26.5622474
   },
   {
-    "gtfsId": "Viro:430968",
-    "name": "Lemmatsi",
-    "code": "7800430-1",
-    "lat": 58.3406235,
-    "lon": 26.6560503
-  },
-  {
-    "gtfsId": "Viro:430969",
-    "name": "Näki",
-    "code": "7800625-1",
-    "lat": 58.3271033,
-    "lon": 26.6418306
-  },
-  {
-    "gtfsId": "Viro:430970",
-    "name": "Muide",
-    "code": "7800550-1",
-    "lat": 58.4053348,
-    "lon": 26.6699128
-  },
-  {
-    "gtfsId": "Viro:430978",
-    "name": "Reinu",
-    "code": "7800761-1",
-    "lat": 58.3792339,
-    "lon": 26.8855499
-  },
-  {
-    "gtfsId": "Viro:430999",
-    "name": "Kabina",
-    "code": "7800180-1",
-    "lat": 58.3443202,
-    "lon": 26.839127
-  },
-  {
-    "gtfsId": "Viro:431009",
-    "name": "Muide",
-    "code": "7800551-1",
-    "lat": 58.4054058,
-    "lon": 26.6703891
-  },
-  {
-    "gtfsId": "Viro:431077",
-    "name": "Vasula tee",
-    "code": "7801081-1",
-    "lat": 58.4554907,
-    "lon": 26.6753407
-  },
-  {
-    "gtfsId": "Viro:431078",
-    "name": "Vasula tee",
-    "code": "7801082-1",
-    "lat": 58.4557017,
-    "lon": 26.6755657
-  },
-  {
-    "gtfsId": "Viro:431080",
-    "name": "Sopaku",
-    "code": "7800900-1",
-    "lat": 58.4179303,
-    "lon": 26.7648689
-  },
-  {
-    "gtfsId": "Viro:431135",
+    "gtfsId": "Viro:FTG:Quay:479922",
     "name": "Jalaka",
     "code": "7800144-1",
     "lat": 58.3723182,
     "lon": 26.8074491
   },
   {
-    "gtfsId": "Viro:431145",
+    "gtfsId": "Viro:FTG:Quay:479923",
+    "name": "Jalaka",
+    "code": "7800145-1",
+    "lat": 58.3723692,
+    "lon": 26.8059178
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479927",
+    "name": "Joora",
+    "code": "7800149-1",
+    "lat": 58.3976199,
+    "lon": 26.8953147
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479930",
+    "name": "Juuristiku",
+    "code": "7800152-1",
+    "lat": 58.3130116,
+    "lon": 26.6529815
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479931",
+    "name": "Juuristiku",
+    "code": "7800153-1",
+    "lat": 58.313336,
+    "lon": 26.6518555
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479941",
+    "name": "Järveotsa",
+    "code": "7800164-1",
+    "lat": 58.3183594,
+    "lon": 26.6194713
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479942",
+    "name": "Järveotsa",
+    "code": "7800165-1",
+    "lat": 58.3186766,
+    "lon": 26.6191202
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479956",
+    "name": "Kabina",
+    "code": "7800179-1",
+    "lat": 58.3442363,
+    "lon": 26.8384526
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479957",
+    "name": "Kabina",
+    "code": "7800180-1",
+    "lat": 58.3443202,
+    "lon": 26.839127
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479958",
+    "name": "Kabina tee",
+    "code": "7800181-1",
+    "lat": 58.3577023,
+    "lon": 26.8569785
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479959",
+    "name": "Kabina tee",
+    "code": "7800182-1",
+    "lat": 58.35789,
+    "lon": 26.8568259
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479979",
+    "name": "Kandiküla",
+    "code": "7800206-1",
+    "lat": 58.3793811,
+    "lon": 26.6698653
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479980",
+    "name": "Kandiküla",
+    "code": "7800207-1",
+    "lat": 58.3792119,
+    "lon": 26.670649
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479981",
+    "name": "Kardla tee",
+    "code": "7800208-1",
+    "lat": 58.4135572,
+    "lon": 26.578872
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:479982",
+    "name": "Kardla tee",
+    "code": "7800209-1",
+    "lat": 58.4136048,
+    "lon": 26.5770682
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480055",
+    "name": "Kopli",
+    "code": "7800304-1",
+    "lat": 58.464686,
+    "lon": 26.7575145
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480056",
+    "name": "Kopli",
+    "code": "7800305-1",
+    "lat": 58.4645476,
+    "lon": 26.7576794
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480081",
+    "name": "Kure",
+    "code": "7800333-1",
+    "lat": 58.31202,
+    "lon": 26.84519
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480086",
+    "name": "Kurepalu",
+    "code": "7800339-1",
+    "lat": 58.3167,
+    "lon": 26.83614
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480087",
+    "name": "Kurepalu",
+    "code": "7800340-1",
+    "lat": 58.31753,
+    "lon": 26.83522
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480106",
+    "name": "Kõrveküla",
+    "code": "7800362-1",
+    "lat": 58.4198511,
+    "lon": 26.7622699
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480107",
+    "name": "Kõrveküla",
+    "code": "7800363-1",
+    "lat": 58.4196325,
+    "lon": 26.7626124
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480108",
+    "name": "Kõrveküla kool",
+    "code": "7800364-1",
+    "lat": 58.423933,
+    "lon": 26.7636193
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480109",
+    "name": "Kõrveküla kool",
+    "code": "7800365-1",
+    "lat": 58.4244678,
+    "lon": 26.7640296
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480128",
+    "name": "Küla",
+    "code": "7800386-1",
+    "lat": 58.3113631,
+    "lon": 26.6968257
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480129",
+    "name": "Küla",
+    "code": "7800387-1",
+    "lat": 58.3113782,
+    "lon": 26.7056478
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480130",
+    "name": "Külasüda",
+    "code": "7800388-1",
+    "lat": 58.421188,
+    "lon": 26.662015
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480131",
+    "name": "Külasüda",
+    "code": "7800389-1",
+    "lat": 58.4209873,
+    "lon": 26.6621704
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480132",
+    "name": "Külavahe",
+    "code": "7800390-1",
+    "lat": 58.3187024,
+    "lon": 26.6060307
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480133",
+    "name": "Külavahe",
+    "code": "7800391-1",
+    "lat": 58.3188339,
+    "lon": 26.6061909
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480134",
+    "name": "Külitse",
+    "code": "7800392-1",
+    "lat": 58.3204748,
+    "lon": 26.6227864
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480135",
+    "name": "Külitse",
+    "code": "7800393-1",
+    "lat": 58.3204387,
+    "lon": 26.6236713
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480136",
+    "name": "Külitse järve",
+    "code": "7800394-1",
+    "lat": 58.3237933,
+    "lon": 26.6211099
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480157",
+    "name": "Lange",
+    "code": "7800417-1",
+    "lat": 58.2921063,
+    "lon": 26.7638868
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480158",
+    "name": "Lange",
+    "code": "7800418-1",
+    "lat": 58.2924511,
+    "lon": 26.7641464
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480159",
+    "name": "Lao",
+    "code": "7800419-1",
+    "lat": 58.3684517,
+    "lon": 26.798118
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480168",
+    "name": "Lemmatsi",
+    "code": "7800429-1",
+    "lat": 58.3396163,
+    "lon": 26.6536902
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480169",
+    "name": "Lemmatsi",
+    "code": "7800430-1",
+    "lat": 58.3406235,
+    "lon": 26.6560503
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480170",
+    "name": "Lennujaam",
+    "code": "7800431-1",
+    "lat": 58.3107563,
+    "lon": 26.6912048
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480173",
+    "name": "Liivaku",
+    "code": "7800438-1",
+    "lat": 58.32339,
+    "lon": 26.80463
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480174",
+    "name": "Liivaku",
+    "code": "7800439-1",
+    "lat": 58.32376,
+    "lon": 26.80117
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480178",
+    "name": "Lohkva",
+    "code": "7800450-1",
+    "lat": 58.3731376,
+    "lon": 26.7954723
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480179",
+    "name": "Lohkva",
+    "code": "7800451-1",
+    "lat": 58.3732078,
+    "lon": 26.7963705
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480182",
+    "name": "Lombi",
+    "code": "7800454-1",
+    "lat": 58.4439283,
+    "lon": 26.7449899
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480183",
+    "name": "Lombi",
+    "code": "7800455-1",
+    "lat": 58.4441,
+    "lon": 26.7451533
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480201",
+    "name": "Luunja",
+    "code": "7800476-1",
+    "lat": 58.360001,
+    "lon": 26.8939352
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480202",
+    "name": "Luunja",
+    "code": "7800477-1",
+    "lat": 58.3617001,
+    "lon": 26.8913679
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480203",
+    "name": "Keldri",
+    "code": "7800478-1",
+    "lat": 58.359623,
+    "lon": 26.8907899
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480204",
+    "name": "Keldri",
+    "code": "7800480-1",
+    "lat": 58.3592897,
+    "lon": 26.8900326
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480205",
+    "name": "Luunja kool",
+    "code": "7800481-1",
+    "lat": 58.3563544,
+    "lon": 26.8741752
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480206",
+    "name": "Luunja kool",
+    "code": "7800482-1",
+    "lat": 58.3563469,
+    "lon": 26.8727138
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480209",
+    "name": "Lätiküla",
+    "code": "7800485-1",
+    "lat": 58.2918925,
+    "lon": 26.688472
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480210",
+    "name": "Lätiküla",
+    "code": "7800486-1",
+    "lat": 58.2919996,
+    "lon": 26.6883132
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480224",
+    "name": "Maramaa",
+    "code": "7800503-1",
+    "lat": 58.4461219,
+    "lon": 26.6788449
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480225",
+    "name": "Maramaa",
+    "code": "7800504-1",
+    "lat": 58.4451486,
+    "lon": 26.6793908
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480244",
+    "name": "Akvarelli",
+    "code": "7800528-1",
+    "lat": 58.3597634,
+    "lon": 26.7966955
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480245",
+    "name": "Akvarelli",
+    "code": "7800529-1",
+    "lat": 58.3593665,
+    "lon": 26.7965148
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480253",
+    "name": "Metsavahi",
+    "code": "7800538-1",
+    "lat": 58.42771,
+    "lon": 26.7940716
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480254",
+    "name": "Metsavahi",
+    "code": "7800539-1",
+    "lat": 58.4277029,
+    "lon": 26.7947399
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480263",
+    "name": "Muide",
+    "code": "7800550-1",
+    "lat": 58.4053348,
+    "lon": 26.6699128
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480264",
+    "name": "Muide",
+    "code": "7800551-1",
+    "lat": 58.4054058,
+    "lon": 26.6703891
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480267",
+    "name": "Musta tee",
+    "code": "7800554-1",
+    "lat": 58.4140217,
+    "lon": 26.7375223
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480268",
+    "name": "Musta tee",
+    "code": "7800555-1",
+    "lat": 58.4142097,
+    "lon": 26.7402779
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480277",
+    "name": "Mõisavärava",
+    "code": "7800565-1",
+    "lat": 58.4020332,
+    "lon": 26.7417571
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480278",
+    "name": "Mõisavärava",
+    "code": "7800566-1",
+    "lat": 58.4010379,
+    "lon": 26.7397914
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480299",
+    "name": "Märja",
+    "code": "7800587-1",
+    "lat": 58.3620985,
+    "lon": 26.6592734
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480300",
+    "name": "Märja",
+    "code": "7800588-1",
+    "lat": 58.3617858,
+    "lon": 26.6572461
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480303",
+    "name": "Möllatsi",
+    "code": "7800591-1",
+    "lat": 58.4333574,
+    "lon": 26.8178417
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480304",
+    "name": "Möllatsi",
+    "code": "7800592-1",
+    "lat": 58.4330913,
+    "lon": 26.8176744
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480320",
+    "name": "Nõmmiku",
+    "code": "7800613-1",
+    "lat": 58.4194981,
+    "lon": 26.7003832
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480321",
+    "name": "Nõmmiku",
+    "code": "7800614-1",
+    "lat": 58.420594,
+    "lon": 26.699338
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480328",
+    "name": "Näki",
+    "code": "7800624-1",
+    "lat": 58.3278517,
+    "lon": 26.6432212
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480329",
+    "name": "Näki",
+    "code": "7800625-1",
+    "lat": 58.3271033,
+    "lon": 26.6418306
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480330",
+    "name": "Oja",
+    "code": "7800626-1",
+    "lat": 58.3730205,
+    "lon": 26.8839215
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480331",
+    "name": "Oja",
+    "code": "7800627-1",
+    "lat": 58.3734759,
+    "lon": 26.8836498
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480342",
+    "name": "Paju",
+    "code": "7800638-1",
+    "lat": 58.3798654,
+    "lon": 26.6555022
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480343",
+    "name": "Paju",
+    "code": "7800639-1",
+    "lat": 58.3800322,
+    "lon": 26.6548018
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480351",
+    "name": "Papli",
+    "code": "7800650-1",
+    "lat": 58.3690043,
+    "lon": 26.8369806
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480352",
+    "name": "Papli",
+    "code": "7800651-1",
+    "lat": 58.3693409,
+    "lon": 26.8363943
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480362",
+    "name": "Peedimäe",
+    "code": "7800663-1",
+    "lat": 58.3549171,
+    "lon": 26.5728692
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480363",
+    "name": "Peedimäe",
+    "code": "7800664-1",
+    "lat": 58.354985,
+    "lon": 26.570594
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480370",
+    "name": "Peruoja",
+    "code": "7800671-1",
+    "lat": 58.3731178,
+    "lon": 26.8620372
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480371",
+    "name": "Peruoja",
+    "code": "7800672-1",
+    "lat": 58.3729152,
+    "lon": 26.8638421
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480376",
+    "name": "Pihva",
+    "code": "7800677-1",
+    "lat": 58.3537367,
+    "lon": 26.6015852
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480377",
+    "name": "Pihva",
+    "code": "7800678-1",
+    "lat": 58.3539697,
+    "lon": 26.597204
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480384",
+    "name": "Poldri",
+    "code": "7800689-1",
+    "lat": 58.32892,
+    "lon": 26.74163
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480385",
+    "name": "Poldri",
+    "code": "7800690-1",
+    "lat": 58.32846,
+    "lon": 26.74367
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480419",
+    "name": "Põvvatu",
+    "code": "7800732-1",
+    "lat": 58.3730395,
+    "lon": 26.8201439
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480420",
+    "name": "Põvvatu",
+    "code": "7800733-1",
+    "lat": 58.3730769,
+    "lon": 26.8182514
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480427",
+    "name": "Rahinge",
+    "code": "7800740-1",
+    "lat": 58.3817243,
+    "lon": 26.6196579
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480428",
+    "name": "Rahinge",
+    "code": "7800741-1",
+    "lat": 58.3814844,
+    "lon": 26.6201957
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480429",
+    "name": "Rahinge kool",
+    "code": "7800742-1",
+    "lat": 58.3854933,
+    "lon": 26.6102428
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480430",
+    "name": "Rahinge kool",
+    "code": "7800743-1",
+    "lat": 58.3857903,
+    "lon": 26.6099937
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480431",
+    "name": "Ranna",
+    "code": "7800746-1",
+    "lat": 58.3593002,
+    "lon": 26.6431716
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480432",
+    "name": "Ranna",
+    "code": "7800747-1",
+    "lat": 58.3588791,
+    "lon": 26.6401484
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480433",
+    "name": "Ranna tee",
+    "code": "7800748-1",
+    "lat": 58.4367729,
+    "lon": 26.6807404
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480434",
+    "name": "Ranna tee",
+    "code": "7800749-1",
+    "lat": 58.4372938,
+    "lon": 26.6811933
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480444",
+    "name": "Reinu",
+    "code": "7800761-1",
+    "lat": 58.3792339,
+    "lon": 26.8855499
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480445",
+    "name": "Reinu",
+    "code": "7800762-1",
+    "lat": 58.3784581,
+    "lon": 26.8848843
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480475",
+    "name": "Rähni",
+    "code": "7800802-1",
+    "lat": 58.4104198,
+    "lon": 26.6296273
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480476",
+    "name": "Rähni",
+    "code": "7800803-1",
+    "lat": 58.4103702,
+    "lon": 26.6303418
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480478",
+    "name": "Rätsepa",
+    "code": "7800806-1",
+    "lat": 58.4231562,
+    "lon": 26.8609822
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480479",
+    "name": "Rätsepa",
+    "code": "7800807-1",
+    "lat": 58.4238471,
+    "lon": 26.8598253
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480556",
+    "name": "Sopaku",
+    "code": "7800899-1",
+    "lat": 58.4173241,
+    "lon": 26.762567
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480557",
+    "name": "Sopaku",
+    "code": "7800900-1",
+    "lat": 58.4179303,
+    "lon": 26.7648689
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480561",
+    "name": "Suurekivi",
+    "code": "7800906-1",
+    "lat": 58.32641,
+    "lon": 26.78194
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480562",
+    "name": "Suurekivi",
+    "code": "7800907-1",
+    "lat": 58.32591,
+    "lon": 26.78401
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480597",
+    "name": "Tiksoja",
+    "code": "7800952-1",
+    "lat": 58.4083388,
+    "lon": 26.6538173
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480598",
+    "name": "Tiksoja",
+    "code": "7800953-1",
+    "lat": 58.4085914,
+    "lon": 26.6533236
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480612",
+    "name": "Tuigo kalmistu",
+    "code": "7800969-1",
+    "lat": 58.3037955,
+    "lon": 26.793004
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480613",
+    "name": "Tuigo",
+    "code": "7800970-1",
+    "lat": 58.3114319,
+    "lon": 26.8165576
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480629",
+    "name": "Tõrvandi",
+    "code": "7800991-1",
+    "lat": 58.3222429,
+    "lon": 26.7089895
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480636",
+    "name": "Tüki",
+    "code": "7800998-1",
+    "lat": 58.3884433,
+    "lon": 26.5809322
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480637",
+    "name": "Tüki",
+    "code": "7800999-1",
+    "lat": 58.3884446,
+    "lon": 26.5822027
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480660",
     "name": "Vahi tee",
     "code": "7801029-1",
     "lat": 58.4116758,
     "lon": 26.7213597
   },
   {
-    "gtfsId": "Viro:431170",
-    "name": "Annemõisa",
-    "code": "7820016-1",
-    "lat": 58.3784902,
-    "lon": 26.7760042
+    "gtfsId": "Viro:FTG:Quay:480661",
+    "name": "Vahi tee",
+    "code": "7801030-1",
+    "lat": 58.4110804,
+    "lon": 26.7157659
   },
   {
-    "gtfsId": "Viro:431171",
-    "name": "Tehnoloogiainstituut",
-    "code": "7820281-1",
-    "lat": 58.3666207,
-    "lon": 26.6947885
+    "gtfsId": "Viro:FTG:Quay:480671",
+    "name": "Vanaaseme tee",
+    "code": "7801043-1",
+    "lat": 58.4106232,
+    "lon": 26.6075517
   },
   {
-    "gtfsId": "Viro:431183",
-    "name": "Sahkapuu põik",
-    "code": "7801470-1",
-    "lat": 58.39375,
-    "lon": 26.8255406
+    "gtfsId": "Viro:FTG:Quay:480672",
+    "name": "Vanaaseme tee",
+    "code": "7801044-1",
+    "lat": 58.4108032,
+    "lon": 26.6070035
   },
   {
-    "gtfsId": "Viro:431184",
-    "name": "Põvvatu põik",
-    "code": "7801471-1",
-    "lat": 58.37466,
-    "lon": 26.8250074
+    "gtfsId": "Viro:FTG:Quay:480682",
+    "name": "Vana-Linnavere",
+    "code": "7801054-1",
+    "lat": 58.3337171,
+    "lon": 26.7170385
   },
   {
-    "gtfsId": "Viro:431185",
-    "name": "Nahksepa",
-    "code": "7801472-1",
-    "lat": 58.38121,
-    "lon": 26.827196
+    "gtfsId": "Viro:FTG:Quay:480683",
+    "name": "Vana-Linnavere",
+    "code": "7801055-1",
+    "lat": 58.3334171,
+    "lon": 26.7174227
   },
   {
-    "gtfsId": "Viro:431240",
+    "gtfsId": "Viro:FTG:Quay:480684",
+    "name": "Vanamõisa",
+    "code": "7801056-1",
+    "lat": 58.3638928,
+    "lon": 26.8487964
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480685",
+    "name": "Vanamõisa",
+    "code": "7801057-1",
+    "lat": 58.3633949,
+    "lon": 26.8493653
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480692",
+    "name": "Vangi",
+    "code": "7801064-1",
+    "lat": 58.3048406,
+    "lon": 26.7663257
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480693",
+    "name": "Vangi",
+    "code": "7801065-1",
+    "lat": 58.3050041,
+    "lon": 26.7666878
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480703",
+    "name": "Vasula küla",
+    "code": "7801078-1",
+    "lat": 58.4522015,
+    "lon": 26.7371569
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480704",
+    "name": "Vasula küla",
+    "code": "7801079-1",
+    "lat": 58.4521153,
+    "lon": 26.736982
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480705",
+    "name": "Kärkna tee",
+    "code": "7801080-1",
+    "lat": 58.4539188,
+    "lon": 26.6742396
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480706",
+    "name": "Vasula tee",
+    "code": "7801081-1",
+    "lat": 58.4554907,
+    "lon": 26.6753407
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480707",
+    "name": "Vasula tee",
+    "code": "7801082-1",
+    "lat": 58.4557017,
+    "lon": 26.6755657
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480708",
+    "name": "Kärkna tee",
+    "code": "7801083-1",
+    "lat": 58.4541535,
+    "lon": 26.6737582
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480718",
+    "name": "Veibri",
+    "code": "7801094-1",
+    "lat": 58.3485612,
+    "lon": 26.8064752
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480719",
+    "name": "Veibri",
+    "code": "7801095-1",
+    "lat": 58.3485828,
+    "lon": 26.8059011
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480727",
+    "name": "Vesneri",
+    "code": "7801103-1",
+    "lat": 58.4319812,
+    "lon": 26.8418407
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480728",
+    "name": "Vesneri",
+    "code": "7801104-1",
+    "lat": 58.4311491,
+    "lon": 26.8434954
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:480750",
     "name": "Vorbuse",
     "code": "7801131-1",
     "lat": 58.4201202,
     "lon": 26.6565612
   },
   {
-    "gtfsId": "Viro:431260",
-    "name": "Roopa",
-    "code": "7820225-1",
-    "lat": 58.348722,
-    "lon": 26.6976397
+    "gtfsId": "Viro:FTG:Quay:480751",
+    "name": "Vorbuse",
+    "code": "7801132-1",
+    "lat": 58.420507,
+    "lon": 26.6567224
   },
   {
-    "gtfsId": "Viro:431261",
-    "name": "Kopli",
-    "code": "7820098-1",
-    "lat": 58.3485892,
-    "lon": 26.7098912
+    "gtfsId": "Viro:FTG:Quay:480752",
+    "name": "Vorbuse tee",
+    "code": "7801133-1",
+    "lat": 58.4010657,
+    "lon": 26.6828207
   },
   {
-    "gtfsId": "Viro:431262",
-    "name": "Mesika",
-    "code": "7820147-1",
-    "lat": 58.3501609,
-    "lon": 26.7071204
+    "gtfsId": "Viro:FTG:Quay:480753",
+    "name": "Vorbuse tee",
+    "code": "7801134-1",
+    "lat": 58.3998266,
+    "lon": 26.6840538
   },
   {
-    "gtfsId": "Viro:431263",
-    "name": "Tehase",
-    "code": "7820279-1",
-    "lat": 58.3614305,
-    "lon": 26.7339259
+    "gtfsId": "Viro:FTG:Quay:480779",
+    "name": "Õunaaia",
+    "code": "7801162-1",
+    "lat": 58.466069,
+    "lon": 26.7019557
   },
   {
-    "gtfsId": "Viro:431264",
-    "name": "Luha",
-    "code": "7820135-1",
-    "lat": 58.3722363,
-    "lon": 26.753619
+    "gtfsId": "Viro:FTG:Quay:480780",
+    "name": "Õunaaia",
+    "code": "7801163-1",
+    "lat": 58.4663597,
+    "lon": 26.703722
   },
   {
-    "gtfsId": "Viro:431265",
-    "name": "Kraavi",
-    "code": "7820100-1",
-    "lat": 58.3537767,
-    "lon": 26.7082036
+    "gtfsId": "Viro:FTG:Quay:480783",
+    "name": "Ülenurme keskus",
+    "code": "7801168-1",
+    "lat": 58.3151182,
+    "lon": 26.7209307
   },
   {
-    "gtfsId": "Viro:431266",
-    "name": "Soola",
-    "code": "7820248-1",
-    "lat": 58.3774619,
-    "lon": 26.7301979
+    "gtfsId": "Viro:FTG:Quay:480784",
+    "name": "Ülenurme gümnaasium",
+    "code": "7801169-1",
+    "lat": 58.3228746,
+    "lon": 26.7215161
   },
   {
-    "gtfsId": "Viro:431267",
-    "name": "Visa hall",
-    "code": "7820184-1",
-    "lat": 58.3785467,
-    "lon": 26.6837054
+    "gtfsId": "Viro:FTG:Quay:480788",
+    "name": "Tuigo tee",
+    "code": "7801173-1",
+    "lat": 58.3179007,
+    "lon": 26.8178373
   },
   {
-    "gtfsId": "Viro:431268",
-    "name": "Tartu Maja III",
-    "code": "7820272-1",
-    "lat": 58.38204,
-    "lon": 26.6856793
+    "gtfsId": "Viro:FTG:Quay:480789",
+    "name": "Tuigo tee",
+    "code": "7801174-1",
+    "lat": 58.3180524,
+    "lon": 26.8174822
   },
   {
-    "gtfsId": "Viro:431269",
-    "name": "Raudteejaam",
-    "code": "7820208-1",
-    "lat": 58.3739745,
-    "lon": 26.7068214
+    "gtfsId": "Viro:FTG:Quay:480790",
+    "name": "Ülenurme gümnaasium",
+    "code": "7801175-1",
+    "lat": 58.321856,
+    "lon": 26.7212454
   },
   {
-    "gtfsId": "Viro:431270",
-    "name": "Näituse",
-    "code": "7820167-1",
-    "lat": 58.3789342,
-    "lon": 26.7084644
+    "gtfsId": "Viro:FTG:Quay:480791",
+    "name": "Männi",
+    "code": "7801176-1",
+    "lat": 58.3059907,
+    "lon": 26.7233808
   },
   {
-    "gtfsId": "Viro:431271",
-    "name": "Taara pst.",
-    "code": "7820259-1",
-    "lat": 58.3814078,
-    "lon": 26.7035445
+    "gtfsId": "Viro:FTG:Quay:480796",
+    "name": "Vasula aed",
+    "code": "7801181-1",
+    "lat": 58.461192,
+    "lon": 26.7299997
   },
   {
-    "gtfsId": "Viro:431272",
-    "name": "Hiie",
-    "code": "7820042-1",
-    "lat": 58.3831698,
-    "lon": 26.6967341
+    "gtfsId": "Viro:FTG:Quay:480797",
+    "name": "Vasula aed",
+    "code": "7801182-1",
+    "lat": 58.4608334,
+    "lon": 26.7300005
   },
   {
-    "gtfsId": "Viro:431273",
-    "name": "Lohkva katlamaja",
-    "code": "7820306-1",
-    "lat": 58.3704161,
-    "lon": 26.7913054
+    "gtfsId": "Viro:FTG:Quay:480801",
+    "name": "Haagejärve",
+    "code": "7801191-1",
+    "lat": 58.3474739,
+    "lon": 26.6099439
   },
   {
-    "gtfsId": "Viro:431274",
-    "name": "Lohkva Katlamaja",
-    "code": "7820310-1",
-    "lat": 58.3702907,
-    "lon": 26.7927268
+    "gtfsId": "Viro:FTG:Quay:480802",
+    "name": "Haagejärve",
+    "code": "7801192-1",
+    "lat": 58.348252,
+    "lon": 26.6099011
   },
   {
-    "gtfsId": "Viro:431275",
-    "name": "Uus-Veeriku",
-    "code": "7820311-1",
-    "lat": 58.356588,
-    "lon": 26.7943089
+    "gtfsId": "Viro:FTG:Quay:480803",
+    "name": "Avaste",
+    "code": "7801193-1",
+    "lat": 58.3387603,
+    "lon": 26.6036923
   },
   {
-    "gtfsId": "Viro:431276",
-    "name": "Turu",
-    "code": "7820289-2",
-    "lat": 58.3779208,
-    "lon": 26.7339643
+    "gtfsId": "Viro:FTG:Quay:480804",
+    "name": "Avaste",
+    "code": "7801194-1",
+    "lat": 58.3384271,
+    "lon": 26.6030676
   },
   {
-    "gtfsId": "Viro:431277",
-    "name": "Soola I",
-    "code": "7820249-2",
-    "lat": 58.377313,
-    "lon": 26.7298244
+    "gtfsId": "Viro:FTG:Quay:480805",
+    "name": "Kilgi tee",
+    "code": "7801195-1",
+    "lat": 58.4427944,
+    "lon": 26.8169536
   },
   {
-    "gtfsId": "Viro:431278",
-    "name": "Zoomeedikum",
-    "code": "7820258-2",
-    "lat": 58.3932507,
-    "lon": 26.687403
+    "gtfsId": "Viro:FTG:Quay:480806",
+    "name": "Kilgi tee",
+    "code": "7801196-1",
+    "lat": 58.4416103,
+    "lon": 26.8189014
   },
   {
-    "gtfsId": "Viro:431279",
-    "name": "Võru ring",
-    "code": "7820325-1",
-    "lat": 58.3445811,
-    "lon": 26.7154041
+    "gtfsId": "Viro:FTG:Quay:480809",
+    "name": "Salu tee",
+    "code": "7801199-1",
+    "lat": 58.3824282,
+    "lon": 26.7794758
   },
   {
-    "gtfsId": "Viro:431280",
-    "name": "Ringtee II",
-    "code": "7820318-1",
-    "lat": 58.3423858,
-    "lon": 26.7158962
+    "gtfsId": "Viro:FTG:Quay:480810",
+    "name": "Supsi",
+    "code": "7801200-1",
+    "lat": 58.4015217,
+    "lon": 26.8797464
   },
   {
-    "gtfsId": "Viro:431281",
-    "name": "Ringtee",
-    "code": "7820320-1",
-    "lat": 58.3415116,
-    "lon": 26.7161081
+    "gtfsId": "Viro:FTG:Quay:480811",
+    "name": "Sahkapuu",
+    "code": "7801201-1",
+    "lat": 58.3944152,
+    "lon": 26.826515
   },
   {
-    "gtfsId": "Viro:431282",
-    "name": "Jalaka",
-    "code": "7820314-1",
-    "lat": 58.343154,
-    "lon": 26.723528
+    "gtfsId": "Viro:FTG:Quay:480812",
+    "name": "Sahkapuu",
+    "code": "7801202-1",
+    "lat": 58.3941021,
+    "lon": 26.8240715
   },
   {
-    "gtfsId": "Viro:431283",
-    "name": "Jalaka",
-    "code": "7820315-1",
-    "lat": 58.3428431,
-    "lon": 26.7238158
+    "gtfsId": "Viro:FTG:Quay:480813",
+    "name": "Kähri",
+    "code": "7801203-1",
+    "lat": 58.3957812,
+    "lon": 26.8568537
   },
   {
-    "gtfsId": "Viro:431284",
-    "name": "Tähe",
-    "code": "7820323-1",
-    "lat": 58.3430672,
-    "lon": 26.7295319
+    "gtfsId": "Viro:FTG:Quay:480814",
+    "name": "Kähri",
+    "code": "7801204-1",
+    "lat": 58.3959031,
+    "lon": 26.8564272
   },
   {
-    "gtfsId": "Viro:431285",
-    "name": "Tähe",
-    "code": "7820324-1",
-    "lat": 58.342759,
-    "lon": 26.7302008
+    "gtfsId": "Viro:FTG:Quay:480819",
+    "name": "Rehe",
+    "code": "7801209-1",
+    "lat": 58.3330731,
+    "lon": 26.705919
   },
   {
-    "gtfsId": "Viro:431286",
-    "name": "Turu ring",
-    "code": "7820321-1",
-    "lat": 58.343063,
-    "lon": 26.7369676
+    "gtfsId": "Viro:FTG:Quay:480820",
+    "name": "Rehe",
+    "code": "7801210-1",
+    "lat": 58.3340986,
+    "lon": 26.704805
   },
   {
-    "gtfsId": "Viro:431287",
-    "name": "Turu ring",
-    "code": "7820322-1",
-    "lat": 58.3428079,
-    "lon": 26.7381836
+    "gtfsId": "Viro:FTG:Quay:480821",
+    "name": "Ülevälja",
+    "code": "7801211-1",
+    "lat": 58.3387115,
+    "lon": 26.701688
   },
   {
-    "gtfsId": "Viro:431288",
-    "name": "Kesa",
-    "code": "7820229-2",
-    "lat": 58.3485594,
-    "lon": 26.7048929
+    "gtfsId": "Viro:FTG:Quay:480822",
+    "name": "Ülevälja",
+    "code": "7801212-1",
+    "lat": 58.3395057,
+    "lon": 26.7015236
   },
   {
-    "gtfsId": "Viro:431289",
-    "name": "Kraavi",
-    "code": "7820102-1",
-    "lat": 58.3535015,
-    "lon": 26.7075046
+    "gtfsId": "Viro:FTG:Quay:480835",
+    "name": "Pikamäe",
+    "code": "7801227-1",
+    "lat": 58.4401438,
+    "lon": 26.7473186
   },
   {
-    "gtfsId": "Viro:431290",
-    "name": "Raudteejaam",
-    "code": "7820208-2",
-    "lat": 58.3740126,
-    "lon": 26.7067425
+    "gtfsId": "Viro:FTG:Quay:480836",
+    "name": "Pikamäe",
+    "code": "7801228-1",
+    "lat": 58.4398212,
+    "lon": 26.7472656
   },
   {
-    "gtfsId": "Viro:431291",
-    "name": "Kesklinn IV",
-    "code": "7820085-2",
-    "lat": 58.3775985,
-    "lon": 26.7279281
+    "gtfsId": "Viro:FTG:Quay:480837",
+    "name": "Kaupmehe",
+    "code": "7801229-1",
+    "lat": 58.4074865,
+    "lon": 26.7462175
   },
   {
-    "gtfsId": "Viro:431292",
-    "name": "Kesklinn",
-    "code": "7820088-2",
-    "lat": 58.3771762,
-    "lon": 26.727765
+    "gtfsId": "Viro:FTG:Quay:480838",
+    "name": "Kaupmehe",
+    "code": "7801230-1",
+    "lat": 58.4071951,
+    "lon": 26.7457689
   },
   {
-    "gtfsId": "Viro:431293",
-    "name": "Paju",
-    "code": "7820329-1",
-    "lat": 58.3826116,
-    "lon": 26.7457778
+    "gtfsId": "Viro:FTG:Quay:480851",
+    "name": "Lennu tee",
+    "code": "7801244-1",
+    "lat": 58.3886175,
+    "lon": 26.8034107
   },
   {
-    "gtfsId": "Viro:431294",
-    "name": "Jaama",
-    "code": "7820328-1",
-    "lat": 58.3840735,
-    "lon": 26.7402712
+    "gtfsId": "Viro:FTG:Quay:480860",
+    "name": "Supsi",
+    "code": "7801253-1",
+    "lat": 58.401479,
+    "lon": 26.8792465
   },
   {
-    "gtfsId": "Viro:431295",
-    "name": "Viadukti",
-    "code": "7820330-1",
-    "lat": 58.3563166,
-    "lon": 26.7647708
+    "gtfsId": "Viro:FTG:Quay:480866",
+    "name": "Lennu tee",
+    "code": "7801259-1",
+    "lat": 58.3886007,
+    "lon": 26.8037687
   },
   {
-    "gtfsId": "Viro:431296",
-    "name": "Viadukti",
-    "code": "7820331-1",
-    "lat": 58.3547098,
-    "lon": 26.7627042
+    "gtfsId": "Viro:FTG:Quay:480869",
+    "name": "Kalamajandi",
+    "code": "7801262-1",
+    "lat": 58.3222393,
+    "lon": 26.8156395
   },
   {
-    "gtfsId": "Viro:431297",
-    "name": "Lammi ring",
-    "code": "7820332-1",
-    "lat": 58.3642418,
-    "lon": 26.769189
+    "gtfsId": "Viro:FTG:Quay:480870",
+    "name": "Raamatu",
+    "code": "7801264-1",
+    "lat": 58.32429,
+    "lon": 26.78816
   },
   {
-    "gtfsId": "Viro:431298",
-    "name": "Lammi ring",
-    "code": "7820333-1",
-    "lat": 58.3617242,
-    "lon": 26.771412
+    "gtfsId": "Viro:FTG:Quay:480873",
+    "name": "Vesneri keskus",
+    "code": "7801268-1",
+    "lat": 58.4329945,
+    "lon": 26.8449661
   },
   {
-    "gtfsId": "Viro:431299",
-    "name": "Roosi",
-    "code": "7820334-1",
-    "lat": 58.3897867,
-    "lon": 26.7393294
+    "gtfsId": "Viro:FTG:Quay:480874",
+    "name": "Männi",
+    "code": "7801269-1",
+    "lat": 58.3061255,
+    "lon": 26.7235918
   },
   {
-    "gtfsId": "Viro:431300",
-    "name": "Roosi",
-    "code": "7820335-1",
-    "lat": 58.3892422,
-    "lon": 26.7384028
+    "gtfsId": "Viro:FTG:Quay:480875",
+    "name": "Ilmatsalu kool",
+    "code": "7801270-1",
+    "lat": 58.3876555,
+    "lon": 26.5620527
   },
   {
-    "gtfsId": "Viro:431301",
-    "name": "Hotell Sophia",
-    "code": "7820340-1",
-    "lat": 58.3567784,
-    "lon": 26.6787166
+    "gtfsId": "Viro:FTG:Quay:480876",
+    "name": "Puupilli",
+    "code": "7801271-1",
+    "lat": 58.3657227,
+    "lon": 26.7984797
   },
   {
-    "gtfsId": "Viro:431302",
-    "name": "Roheline park",
-    "code": "7820341-1",
-    "lat": 58.3965297,
-    "lon": 26.6853365
+    "gtfsId": "Viro:FTG:Quay:480877",
+    "name": "Puupilli",
+    "code": "7801272-1",
+    "lat": 58.367194,
+    "lon": 26.798537
   },
   {
-    "gtfsId": "Viro:431303",
-    "name": "Roheline park",
-    "code": "7820341-2",
-    "lat": 58.3967052,
-    "lon": 26.6851502
+    "gtfsId": "Viro:FTG:Quay:480880",
+    "name": "Pärna",
+    "code": "7801275-1",
+    "lat": 58.4036209,
+    "lon": 26.7419035
   },
   {
-    "gtfsId": "Viro:431304",
-    "name": "Kummeli",
-    "code": "7820351-1",
-    "lat": 58.4012616,
-    "lon": 26.7210632
+    "gtfsId": "Viro:FTG:Quay:480881",
+    "name": "Pärna",
+    "code": "7801276-1",
+    "lat": 58.4035154,
+    "lon": 26.7415861
   },
   {
-    "gtfsId": "Viro:431305",
-    "name": "Välja",
-    "code": "7820368-1",
-    "lat": 58.4000384,
-    "lon": 26.7142733
+    "gtfsId": "Viro:FTG:Quay:480892",
+    "name": "Ülenurme keskus",
+    "code": "7801288-1",
+    "lat": 58.3151296,
+    "lon": 26.7214768
   },
   {
-    "gtfsId": "Viro:431306",
-    "name": "Välja",
-    "code": "7820369-1",
-    "lat": 58.4001663,
-    "lon": 26.714476
+    "gtfsId": "Viro:FTG:Quay:480893",
+    "name": "Külitse järve",
+    "code": "7801289-1",
+    "lat": 58.3237567,
+    "lon": 26.6208662
   },
   {
-    "gtfsId": "Viro:431307",
-    "name": "Sinepi",
-    "code": "7820363-1",
-    "lat": 58.4026563,
-    "lon": 26.7163669
+    "gtfsId": "Viro:FTG:Quay:480928",
+    "name": "Arroli",
+    "code": "7801327-1",
+    "lat": 58.33227,
+    "lon": 26.60171
   },
   {
-    "gtfsId": "Viro:431308",
-    "name": "Sinepi",
-    "code": "7820364-1",
-    "lat": 58.4026746,
-    "lon": 26.7159603
+    "gtfsId": "Viro:FTG:Quay:480929",
+    "name": "Arroli",
+    "code": "7801328-1",
+    "lat": 58.33135,
+    "lon": 26.60225
   },
   {
-    "gtfsId": "Viro:431309",
-    "name": "Melissi",
-    "code": "7820357-1",
-    "lat": 58.4018411,
-    "lon": 26.7222109
+    "gtfsId": "Viro:FTG:Quay:480930",
+    "name": "Saariku",
+    "code": "7801329-1",
+    "lat": 58.34619,
+    "lon": 26.66631
   },
   {
-    "gtfsId": "Viro:431310",
-    "name": "Melissi",
-    "code": "7820358-1",
-    "lat": 58.4019184,
-    "lon": 26.7213516
+    "gtfsId": "Viro:FTG:Quay:480931",
+    "name": "Saariku",
+    "code": "7801330-1",
+    "lat": 58.3459,
+    "lon": 26.66475
   },
   {
-    "gtfsId": "Viro:431311",
-    "name": "Mõisapargi",
-    "code": "7820359-1",
-    "lat": 58.3998979,
-    "lon": 26.729291
+    "gtfsId": "Viro:FTG:Quay:480952",
+    "name": "Tõrvandi tee",
+    "code": "7801361-1",
+    "lat": 58.3223914,
+    "lon": 26.7205779
   },
   {
-    "gtfsId": "Viro:431312",
-    "name": "Killustiku",
-    "code": "7820349-1",
-    "lat": 58.3973251,
-    "lon": 26.7342705
-  },
-  {
-    "gtfsId": "Viro:431313",
-    "name": "Linnupargi",
-    "code": "7820355-1",
-    "lat": 58.3663165,
-    "lon": 26.7625864
-  },
-  {
-    "gtfsId": "Viro:431314",
-    "name": "Linnupargi",
-    "code": "7820356-1",
-    "lat": 58.3666717,
-    "lon": 26.761299
-  },
-  {
-    "gtfsId": "Viro:431315",
-    "name": "Puidu",
-    "code": "7820361-1",
-    "lat": 58.3911417,
-    "lon": 26.6800895
-  },
-  {
-    "gtfsId": "Viro:431316",
-    "name": "Puidu",
-    "code": "7820362-1",
-    "lat": 58.3909365,
-    "lon": 26.6794611
-  },
-  {
-    "gtfsId": "Viro:431317",
-    "name": "Kaubabaas",
-    "code": "7820348-1",
-    "lat": 58.3854552,
-    "lon": 26.6805502
-  },
-  {
-    "gtfsId": "Viro:431318",
-    "name": "Laululava",
-    "code": "7820352-1",
-    "lat": 58.3890063,
-    "lon": 26.7049524
-  },
-  {
-    "gtfsId": "Viro:431319",
-    "name": "Piiri",
-    "code": "7820360-1",
-    "lat": 58.388259,
-    "lon": 26.7088574
-  },
-  {
-    "gtfsId": "Viro:431320",
-    "name": "Herne",
-    "code": "7820347-1",
-    "lat": 58.3862746,
-    "lon": 26.7140249
-  },
-  {
-    "gtfsId": "Viro:431321",
-    "name": "Kroonuaia",
-    "code": "7820350-1",
-    "lat": 58.3859291,
-    "lon": 26.7195258
-  },
-  {
-    "gtfsId": "Viro:431322",
-    "name": "Linda",
-    "code": "7820354-1",
-    "lat": 58.3671024,
-    "lon": 26.729717
-  },
-  {
-    "gtfsId": "Viro:431323",
-    "name": "Eha",
-    "code": "7820345-1",
-    "lat": 58.3702702,
-    "lon": 26.727561
-  },
-  {
-    "gtfsId": "Viro:431324",
-    "name": "Lille",
-    "code": "7820353-1",
-    "lat": 58.3736677,
-    "lon": 26.7249005
-  },
-  {
-    "gtfsId": "Viro:431325",
-    "name": "Teguri",
-    "code": "7820365-1",
-    "lat": 58.3618259,
-    "lon": 26.7212519
-  },
-  {
-    "gtfsId": "Viro:431326",
-    "name": "Teguri",
-    "code": "7820366-1",
-    "lat": 58.3609293,
-    "lon": 26.7212414
-  },
-  {
-    "gtfsId": "Viro:431327",
-    "name": "Saekoja",
-    "code": "7820370-1",
-    "lat": 58.3635531,
-    "lon": 26.7346507
-  },
-  {
-    "gtfsId": "Viro:431328",
-    "name": "Ahhaa",
-    "code": "7820371-1",
-    "lat": 58.3769713,
-    "lon": 26.7335596
-  },
-  {
-    "gtfsId": "Viro:431329",
-    "name": "Ropka tee",
-    "code": "7820372-1",
-    "lat": 58.3559057,
-    "lon": 26.7408544
-  },
-  {
-    "gtfsId": "Viro:431330",
-    "name": "Klaose",
-    "code": "7820374-1",
-    "lat": 58.406409,
-    "lon": 26.7038608
-  },
-  {
-    "gtfsId": "Viro:431331",
-    "name": "Erm",
-    "code": "7801360-1",
-    "lat": 58.3936179,
-    "lon": 26.7457462
-  },
-  {
-    "gtfsId": "Viro:431332",
-    "name": "Erm",
-    "code": "7801359-1",
-    "lat": 58.3940795,
-    "lon": 26.7448456
-  },
-  {
-    "gtfsId": "Viro:431333",
-    "name": "Raadiraja",
-    "code": "7801348-1",
-    "lat": 58.3951232,
-    "lon": 26.7544216
-  },
-  {
-    "gtfsId": "Viro:431334",
-    "name": "Raadiraja",
-    "code": "7801349-1",
-    "lat": 58.3953839,
-    "lon": 26.7553274
-  },
-  {
-    "gtfsId": "Viro:431335",
-    "name": "Nõlvakaare",
-    "code": "7801350-1",
-    "lat": 58.406342,
-    "lon": 26.7518523
-  },
-  {
-    "gtfsId": "Viro:431336",
-    "name": "Nõlvakaare",
-    "code": "7801351-1",
-    "lat": 58.4066694,
-    "lon": 26.7510381
-  },
-  {
-    "gtfsId": "Viro:431338",
-    "name": "Uus-Veeriku",
-    "code": "7820376-1",
-    "lat": 58.3549133,
-    "lon": 26.7924968
-  },
-  {
-    "gtfsId": "Viro:431339",
-    "name": "Raatuse",
-    "code": "7820377-1",
-    "lat": 58.382438,
-    "lon": 26.7324849
-  },
-  {
-    "gtfsId": "Viro:431340",
-    "name": "Vahi tööstuspark",
-    "code": "7801031-1",
-    "lat": 58.4176642,
-    "lon": 26.7215993
-  },
-  {
-    "gtfsId": "Viro:431341",
-    "name": "Savioja",
-    "code": "7801390-1",
-    "lat": 58.4159686,
-    "lon": 26.7254775
-  },
-  {
-    "gtfsId": "Viro:431342",
-    "name": "Savioja",
-    "code": "7801391-1",
-    "lat": 58.4157219,
-    "lon": 26.7252454
-  },
-  {
-    "gtfsId": "Viro:431343",
-    "name": "Savimäe",
-    "code": "7801388-1",
-    "lat": 58.4140788,
-    "lon": 26.7188592
-  },
-  {
-    "gtfsId": "Viro:431344",
-    "name": "Savimäe",
-    "code": "7801389-1",
-    "lat": 58.4141361,
-    "lon": 26.7191195
-  },
-  {
-    "gtfsId": "Viro:431345",
-    "name": "Vahipargi",
-    "code": "7801386-1",
-    "lat": 58.4124244,
-    "lon": 26.7180625
-  },
-  {
-    "gtfsId": "Viro:431346",
-    "name": "Vahipargi",
-    "code": "7801387-1",
-    "lat": 58.4125737,
-    "lon": 26.7178001
-  },
-  {
-    "gtfsId": "Viro:431347",
-    "name": "Mõisa puiestee",
-    "code": "7801392-1",
-    "lat": 58.4066446,
-    "lon": 26.7211086
-  },
-  {
-    "gtfsId": "Viro:431348",
-    "name": "Mõisa puiestee",
-    "code": "7801393-1",
-    "lat": 58.4070292,
-    "lon": 26.7207681
-  },
-  {
-    "gtfsId": "Viro:431349",
-    "name": "Erminurme",
-    "code": "7801394-1",
-    "lat": 58.3995103,
-    "lon": 26.7546202
-  },
-  {
-    "gtfsId": "Viro:431350",
-    "name": "Erminurme",
-    "code": "7801395-1",
-    "lat": 58.3998005,
-    "lon": 26.754078
-  },
-  {
-    "gtfsId": "Viro:431351",
-    "name": "Vahi tööstuspark",
-    "code": "7801031-2",
-    "lat": 58.4176654,
-    "lon": 26.7217503
-  },
-  {
-    "gtfsId": "Viro:431352",
-    "name": "Kvartsi",
-    "code": "7820378-1",
-    "lat": 58.35183,
-    "lon": 26.68813
-  },
-  {
-    "gtfsId": "Viro:431353",
-    "name": "Kvartsi",
-    "code": "7820379-1",
-    "lat": 58.3512209,
-    "lon": 26.6886289
-  },
-  {
-    "gtfsId": "Viro:431354",
+    "gtfsId": "Viro:FTG:Quay:480982",
     "name": "Soojuse tee",
     "code": "7801401-1",
     "lat": 58.370982,
     "lon": 26.784992
   },
   {
-    "gtfsId": "Viro:431355",
+    "gtfsId": "Viro:FTG:Quay:480983",
     "name": "Soojuse tee",
     "code": "7801402-1",
     "lat": 58.371063,
     "lon": 26.785285
   },
   {
-    "gtfsId": "Viro:431356",
-    "name": "Järveääre",
-    "code": "7801409-1",
-    "lat": 58.4240219,
-    "lon": 26.765533
+    "gtfsId": "Viro:FTG:Quay:480994",
+    "name": "Vahtrapuu tee",
+    "code": "7801414-1",
+    "lat": 58.4605641,
+    "lon": 26.6875066
   },
   {
-    "gtfsId": "Viro:431357",
-    "name": "Õssu",
-    "code": "7801161-2",
-    "lat": 58.3634414,
-    "lon": 26.648988
+    "gtfsId": "Viro:FTG:Quay:480995",
+    "name": "Vahtrapuu tee",
+    "code": "7801415-1",
+    "lat": 58.4597131,
+    "lon": 26.6854568
   },
   {
-    "gtfsId": "Viro:431358",
-    "name": "Lammimõisa",
-    "code": "7820382-1",
-    "lat": 58.3663758,
-    "lon": 26.768107
+    "gtfsId": "Viro:FTG:Quay:480999",
+    "name": "Kullerkupu",
+    "code": "7801419-1",
+    "lat": 58.3246278,
+    "lon": 26.6120813
   },
   {
-    "gtfsId": "Viro:431359",
-    "name": "Lammimõisa",
-    "code": "7820383-1",
-    "lat": 58.3672347,
-    "lon": 26.7686437
+    "gtfsId": "Viro:FTG:Quay:481000",
+    "name": "Kullerkupu",
+    "code": "7801420-1",
+    "lat": 58.3255105,
+    "lon": 26.6112125
   },
   {
-    "gtfsId": "Viro:431360",
-    "name": "Kvissentali",
-    "code": "7820116-2",
-    "lat": 58.4064943,
-    "lon": 26.696627
+    "gtfsId": "Viro:FTG:Quay:481006",
+    "name": "Kivimetsa tee",
+    "code": "7801426-1",
+    "lat": 58.3568714,
+    "lon": 26.6592422
   },
   {
-    "gtfsId": "Viro:431361",
-    "name": "Päevakivi",
-    "code": "7820388-1",
-    "lat": 58.3475563,
-    "lon": 26.6867223
+    "gtfsId": "Viro:FTG:Quay:481007",
+    "name": "Kivimetsa tee",
+    "code": "7801427-1",
+    "lat": 58.356642,
+    "lon": 26.659276
   },
   {
-    "gtfsId": "Viro:431362",
-    "name": "Päevakivi",
-    "code": "7820387-1",
-    "lat": 58.34859,
-    "lon": 26.68802
+    "gtfsId": "Viro:FTG:Quay:481008",
+    "name": "Väike-Näki",
+    "code": "7801428-1",
+    "lat": 58.3218174,
+    "lon": 26.6725911
   },
   {
-    "gtfsId": "Viro:431363",
-    "name": "Klaose",
-    "code": "7820389-1",
-    "lat": 58.4064285,
-    "lon": 26.7029425
+    "gtfsId": "Viro:FTG:Quay:481009",
+    "name": "Väike-Näki",
+    "code": "7801429-1",
+    "lat": 58.3226659,
+    "lon": 26.6726231
   },
   {
-    "gtfsId": "Viro:431364",
-    "name": "Lehe",
-    "code": "7820390-1",
-    "lat": 58.3866749,
-    "lon": 26.7585521
+    "gtfsId": "Viro:FTG:Quay:481010",
+    "name": "Kuuse",
+    "code": "7801430-1",
+    "lat": 58.3302411,
+    "lon": 26.6740102
   },
   {
-    "gtfsId": "Viro:431365",
-    "name": "Lehe",
-    "code": "7820391-1",
-    "lat": 58.3867105,
-    "lon": 26.7584004
+    "gtfsId": "Viro:FTG:Quay:481011",
+    "name": "Kuuse",
+    "code": "7801431-1",
+    "lat": 58.3304885,
+    "lon": 26.6741841
   },
   {
-    "gtfsId": "Viro:431366",
-    "name": "Varsa",
-    "code": "7820392-1",
-    "lat": 58.349876,
-    "lon": 26.7680385
+    "gtfsId": "Viro:FTG:Quay:481012",
+    "name": "Tiigrisilma",
+    "code": "7801432-1",
+    "lat": 58.3477766,
+    "lon": 26.6545052
   },
   {
-    "gtfsId": "Viro:431367",
-    "name": "Varsa",
-    "code": "7820393-1",
-    "lat": 58.3508093,
-    "lon": 26.7675861
+    "gtfsId": "Viro:FTG:Quay:481013",
+    "name": "Tiigrisilma",
+    "code": "7801433-1",
+    "lat": 58.3469836,
+    "lon": 26.6551073
   },
   {
-    "gtfsId": "Viro:431368",
-    "name": "Tüve",
-    "code": "7820394-1",
-    "lat": 58.384886,
-    "lon": 26.7569505
+    "gtfsId": "Viro:FTG:Quay:481019",
+    "name": "Haaslava kauplus",
+    "code": "7801447-1",
+    "lat": 58.3239953,
+    "lon": 26.8024771
   },
   {
-    "gtfsId": "Viro:431369",
-    "name": "Tüve",
-    "code": "7820395-1",
-    "lat": 58.3849812,
-    "lon": 26.7568456
+    "gtfsId": "Viro:FTG:Quay:481025",
+    "name": "Aia",
+    "code": "7801454-1",
+    "lat": 58.3199324,
+    "lon": 26.7039685
   },
   {
-    "gtfsId": "Viro:431370",
-    "name": "Puiestee",
-    "code": "7820396-1",
-    "lat": 58.3840415,
-    "lon": 26.7440903
+    "gtfsId": "Viro:FTG:Quay:481032",
+    "name": "Söödi",
+    "code": "7801461-1",
+    "lat": 58.3168112,
+    "lon": 26.6378699
   },
   {
-    "gtfsId": "Viro:431372",
-    "name": "Aida",
-    "code": "7820397-1",
-    "lat": 58.3731552,
-    "lon": 26.7373111
+    "gtfsId": "Viro:FTG:Quay:481033",
+    "name": "Söödi",
+    "code": "7801462-1",
+    "lat": 58.3169938,
+    "lon": 26.6354627
   },
   {
-    "gtfsId": "Viro:431373",
-    "name": "Kivisäki",
-    "code": "7800262-1",
-    "lat": 58.4262598,
-    "lon": 26.6503755
+    "gtfsId": "Viro:FTG:Quay:481034",
+    "name": "Nõlva",
+    "code": "7801463-1",
+    "lat": 58.3375045,
+    "lon": 26.6608143
   },
   {
-    "gtfsId": "Viro:431374",
-    "name": "Soomeküla",
-    "code": "7800891-1",
-    "lat": 58.4445904,
-    "lon": 26.6204936
+    "gtfsId": "Viro:FTG:Quay:481035",
+    "name": "Nõlva",
+    "code": "7801464-1",
+    "lat": 58.337845,
+    "lon": 26.6602142
   },
   {
-    "gtfsId": "Viro:431378",
-    "name": "Autokeskus",
-    "code": "7820022-1",
-    "lat": 58.3553663,
-    "lon": 26.7196715
+    "gtfsId": "Viro:FTG:Quay:481036",
+    "name": "Hiieküla",
+    "code": "7801465-1",
+    "lat": 58.3730263,
+    "lon": 26.6430258
   },
   {
-    "gtfsId": "Viro:431379",
-    "name": "Autokeskus",
-    "code": "7820023-1",
-    "lat": 58.3551196,
-    "lon": 26.7170051
+    "gtfsId": "Viro:FTG:Quay:481039",
+    "name": "Sahkapuu põik",
+    "code": "7801470-1",
+    "lat": 58.39375,
+    "lon": 26.8255406
   },
   {
-    "gtfsId": "Viro:431380",
-    "name": "Betooni",
-    "code": "7820024-1",
-    "lat": 58.3836082,
-    "lon": 26.6913245
+    "gtfsId": "Viro:FTG:Quay:481040",
+    "name": "Põvvatu põik",
+    "code": "7801471-1",
+    "lat": 58.37466,
+    "lon": 26.8250074
   },
   {
-    "gtfsId": "Viro:431381",
-    "name": "Betooni",
-    "code": "7820025-1",
-    "lat": 58.3835782,
-    "lon": 26.6915908
+    "gtfsId": "Viro:FTG:Quay:481041",
+    "name": "Nahksepa",
+    "code": "7801472-1",
+    "lat": 58.38121,
+    "lon": 26.827196
   },
   {
-    "gtfsId": "Viro:431382",
-    "name": "E-Kaubamaja",
-    "code": "7820032-1",
-    "lat": 58.3590712,
-    "lon": 26.7308899
-  },
-  {
-    "gtfsId": "Viro:431383",
-    "name": "E-Kaubamaja",
-    "code": "7820033-1",
-    "lat": 58.3584934,
-    "lon": 26.7307822
-  },
-  {
-    "gtfsId": "Viro:431384",
-    "name": "Eeden",
-    "code": "7820027-1",
-    "lat": 58.373833,
-    "lon": 26.7513613
-  },
-  {
-    "gtfsId": "Viro:431385",
-    "name": "Eeden",
-    "code": "7820028-1",
-    "lat": 58.3738068,
-    "lon": 26.7523417
-  },
-  {
-    "gtfsId": "Viro:431386",
-    "name": "Eha",
-    "code": "7820077-1",
-    "lat": 58.3698114,
-    "lon": 26.7277942
-  },
-  {
-    "gtfsId": "Viro:431387",
-    "name": "Kasteheina",
-    "code": "7820080-1",
-    "lat": 58.3492401,
-    "lon": 26.7874891
-  },
-  {
-    "gtfsId": "Viro:431388",
-    "name": "Kasteheina",
-    "code": "7820081-1",
-    "lat": 58.3493063,
-    "lon": 26.787719
-  },
-  {
-    "gtfsId": "Viro:431389",
-    "name": "Kaubabaas",
-    "code": "7820082-1",
-    "lat": 58.3856959,
-    "lon": 26.6805719
-  },
-  {
-    "gtfsId": "Viro:431390",
-    "name": "Kaubajaam",
-    "code": "7820083-1",
-    "lat": 58.3697246,
-    "lon": 26.7074461
-  },
-  {
-    "gtfsId": "Viro:431391",
-    "name": "Kesklinn VI",
-    "code": "7820084-1",
-    "lat": 58.3769096,
-    "lon": 26.72651
-  },
-  {
-    "gtfsId": "Viro:431392",
-    "name": "Kesklinn V",
-    "code": "7820085-1",
-    "lat": 58.3774234,
-    "lon": 26.7275562
-  },
-  {
-    "gtfsId": "Viro:431393",
-    "name": "Kaunase puiestee",
-    "code": "7820086-1",
-    "lat": 58.3715483,
-    "lon": 26.7665181
-  },
-  {
-    "gtfsId": "Viro:431394",
-    "name": "Annelinna keskus",
-    "code": "7820014-1",
-    "lat": 58.3704532,
-    "lon": 26.7667044
-  },
-  {
-    "gtfsId": "Viro:431395",
-    "name": "Kaunase puiestee",
-    "code": "7820087-1",
-    "lat": 58.3716627,
-    "lon": 26.7638548
-  },
-  {
-    "gtfsId": "Viro:431396",
-    "name": "Kesklinn II",
-    "code": "7820088-1",
-    "lat": 58.3772402,
-    "lon": 26.7279019
-  },
-  {
-    "gtfsId": "Viro:431397",
-    "name": "Kesklinn III",
-    "code": "7820089-1",
-    "lat": 58.3775152,
-    "lon": 26.7285696
-  },
-  {
-    "gtfsId": "Viro:431398",
-    "name": "Linnamuuseum",
-    "code": "7820093-1",
-    "lat": 58.3825316,
-    "lon": 26.7280689
-  },
-  {
-    "gtfsId": "Viro:431399",
-    "name": "Kivilinna",
-    "code": "7820095-1",
-    "lat": 58.3800279,
-    "lon": 26.7638711
-  },
-  {
-    "gtfsId": "Viro:431400",
-    "name": "Kloostri",
-    "code": "7820096-1",
-    "lat": 58.3840782,
-    "lon": 26.7164925
-  },
-  {
-    "gtfsId": "Viro:431401",
-    "name": "Kopli",
-    "code": "7820099-1",
-    "lat": 58.348631,
-    "lon": 26.7101061
-  },
-  {
-    "gtfsId": "Viro:431402",
-    "name": "Kraavikalda",
-    "code": "7820103-1",
-    "lat": 58.3466672,
-    "lon": 26.7739353
-  },
-  {
-    "gtfsId": "Viro:431403",
-    "name": "Kraavikalda",
-    "code": "7820104-1",
-    "lat": 58.3471246,
-    "lon": 26.7732928
-  },
-  {
-    "gtfsId": "Viro:431404",
-    "name": "Kreutzwaldi",
-    "code": "7820105-1",
-    "lat": 58.3856589,
-    "lon": 26.7005575
-  },
-  {
-    "gtfsId": "Viro:431405",
-    "name": "Kreutzwaldi",
-    "code": "7820106-1",
-    "lat": 58.3854715,
-    "lon": 26.7016431
-  },
-  {
-    "gtfsId": "Viro:431406",
-    "name": "Kroonuaia",
-    "code": "7820107-1",
-    "lat": 58.3850985,
-    "lon": 26.7194671
-  },
-  {
-    "gtfsId": "Viro:431407",
-    "name": "Kruusamäe",
-    "code": "7820108-1",
-    "lat": 58.398325,
-    "lon": 26.7236367
-  },
-  {
-    "gtfsId": "Viro:431408",
-    "name": "Lammi",
-    "code": "7820122-1",
-    "lat": 58.3593554,
-    "lon": 26.7777861
-  },
-  {
-    "gtfsId": "Viro:431409",
-    "name": "Lammi",
-    "code": "7820123-1",
-    "lat": 58.3595404,
-    "lon": 26.7778517
-  },
-  {
-    "gtfsId": "Viro:431410",
-    "name": "Laululava",
-    "code": "7820125-1",
-    "lat": 58.3891952,
-    "lon": 26.7047036
-  },
-  {
-    "gtfsId": "Viro:431411",
-    "name": "Lembitu",
-    "code": "7820126-1",
-    "lat": 58.3692925,
-    "lon": 26.7107381
-  },
-  {
-    "gtfsId": "Viro:431412",
-    "name": "Lemmatsi",
-    "code": "7820127-1",
-    "lat": 58.359238,
-    "lon": 26.7028669
-  },
-  {
-    "gtfsId": "Viro:431413",
-    "name": "Linda",
-    "code": "7820129-1",
-    "lat": 58.3669492,
-    "lon": 26.7296752
-  },
-  {
-    "gtfsId": "Viro:431414",
-    "name": "Ilmatsalu",
-    "code": "7820130-1",
-    "lat": 58.3771345,
-    "lon": 26.6888988
-  },
-  {
-    "gtfsId": "Viro:431415",
-    "name": "Ilmatsalu",
-    "code": "7820131-1",
-    "lat": 58.3767542,
-    "lon": 26.6903543
-  },
-  {
-    "gtfsId": "Viro:431416",
-    "name": "Kruusamäe",
-    "code": "7820109-1",
-    "lat": 58.3982076,
-    "lon": 26.7245813
-  },
-  {
-    "gtfsId": "Viro:431417",
-    "name": "Kungla",
-    "code": "7820111-1",
-    "lat": 58.3603288,
-    "lon": 26.7135213
-  },
-  {
-    "gtfsId": "Viro:431418",
-    "name": "Kungla",
-    "code": "7820112-1",
-    "lat": 58.3605213,
-    "lon": 26.7129771
-  },
-  {
-    "gtfsId": "Viro:431419",
-    "name": "Kuperjanovi",
-    "code": "7820113-1",
-    "lat": 58.3759515,
-    "lon": 26.7104388
-  },
-  {
-    "gtfsId": "Viro:431420",
-    "name": "Kuperjanovi",
-    "code": "7820114-1",
-    "lat": 58.3759872,
-    "lon": 26.7103186
-  },
-  {
-    "gtfsId": "Viro:431421",
-    "name": "Kuu",
-    "code": "7820115-1",
-    "lat": 58.3665764,
-    "lon": 26.7362476
-  },
-  {
-    "gtfsId": "Viro:431422",
-    "name": "Kvissentali",
-    "code": "7820116-1",
-    "lat": 58.4065178,
-    "lon": 26.6965782
-  },
-  {
-    "gtfsId": "Viro:431423",
-    "name": "Külmhoone",
-    "code": "7820120-1",
-    "lat": 58.3675086,
-    "lon": 26.7196834
-  },
-  {
-    "gtfsId": "Viro:431424",
-    "name": "Käo",
-    "code": "7820119-1",
-    "lat": 58.3577352,
-    "lon": 26.7039727
-  },
-  {
-    "gtfsId": "Viro:431425",
-    "name": "Lai",
-    "code": "7820121-1",
-    "lat": 58.3832965,
-    "lon": 26.7187471
-  },
-  {
-    "gtfsId": "Viro:431426",
-    "name": "Karete",
-    "code": "7820072-1",
-    "lat": 58.349133,
-    "lon": 26.723408
-  },
-  {
-    "gtfsId": "Viro:431427",
-    "name": "Visa hall",
-    "code": "7820070-1",
-    "lat": 58.3788886,
-    "lon": 26.6840274
-  },
-  {
-    "gtfsId": "Viro:431428",
-    "name": "Karete",
-    "code": "7820073-1",
-    "lat": 58.3500228,
-    "lon": 26.7232052
-  },
-  {
-    "gtfsId": "Viro:431429",
-    "name": "Lõkketule",
-    "code": "7820136-1",
-    "lat": 58.3460434,
-    "lon": 26.7827337
-  },
-  {
-    "gtfsId": "Viro:431430",
-    "name": "Lõkketule",
-    "code": "7820137-1",
-    "lat": 58.3464111,
-    "lon": 26.7835032
-  },
-  {
-    "gtfsId": "Viro:431431",
-    "name": "Kasarmu",
-    "code": "7820075-1",
-    "lat": 58.3865938,
-    "lon": 26.7371989
-  },
-  {
-    "gtfsId": "Viro:431432",
-    "name": "Kasarmu",
-    "code": "7820076-1",
-    "lat": 58.3868514,
-    "lon": 26.7362258
-  },
-  {
-    "gtfsId": "Viro:431433",
-    "name": "Lootuse",
-    "code": "7820134-1",
-    "lat": 58.3694228,
-    "lon": 26.7215238
-  },
-  {
-    "gtfsId": "Viro:431434",
-    "name": "Vallikraavi",
-    "code": "7820240-1",
-    "lat": 58.3765878,
-    "lon": 26.7149197
-  },
-  {
-    "gtfsId": "Viro:431435",
-    "name": "Vallikraavi",
-    "code": "7820241-1",
-    "lat": 58.3766212,
-    "lon": 26.7145735
-  },
-  {
-    "gtfsId": "Viro:431436",
-    "name": "Vaba",
-    "code": "7820252-1",
-    "lat": 58.3655899,
-    "lon": 26.7344872
-  },
-  {
-    "gtfsId": "Viro:431437",
-    "name": "Sõbra",
-    "code": "7820253-1",
-    "lat": 58.3644963,
-    "lon": 26.7350127
-  },
-  {
-    "gtfsId": "Viro:431438",
-    "name": "Karlova kool",
-    "code": "7820074-1",
-    "lat": 58.3717357,
-    "lon": 26.7329498
-  },
-  {
-    "gtfsId": "Viro:431439",
-    "name": "Soinaste II",
-    "code": "7820242-1",
-    "lat": 58.3638942,
-    "lon": 26.6974331
-  },
-  {
-    "gtfsId": "Viro:431440",
-    "name": "Soinaste III",
-    "code": "7820244-1",
-    "lat": 58.3635663,
-    "lon": 26.698779
-  },
-  {
-    "gtfsId": "Viro:431441",
-    "name": "Sõpruse puiestee",
-    "code": "7820257-1",
-    "lat": 58.3811681,
-    "lon": 26.7530318
-  },
-  {
-    "gtfsId": "Viro:431442",
-    "name": "Suur kaar",
-    "code": "7820250-1",
-    "lat": 58.3577432,
-    "lon": 26.7139684
-  },
-  {
-    "gtfsId": "Viro:431443",
-    "name": "Suur kaar",
-    "code": "7820251-1",
-    "lat": 58.3576736,
-    "lon": 26.7136499
-  },
-  {
-    "gtfsId": "Viro:431444",
-    "name": "Zoomeedikum",
-    "code": "7820258-1",
-    "lat": 58.3931165,
-    "lon": 26.6873756
-  },
-  {
-    "gtfsId": "Viro:431445",
-    "name": "Taara pst.",
-    "code": "7820260-1",
-    "lat": 58.3816162,
-    "lon": 26.702713
-  },
-  {
-    "gtfsId": "Viro:431446",
-    "name": "Tamme kool",
-    "code": "7820261-1",
-    "lat": 58.3635769,
-    "lon": 26.7070653
-  },
-  {
-    "gtfsId": "Viro:431447",
-    "name": "Tamme kool",
-    "code": "7820262-1",
-    "lat": 58.3640271,
-    "lon": 26.7065821
-  },
-  {
-    "gtfsId": "Viro:431448",
-    "name": "Kesklinn I",
-    "code": "7820039-1",
-    "lat": 58.3767741,
-    "lon": 26.7268626
-  },
-  {
-    "gtfsId": "Viro:431449",
-    "name": "Herne",
-    "code": "7820041-1",
-    "lat": 58.3859725,
-    "lon": 26.7148557
-  },
-  {
-    "gtfsId": "Viro:431450",
-    "name": "Jannseni",
-    "code": "7820044-1",
-    "lat": 58.3811943,
-    "lon": 26.6949683
-  },
-  {
-    "gtfsId": "Viro:431451",
-    "name": "Hiie",
-    "code": "7820043-1",
-    "lat": 58.3829431,
-    "lon": 26.6965884
-  },
-  {
-    "gtfsId": "Viro:431452",
-    "name": "Jannseni",
-    "code": "7820045-1",
-    "lat": 58.3819429,
-    "lon": 26.693982
-  },
-  {
-    "gtfsId": "Viro:431453",
-    "name": "Hurda",
-    "code": "7820046-1",
-    "lat": 58.3837366,
-    "lon": 26.7085839
-  },
-  {
-    "gtfsId": "Viro:431454",
-    "name": "Hurda",
-    "code": "7820047-1",
-    "lat": 58.3835049,
-    "lon": 26.7096461
-  },
-  {
-    "gtfsId": "Viro:431455",
-    "name": "Ihaste",
-    "code": "7820048-1",
-    "lat": 58.3449341,
-    "lon": 26.7793707
-  },
-  {
-    "gtfsId": "Viro:431456",
-    "name": "Ihaste",
-    "code": "7820049-1",
-    "lat": 58.3448756,
-    "lon": 26.7795839
-  },
-  {
-    "gtfsId": "Viro:431457",
-    "name": "Pallase puiestee",
-    "code": "7820050-1",
-    "lat": 58.3587759,
-    "lon": 26.7842799
-  },
-  {
-    "gtfsId": "Viro:431458",
-    "name": "Pallase puiestee",
-    "code": "7820051-1",
-    "lat": 58.3588864,
-    "lon": 26.7828262
-  },
-  {
-    "gtfsId": "Viro:431459",
-    "name": "Ihaste tee II",
-    "code": "7820054-1",
-    "lat": 58.3600697,
-    "lon": 26.759602
-  },
-  {
-    "gtfsId": "Viro:431460",
-    "name": "Ihaste tee II",
-    "code": "7820055-1",
-    "lat": 58.3611697,
-    "lon": 26.7597484
-  },
-  {
-    "gtfsId": "Viro:431461",
-    "name": "Jaama",
-    "code": "7820056-1",
-    "lat": 58.3839401,
-    "lon": 26.7403782
-  },
-  {
-    "gtfsId": "Viro:431462",
-    "name": "Jõe",
-    "code": "7820057-1",
-    "lat": 58.3705689,
-    "lon": 26.73947
-  },
-  {
-    "gtfsId": "Viro:431463",
-    "name": "Kesk kaar",
-    "code": "7820060-1",
-    "lat": 58.365848,
-    "lon": 26.704127
-  },
-  {
-    "gtfsId": "Viro:431464",
-    "name": "Puusepa",
-    "code": "7820062-1",
-    "lat": 58.3666977,
-    "lon": 26.7036461
-  },
-  {
-    "gtfsId": "Viro:431465",
-    "name": "Kalda tee",
-    "code": "7820063-1",
-    "lat": 58.372088,
-    "lon": 26.7596634
-  },
-  {
-    "gtfsId": "Viro:431466",
-    "name": "Kalda tee",
-    "code": "7820064-1",
-    "lat": 58.3725221,
-    "lon": 26.7575157
-  },
-  {
-    "gtfsId": "Viro:431467",
-    "name": "Tamme puiestee",
-    "code": "7820263-1",
-    "lat": 58.3541417,
-    "lon": 26.6960768
-  },
-  {
-    "gtfsId": "Viro:431468",
-    "name": "Tamme puiestee",
-    "code": "7820264-1",
-    "lat": 58.3541503,
-    "lon": 26.6970706
-  },
-  {
-    "gtfsId": "Viro:431469",
-    "name": "Tarmeko",
-    "code": "7820267-1",
-    "lat": 58.3652096,
-    "lon": 26.7404915
-  },
-  {
-    "gtfsId": "Viro:431470",
-    "name": "Tartu Maja I",
-    "code": "7820269-1",
-    "lat": 58.3827308,
-    "lon": 26.6834147
-  },
-  {
-    "gtfsId": "Viro:431471",
-    "name": "Tartu Maja II",
-    "code": "7820270-1",
-    "lat": 58.3823374,
-    "lon": 26.6836974
-  },
-  {
-    "gtfsId": "Viro:431472",
-    "name": "Tehase",
-    "code": "7820280-1",
-    "lat": 58.3613194,
-    "lon": 26.7347647
-  },
-  {
-    "gtfsId": "Viro:431473",
-    "name": "Televisiooni",
-    "code": "7820282-1",
-    "lat": 58.3611733,
-    "lon": 26.7017863
-  },
-  {
-    "gtfsId": "Viro:431474",
-    "name": "Tervishoiu",
-    "code": "7820283-1",
-    "lat": 58.3731642,
-    "lon": 26.6997552
-  },
-  {
-    "gtfsId": "Viro:431475",
-    "name": "Tervishoiu",
-    "code": "7820284-1",
-    "lat": 58.3724182,
-    "lon": 26.7000216
-  },
-  {
-    "gtfsId": "Viro:431476",
-    "name": "Tref",
-    "code": "7820286-1",
-    "lat": 58.3608127,
-    "lon": 26.7403929
-  },
-  {
-    "gtfsId": "Viro:431477",
-    "name": "Soola I",
-    "code": "7820249-1",
-    "lat": 58.3771684,
-    "lon": 26.7300578
-  },
-  {
-    "gtfsId": "Viro:431478",
-    "name": "Turu",
-    "code": "7820289-1",
-    "lat": 58.3780267,
-    "lon": 26.7337157
-  },
-  {
-    "gtfsId": "Viro:431479",
-    "name": "Alevi",
-    "code": "7820291-1",
-    "lat": 58.3620185,
-    "lon": 26.730635
-  },
-  {
-    "gtfsId": "Viro:431480",
-    "name": "Vabaduse puiestee",
-    "code": "7820293-1",
-    "lat": 58.3790936,
-    "lon": 26.7272721
-  },
-  {
-    "gtfsId": "Viro:431481",
-    "name": "Vaksali",
-    "code": "7820295-1",
-    "lat": 58.3768482,
-    "lon": 26.7026672
-  },
-  {
-    "gtfsId": "Viro:431482",
-    "name": "Vaksali",
-    "code": "7820296-1",
-    "lat": 58.3772705,
-    "lon": 26.7018397
-  },
-  {
-    "gtfsId": "Viro:431483",
-    "name": "Pepleri",
-    "code": "7820182-1",
-    "lat": 58.3739658,
-    "lon": 26.7194089
-  },
-  {
-    "gtfsId": "Viro:431484",
-    "name": "Kanali",
-    "code": "7820067-1",
-    "lat": 58.3758471,
-    "lon": 26.7458952
-  },
-  {
-    "gtfsId": "Viro:431485",
-    "name": "Kanali",
-    "code": "7820068-1",
-    "lat": 58.376694,
-    "lon": 26.7445772
-  },
-  {
-    "gtfsId": "Viro:431486",
-    "name": "Näituse",
-    "code": "7820168-1",
-    "lat": 58.3788895,
-    "lon": 26.7078962
-  },
-  {
-    "gtfsId": "Viro:431487",
-    "name": "Paju",
-    "code": "7820174-1",
-    "lat": 58.3823356,
-    "lon": 26.7468251
-  },
-  {
-    "gtfsId": "Viro:431488",
-    "name": "Palmihoone",
-    "code": "7820175-1",
-    "lat": 58.3851847,
-    "lon": 26.7228707
-  },
-  {
-    "gtfsId": "Viro:431489",
-    "name": "Palmihoone",
-    "code": "7820176-1",
-    "lat": 58.3836047,
-    "lon": 26.7233927
-  },
-  {
-    "gtfsId": "Viro:431490",
-    "name": "Pepleri",
-    "code": "7820183-1",
-    "lat": 58.37553,
-    "lon": 26.7180352
-  },
-  {
-    "gtfsId": "Viro:431491",
-    "name": "Piiri",
-    "code": "7820185-1",
-    "lat": 58.3885167,
-    "lon": 26.708278
-  },
-  {
-    "gtfsId": "Viro:431492",
-    "name": "Pikk",
-    "code": "7820186-1",
-    "lat": 58.3803855,
-    "lon": 26.7378628
-  },
-  {
-    "gtfsId": "Viro:431493",
-    "name": "Pikk",
-    "code": "7820187-1",
-    "lat": 58.3811379,
-    "lon": 26.7369457
-  },
-  {
-    "gtfsId": "Viro:431494",
-    "name": "Polikliiniku",
-    "code": "7820188-1",
-    "lat": 58.3683335,
-    "lon": 26.7033867
-  },
-  {
-    "gtfsId": "Viro:431495",
-    "name": "Põllu",
-    "code": "7820191-1",
-    "lat": 58.398408,
-    "lon": 26.7098437
-  },
-  {
-    "gtfsId": "Viro:431496",
-    "name": "Põllu",
-    "code": "7820192-1",
-    "lat": 58.3987267,
-    "lon": 26.7104336
-  },
-  {
-    "gtfsId": "Viro:431497",
-    "name": "Vangla",
-    "code": "7820298-1",
-    "lat": 58.345246,
-    "lon": 26.7409655
-  },
-  {
-    "gtfsId": "Viro:431498",
-    "name": "Tulbi",
-    "code": "7820303-1",
-    "lat": 58.3712447,
-    "lon": 26.6937599
-  },
-  {
-    "gtfsId": "Viro:431499",
-    "name": "Tulbi",
-    "code": "7820304-1",
-    "lat": 58.3713563,
-    "lon": 26.6944796
-  },
-  {
-    "gtfsId": "Viro:431500",
-    "name": "Puiestee",
-    "code": "7820189-1",
-    "lat": 58.3845182,
-    "lon": 26.7430286
-  },
-  {
-    "gtfsId": "Viro:431501",
-    "name": "Purde",
-    "code": "7820190-1",
-    "lat": 58.3635148,
-    "lon": 26.7305106
-  },
-  {
-    "gtfsId": "Viro:431502",
-    "name": "Raadi",
-    "code": "7820193-1",
-    "lat": 58.39664,
-    "lon": 26.7310239
-  },
-  {
-    "gtfsId": "Viro:431503",
-    "name": "Raadi",
-    "code": "7820194-1",
-    "lat": 58.3963332,
-    "lon": 26.732443
-  },
-  {
-    "gtfsId": "Viro:431504",
-    "name": "Raatuse",
-    "code": "7820195-1",
-    "lat": 58.3823387,
-    "lon": 26.7322933
-  },
-  {
-    "gtfsId": "Viro:431505",
-    "name": "Raeplats",
-    "code": "7820196-1",
-    "lat": 58.3811397,
-    "lon": 26.7248057
-  },
-  {
-    "gtfsId": "Viro:431506",
-    "name": "Raeplats",
-    "code": "7820197-1",
-    "lat": 58.3797479,
-    "lon": 26.7257699
-  },
-  {
-    "gtfsId": "Viro:431507",
-    "name": "Rahumäe",
-    "code": "7820198-1",
-    "lat": 58.3786334,
-    "lon": 26.770506
-  },
-  {
-    "gtfsId": "Viro:431508",
-    "name": "Raua",
-    "code": "7820202-1",
-    "lat": 58.363961,
-    "lon": 26.736427
-  },
-  {
-    "gtfsId": "Viro:431509",
-    "name": "Raudtee I",
-    "code": "7820203-1",
-    "lat": 58.3550163,
-    "lon": 26.7076884
-  },
-  {
-    "gtfsId": "Viro:431510",
-    "name": "Raudtee III",
-    "code": "7820204-1",
-    "lat": 58.3546742,
-    "lon": 26.7070841
-  },
-  {
-    "gtfsId": "Viro:431511",
-    "name": "Raudtee II",
-    "code": "7820205-1",
-    "lat": 58.3546445,
-    "lon": 26.7074719
-  },
-  {
-    "gtfsId": "Viro:431512",
-    "name": "Raudtee IV",
-    "code": "7820206-1",
-    "lat": 58.355226,
-    "lon": 26.7075463
-  },
-  {
-    "gtfsId": "Viro:431513",
-    "name": "Raudteejaam",
-    "code": "7820207-1",
-    "lat": 58.3737415,
-    "lon": 26.707197
-  },
-  {
-    "gtfsId": "Viro:431514",
-    "name": "Rebase",
-    "code": "7820215-1",
-    "lat": 58.3692175,
-    "lon": 26.7417275
-  },
-  {
-    "gtfsId": "Viro:431515",
-    "name": "Riia",
-    "code": "7820216-1",
-    "lat": 58.3698686,
-    "lon": 26.7161222
-  },
-  {
-    "gtfsId": "Viro:431516",
-    "name": "Risti",
-    "code": "7820223-1",
-    "lat": 58.3918772,
-    "lon": 26.7220962
-  },
-  {
-    "gtfsId": "Viro:431517",
-    "name": "Risti",
-    "code": "7820224-1",
-    "lat": 58.3920868,
-    "lon": 26.7216749
-  },
-  {
-    "gtfsId": "Viro:431518",
-    "name": "Roopa",
-    "code": "7820226-1",
-    "lat": 58.3486841,
-    "lon": 26.6976318
-  },
-  {
-    "gtfsId": "Viro:431519",
-    "name": "Prisma",
-    "code": "7820227-1",
-    "lat": 58.3760942,
-    "lon": 26.7787898
-  },
-  {
-    "gtfsId": "Viro:431520",
-    "name": "Ropkamõisa",
-    "code": "7820228-1",
-    "lat": 58.3556542,
-    "lon": 26.7272105
-  },
-  {
-    "gtfsId": "Viro:431521",
-    "name": "Kesa",
-    "code": "7820229-1",
-    "lat": 58.3485962,
-    "lon": 26.7041746
-  },
-  {
-    "gtfsId": "Viro:431522",
-    "name": "Ropkamõisa",
-    "code": "7820230-1",
-    "lat": 58.3558369,
-    "lon": 26.7289206
-  },
-  {
-    "gtfsId": "Viro:431523",
-    "name": "Salemi",
-    "code": "7820231-1",
-    "lat": 58.3686484,
-    "lon": 26.7343286
-  },
-  {
-    "gtfsId": "Viro:431524",
-    "name": "Sepa turg",
-    "code": "7820235-1",
-    "lat": 58.3497937,
-    "lon": 26.7411376
-  },
-  {
-    "gtfsId": "Viro:431525",
-    "name": "Sepa turg",
-    "code": "7820236-1",
-    "lat": 58.3493904,
-    "lon": 26.7408597
-  },
-  {
-    "gtfsId": "Viro:431526",
-    "name": "Silla I",
-    "code": "7820238-1",
-    "lat": 58.3691032,
-    "lon": 26.7401717
-  },
-  {
-    "gtfsId": "Viro:431527",
-    "name": "Silla II",
-    "code": "7820239-1",
-    "lat": 58.3687858,
-    "lon": 26.7362797
-  },
-  {
-    "gtfsId": "Viro:431528",
-    "name": "Maaülikool",
-    "code": "7820144-1",
-    "lat": 58.387306,
-    "lon": 26.6965385
-  },
-  {
-    "gtfsId": "Viro:431529",
-    "name": "Mesika",
-    "code": "7820148-1",
-    "lat": 58.3501309,
-    "lon": 26.7076263
-  },
-  {
-    "gtfsId": "Viro:431530",
-    "name": "Mõisavahe",
-    "code": "7820155-1",
-    "lat": 58.3695115,
-    "lon": 26.7753096
-  },
-  {
-    "gtfsId": "Viro:431531",
-    "name": "Mõisavahe",
-    "code": "7820156-1",
-    "lat": 58.3693672,
-    "lon": 26.7753533
-  },
-  {
-    "gtfsId": "Viro:431532",
-    "name": "Muru",
-    "code": "7820149-1",
-    "lat": 58.3996063,
-    "lon": 26.717
-  },
-  {
-    "gtfsId": "Viro:431533",
-    "name": "Muru",
-    "code": "7820150-1",
-    "lat": 58.3998695,
-    "lon": 26.7168757
-  },
-  {
-    "gtfsId": "Viro:431534",
-    "name": "Männimetsa",
-    "code": "7820157-1",
-    "lat": 58.3534028,
-    "lon": 26.7661997
-  },
-  {
-    "gtfsId": "Viro:431535",
-    "name": "Männimetsa",
-    "code": "7820158-1",
-    "lat": 58.3531186,
-    "lon": 26.7665181
-  },
-  {
-    "gtfsId": "Viro:431536",
-    "name": "Triigi",
-    "code": "7820159-1",
-    "lat": 58.3560153,
-    "lon": 26.7889916
-  },
-  {
-    "gtfsId": "Viro:431537",
-    "name": "Triigi",
-    "code": "7820160-1",
-    "lat": 58.3549836,
-    "lon": 26.7888748
-  },
-  {
-    "gtfsId": "Viro:431538",
-    "name": "Narvamäe",
-    "code": "7820161-1",
-    "lat": 58.3888888,
-    "lon": 26.7305139
-  },
-  {
-    "gtfsId": "Viro:431539",
-    "name": "Narvamäe",
-    "code": "7820162-1",
-    "lat": 58.3890734,
-    "lon": 26.7302188
-  },
-  {
-    "gtfsId": "Viro:431540",
-    "name": "Nõlvaku",
-    "code": "7820166-1",
-    "lat": 58.3727583,
-    "lon": 26.7805418
-  },
-  {
-    "gtfsId": "Viro:431541",
-    "name": "Nooruse",
-    "code": "7820163-1",
-    "lat": 58.3664319,
-    "lon": 26.6952715
-  },
-  {
-    "gtfsId": "Viro:431542",
-    "name": "Nurme",
-    "code": "7820164-1",
-    "lat": 58.3933065,
-    "lon": 26.7180432
-  },
-  {
-    "gtfsId": "Viro:431543",
-    "name": "Aardla",
-    "code": "7820002-1",
-    "lat": 58.3547008,
-    "lon": 26.7227903
-  },
-  {
-    "gtfsId": "Viro:431544",
-    "name": "Aardla",
-    "code": "7820003-1",
-    "lat": 58.3548423,
-    "lon": 26.7229582
-  },
-  {
-    "gtfsId": "Viro:431545",
-    "name": "Aiandi",
-    "code": "7820004-1",
-    "lat": 58.3944035,
-    "lon": 26.7160297
-  },
-  {
-    "gtfsId": "Viro:431546",
-    "name": "Aida",
-    "code": "7820007-1",
-    "lat": 58.373232,
-    "lon": 26.7368342
-  },
-  {
-    "gtfsId": "Viro:431547",
-    "name": "Alasi",
-    "code": "7820008-1",
-    "lat": 58.3478465,
-    "lon": 26.7172679
-  },
-  {
-    "gtfsId": "Viro:431548",
-    "name": "Alasi",
-    "code": "7820009-1",
-    "lat": 58.3479703,
-    "lon": 26.7170395
-  },
-  {
-    "gtfsId": "Viro:431549",
-    "name": "Anne",
-    "code": "7820010-1",
-    "lat": 58.3780764,
-    "lon": 26.7517682
-  },
-  {
-    "gtfsId": "Viro:431550",
-    "name": "Anne",
-    "code": "7820011-1",
-    "lat": 58.3771135,
-    "lon": 26.7507477
-  },
-  {
-    "gtfsId": "Viro:431551",
-    "name": "Annelinna gümnaasium",
-    "code": "7820012-1",
-    "lat": 58.375926,
-    "lon": 26.7704
-  },
-  {
-    "gtfsId": "Viro:431552",
-    "name": "Annelinna gümnaasium",
-    "code": "7820013-1",
-    "lat": 58.3755108,
-    "lon": 26.7696816
-  },
-  {
-    "gtfsId": "Viro:431553",
-    "name": "Annemõisa",
-    "code": "7820017-1",
-    "lat": 58.3767549,
-    "lon": 26.7779143
-  },
-  {
-    "gtfsId": "Viro:431554",
-    "name": "Annelinna keskus",
-    "code": "7820015-1",
-    "lat": 58.3695091,
-    "lon": 26.7675426
-  },
-  {
-    "gtfsId": "Viro:431555",
-    "name": "Õssu",
-    "code": "7801161-1",
-    "lat": 58.3633986,
-    "lon": 26.6490777
-  },
-  {
-    "gtfsId": "Viro:431557",
-    "name": "Tõnise",
-    "code": "7800984-1",
-    "lat": 58.4346996,
-    "lon": 26.6318033
-  },
-  {
-    "gtfsId": "Viro:431558",
-    "name": "Kummeli",
-    "code": "7820110-1",
-    "lat": 58.4010944,
-    "lon": 26.7194218
-  },
-  {
-    "gtfsId": "Viro:431560",
-    "name": "Aura veekeskus",
-    "code": "7820021-1",
-    "lat": 58.3756697,
-    "lon": 26.7330458
-  },
-  {
-    "gtfsId": "Viro:431561",
-    "name": "Kivilinna",
-    "code": "7820094-1",
-    "lat": 58.3801481,
-    "lon": 26.7638494
-  },
-  {
-    "gtfsId": "Viro:431562",
-    "name": "Nõlvaku",
-    "code": "7820165-1",
-    "lat": 58.372206,
-    "lon": 26.7801901
-  },
-  {
-    "gtfsId": "Viro:431563",
-    "name": "Rebase",
-    "code": "7820214-1",
-    "lat": 58.3673588,
-    "lon": 26.7406918
-  },
-  {
-    "gtfsId": "Viro:431564",
-    "name": "Tartu Maja IV",
-    "code": "7820273-1",
-    "lat": 58.3818319,
-    "lon": 26.6853927
-  },
-  {
-    "gtfsId": "Viro:431565",
-    "name": "Ihaste tee I",
-    "code": "7820052-1",
-    "lat": 58.3648992,
-    "lon": 26.7586572
-  },
-  {
-    "gtfsId": "Viro:431566",
-    "name": "Ihaste tee I",
-    "code": "7820053-1",
-    "lat": 58.3651786,
-    "lon": 26.7587969
-  },
-  {
-    "gtfsId": "Viro:431567",
-    "name": "Killustiku",
-    "code": "7820090-1",
-    "lat": 58.3978639,
-    "lon": 26.7333254
-  },
-  {
-    "gtfsId": "Viro:431568",
-    "name": "Tref",
-    "code": "7820285-1",
-    "lat": 58.3612567,
-    "lon": 26.7404025
-  },
-  {
-    "gtfsId": "Viro:431569",
-    "name": "Vangla",
-    "code": "7820297-1",
-    "lat": 58.3452708,
-    "lon": 26.7412838
-  },
-  {
-    "gtfsId": "Viro:431570",
-    "name": "Mõisapargi",
-    "code": "7820153-1",
-    "lat": 58.4008313,
-    "lon": 26.7271943
-  },
-  {
-    "gtfsId": "Viro:555269",
+    "gtfsId": "Viro:FTG:Quay:481052",
     "name": "Koidutähe",
     "code": "7801483-1",
     "lat": 58.41375,
     "lon": 26.75392
   },
   {
-    "gtfsId": "Viro:555270",
+    "gtfsId": "Viro:FTG:Quay:481053",
     "name": "Koidutähe",
     "code": "7801484-1",
     "lat": 58.414595,
     "lon": 26.755151
   },
   {
-    "gtfsId": "Viro:555271",
-    "name": "Raadikeskuse",
-    "code": "7801510-1",
-    "lat": 58.408116,
-    "lon": 26.748508
-  },
-  {
-    "gtfsId": "Viro:555272",
-    "name": "Raadikeskuse",
-    "code": "7801511-1",
-    "lat": 58.408892,
-    "lon": 26.749498
-  },
-  {
-    "gtfsId": "Viro:555282",
-    "name": "Koidutähe",
-    "code": "7801483-1",
-    "lat": 58.41375,
-    "lon": 26.75392
-  },
-  {
-    "gtfsId": "Viro:555283",
-    "name": "Koidutähe",
-    "code": "7801484-1",
-    "lat": 58.414595,
-    "lon": 26.755151
-  },
-  {
-    "gtfsId": "Viro:555284",
+    "gtfsId": "Viro:FTG:Quay:481054",
     "name": "Peru tee",
     "code": "7801488-1",
     "lat": 58.371956,
     "lon": 26.867601
   },
   {
-    "gtfsId": "Viro:555286",
+    "gtfsId": "Viro:FTG:Quay:481055",
     "name": "Kaku tee",
     "code": "7801490-1",
-    "lat": 58.370839,
-    "lon": 26.847094
+    "lat": 58.3710999,
+    "lon": 26.846729
   },
   {
-    "gtfsId": "Viro:555288",
+    "gtfsId": "Viro:FTG:Quay:481056",
     "name": "Vankri tee",
     "code": "7801492-1",
     "lat": 58.367466,
     "lon": 26.850493
   },
   {
-    "gtfsId": "Viro:555289",
+    "gtfsId": "Viro:FTG:Quay:481057",
     "name": "Ratsu tee",
     "code": "7801493-1",
     "lat": 58.364374,
     "lon": 26.850276
   },
   {
-    "gtfsId": "Viro:555290",
+    "gtfsId": "Viro:FTG:Quay:481058",
     "name": "Toonekure tee",
     "code": "7801494-1",
     "lat": 58.363546,
     "lon": 26.848309
   },
   {
-    "gtfsId": "Viro:555291",
+    "gtfsId": "Viro:FTG:Quay:481059",
     "name": "Vanamõisa tee",
     "code": "7801495-1",
     "lat": 58.361666,
     "lon": 26.838543
   },
   {
-    "gtfsId": "Viro:555292",
+    "gtfsId": "Viro:FTG:Quay:481060",
     "name": "Kellukese",
     "code": "7801496-1",
     "lat": 58.354512,
     "lon": 26.839623
   },
   {
-    "gtfsId": "Viro:555293",
+    "gtfsId": "Viro:FTG:Quay:481061",
     "name": "Kajaka",
     "code": "7801497-1",
     "lat": 58.344112,
     "lon": 26.826585
   },
   {
-    "gtfsId": "Viro:555294",
+    "gtfsId": "Viro:FTG:Quay:481062",
     "name": "Järvekalda",
     "code": "7801498-1",
     "lat": 58.343594,
     "lon": 26.79739
   },
   {
-    "gtfsId": "Viro:555295",
+    "gtfsId": "Viro:FTG:Quay:481063",
     "name": "Haldja tee",
     "code": "7801499-1",
     "lat": 58.339911,
     "lon": 26.790024
   },
   {
-    "gtfsId": "Viro:555297",
+    "gtfsId": "Viro:FTG:Quay:481064",
     "name": "Kaare tee",
     "code": "7801501-1",
     "lat": 58.342703,
     "lon": 26.786733
   },
   {
-    "gtfsId": "Viro:555298",
+    "gtfsId": "Viro:FTG:Quay:481065",
     "name": "Kasesalu tee",
     "code": "7801502-1",
     "lat": 58.353233,
     "lon": 26.790918
   },
   {
-    "gtfsId": "Viro:555299",
+    "gtfsId": "Viro:FTG:Quay:481066",
     "name": "Tasase",
     "code": "7801503-1",
     "lat": 58.387326,
     "lon": 26.797147
   },
   {
-    "gtfsId": "Viro:555300",
+    "gtfsId": "Viro:FTG:Quay:481067",
     "name": "Tuuleaasa tee",
     "code": "7801504-1",
     "lat": 58.380657,
     "lon": 26.796957
   },
   {
-    "gtfsId": "Viro:555301",
+    "gtfsId": "Viro:FTG:Quay:481068",
     "name": "Mardi tee",
     "code": "7801505-1",
     "lat": 58.377077,
     "lon": 26.791376
   },
   {
-    "gtfsId": "Viro:555302",
+    "gtfsId": "Viro:FTG:Quay:481069",
     "name": "Kaalukoja tee",
     "code": "7801506-1",
     "lat": 58.374665,
     "lon": 26.791441
   },
   {
-    "gtfsId": "Viro:555303",
+    "gtfsId": "Viro:FTG:Quay:481070",
     "name": "Kajaka",
     "code": "78015071",
     "lat": 58.344058,
     "lon": 26.826403
   },
   {
-    "gtfsId": "Viro:555304",
+    "gtfsId": "Viro:FTG:Quay:481073",
     "name": "Raadikeskuse",
     "code": "7801510-1",
     "lat": 58.408116,
     "lon": 26.748508
   },
   {
-    "gtfsId": "Viro:555305",
+    "gtfsId": "Viro:FTG:Quay:481074",
     "name": "Raadikeskuse",
     "code": "7801511-1",
     "lat": 58.408892,
     "lon": 26.749498
   },
   {
-    "gtfsId": "Viro:605730",
+    "gtfsId": "Viro:FTG:Quay:481075",
     "name": "Kaasiku",
     "code": "7801513-1",
     "lat": 58.33107,
     "lon": 26.72524
   },
   {
-    "gtfsId": "Viro:605731",
+    "gtfsId": "Viro:FTG:Quay:481076",
     "name": "Kaasiku",
     "code": "7801514-1",
     "lat": 58.33057,
     "lon": 26.72837
   },
   {
-    "gtfsId": "Viro:719888",
-    "name": "Sooääre",
-    "code": "7801517-1",
-    "lat": 58.344421,
-    "lon": 26.802658
-  },
-  {
-    "gtfsId": "Viro:719889",
-    "name": "Vahtramäe",
-    "code": "7801518-1",
-    "lat": 58.353441,
-    "lon": 26.80194
-  },
-  {
-    "gtfsId": "Viro:719890",
-    "name": "Vahtramäe",
-    "code": "7801519-1",
-    "lat": 58.354486,
-    "lon": 26.80056
-  },
-  {
-    "gtfsId": "Viro:837409",
+    "gtfsId": "Viro:FTG:Quay:481077",
     "name": "Uue-Kalda",
     "code": "7801515-1",
     "lat": 58.32146,
     "lon": 26.82783
   },
   {
-    "gtfsId": "Viro:837410",
+    "gtfsId": "Viro:FTG:Quay:481078",
     "name": "Uue-Kalda",
     "code": "7801516-1",
     "lat": 58.32066,
     "lon": 26.82934
   },
   {
-    "gtfsId": "Viro:964533",
+    "gtfsId": "Viro:FTG:Quay:481079",
+    "name": "Sooääre",
+    "code": "7801517-1",
+    "lat": 58.3444715,
+    "lon": 26.8025943
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481080",
+    "name": "Vahtramäe",
+    "code": "7801518-1",
+    "lat": 58.353441,
+    "lon": 26.80194
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481081",
+    "name": "Vahtramäe",
+    "code": "7801519-1",
+    "lat": 58.354486,
+    "lon": 26.80056
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481086",
     "name": "Viirpuu",
     "code": "7801 529-1",
     "lat": 58.350932,
     "lon": 26.657458
   },
   {
-    "gtfsId": "Viro:964534",
+    "gtfsId": "Viro:FTG:Quay:481087",
     "name": "Viirpuu",
     "code": "7801 530-1",
     "lat": 58.350624,
     "lon": 26.657118
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481090",
+    "name": "Annemõisa",
+    "code": "7820016-1",
+    "lat": 58.3784902,
+    "lon": 26.7760042
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481091",
+    "name": "Annemõisa",
+    "code": "7820017-1",
+    "lat": 58.3767549,
+    "lon": 26.7779143
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481092",
+    "name": "Arhitekti",
+    "code": "7820018-1",
+    "lat": 58.3681791,
+    "lon": 26.6827666
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481093",
+    "name": "Arhitekti",
+    "code": "7820019-1",
+    "lat": 58.3681868,
+    "lon": 26.6832783
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481094",
+    "name": "Atlantis",
+    "code": "7820020-1",
+    "lat": 58.3812279,
+    "lon": 26.7288961
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481095",
+    "name": "Betooni",
+    "code": "7820024-1",
+    "lat": 58.3836082,
+    "lon": 26.6913245
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481096",
+    "name": "Betooni",
+    "code": "7820025-1",
+    "lat": 58.3835782,
+    "lon": 26.6915908
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481097",
+    "name": "Metsamaja",
+    "code": "7820026-1",
+    "lat": 58.3935765,
+    "lon": 26.6911426
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481098",
+    "name": "Fi",
+    "code": "7820035-2",
+    "lat": 58.353355,
+    "lon": 26.6807575
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481099",
+    "name": "Fi",
+    "code": "7820036-1",
+    "lat": 58.353491,
+    "lon": 26.6808458
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481100",
+    "name": "Haigla",
+    "code": "7820037-1",
+    "lat": 58.363475,
+    "lon": 26.6776625
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481101",
+    "name": "Haigla",
+    "code": "7820038-1",
+    "lat": 58.3635462,
+    "lon": 26.6779073
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481102",
+    "name": "Jänese",
+    "code": "7820058-1",
+    "lat": 58.3923433,
+    "lon": 26.7317795
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481103",
+    "name": "Kannikese",
+    "code": "7820069-1",
+    "lat": 58.3767704,
+    "lon": 26.6835923
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481104",
+    "name": "Kannikese",
+    "code": "7820071-1",
+    "lat": 58.3770031,
+    "lon": 26.6837968
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481105",
+    "name": "Kastani",
+    "code": "7820078-1",
+    "lat": 58.3657167,
+    "lon": 26.7215113
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481106",
+    "name": "Kastani",
+    "code": "7820079-1",
+    "lat": 58.3647939,
+    "lon": 26.7211686
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481107",
+    "name": "Kasteheina",
+    "code": "7820081-1",
+    "lat": 58.3493063,
+    "lon": 26.787719
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481108",
+    "name": "Linnamuuseum",
+    "code": "7820093-1",
+    "lat": 58.3825316,
+    "lon": 26.7280689
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481109",
+    "name": "Kvissentali tee",
+    "code": "7820117-1",
+    "lat": 58.4063374,
+    "lon": 26.708261
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481110",
+    "name": "Liiva",
+    "code": "7820128-1",
+    "lat": 58.3909508,
+    "lon": 26.725116
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481111",
+    "name": "Lõkketule",
+    "code": "7820137-1",
+    "lat": 58.3464111,
+    "lon": 26.7835032
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481112",
+    "name": "Lõunakeskus",
+    "code": "7820139-1",
+    "lat": 58.358815,
+    "lon": 26.6732762
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481113",
+    "name": "Lõunakeskus III",
+    "code": "7820139-3",
+    "lat": 58.3589113,
+    "lon": 26.6724187
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481114",
+    "name": "Maarjamõisa haigla",
+    "code": "7820142-1",
+    "lat": 58.3693673,
+    "lon": 26.6982402
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481115",
+    "name": "Maarjamõisa haigla",
+    "code": "7820143-1",
+    "lat": 58.3699823,
+    "lon": 26.6980558
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481116",
+    "name": "Optika",
+    "code": "7820171-1",
+    "lat": 58.3560777,
+    "lon": 26.672896
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481117",
+    "name": "Optika",
+    "code": "7820172-1",
+    "lat": 58.3556317,
+    "lon": 26.6739143
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481118",
+    "name": "Orava",
+    "code": "7820173-1",
+    "lat": 58.391503,
+    "lon": 26.7303941
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481119",
+    "name": "Peetri kirik",
+    "code": "7820180-1",
+    "lat": 58.3899605,
+    "lon": 26.7274399
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481120",
+    "name": "Peetri",
+    "code": "7820181-1",
+    "lat": 58.3900765,
+    "lon": 26.7291326
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481121",
+    "name": "Rahumäe",
+    "code": "7820199-1",
+    "lat": 58.3790753,
+    "lon": 26.7732917
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481122",
+    "name": "Ravila",
+    "code": "7820209-1",
+    "lat": 58.3697983,
+    "lon": 26.6892725
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481123",
+    "name": "Ravila",
+    "code": "7820210-1",
+    "lat": 58.3699037,
+    "lon": 26.6898023
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481124",
+    "name": "Nisu",
+    "code": "7820211-1",
+    "lat": 58.3730889,
+    "lon": 26.6853921
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481125",
+    "name": "Riia ring",
+    "code": "7820217-1",
+    "lat": 58.3585654,
+    "lon": 26.6841488
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481126",
+    "name": "Riiamäe",
+    "code": "7820219-1",
+    "lat": 58.3738278,
+    "lon": 26.7218741
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481127",
+    "name": "Salvest",
+    "code": "7820232-1",
+    "lat": 58.398523,
+    "lon": 26.709011
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481128",
+    "name": "Salvest",
+    "code": "7820233-1",
+    "lat": 58.3988563,
+    "lon": 26.7089571
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481129",
+    "name": "Soola II",
+    "code": "7820249-3",
+    "lat": 58.3768359,
+    "lon": 26.7307058
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481130",
+    "name": "Männi",
+    "code": "7820254-1",
+    "lat": 58.3805794,
+    "lon": 26.7534698
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481131",
+    "name": "Sõpruse puiestee",
+    "code": "7820255-1",
+    "lat": 58.3807097,
+    "lon": 26.7549169
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481132",
+    "name": "Tarmeko",
+    "code": "7820268-1",
+    "lat": 58.3640689,
+    "lon": 26.7400788
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481133",
+    "name": "Tartu Näitused",
+    "code": "7820275-1",
+    "lat": 58.3888528,
+    "lon": 26.6943856
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481134",
+    "name": "Tehnoloogiainstituut",
+    "code": "7820281-1",
+    "lat": 58.3666207,
+    "lon": 26.6947885
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481135",
+    "name": "Tuglase",
+    "code": "7820287-1",
+    "lat": 58.3862124,
+    "lon": 26.694992
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481136",
+    "name": "Tuglase",
+    "code": "7820288-1",
+    "lat": 58.386213,
+    "lon": 26.6947278
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481137",
+    "name": "Vahi",
+    "code": "7820294-1",
+    "lat": 58.4043314,
+    "lon": 26.708449
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481138",
+    "name": "Vene",
+    "code": "7820301-1",
+    "lat": 58.3866684,
+    "lon": 26.7268563
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481139",
+    "name": "Vene",
+    "code": "7820302-1",
+    "lat": 58.3857865,
+    "lon": 26.7263942
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481140",
+    "name": "Viljandi maantee",
+    "code": "7820305-1",
+    "lat": 58.3697298,
+    "lon": 26.6908057
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481141",
+    "name": "Lohkva katlamaja",
+    "code": "7820306-1",
+    "lat": 58.3704161,
+    "lon": 26.7913054
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481142",
+    "name": "Lohkva katlamaja",
+    "code": "7820310-1",
+    "lat": 58.3702907,
+    "lon": 26.7927268
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481143",
+    "name": "Uus-Veeriku",
+    "code": "7820311-1",
+    "lat": 58.356588,
+    "lon": 26.7943089
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481144",
+    "name": "Metsamaja",
+    "code": "7820313-1",
+    "lat": 58.3917563,
+    "lon": 26.6922302
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481145",
+    "name": "Ringtee I",
+    "code": "7820319-1",
+    "lat": 58.3417022,
+    "lon": 26.7148495
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481146",
+    "name": "Mileedi",
+    "code": "7820343-1",
+    "lat": 58.3631919,
+    "lon": 26.6750943
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481147",
+    "name": "Mileedi",
+    "code": "7820344-1",
+    "lat": 58.3629794,
+    "lon": 26.6749446
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481148",
+    "name": "Ropka tee",
+    "code": "7820373-1",
+    "lat": 58.3548759,
+    "lon": 26.7406899
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481149",
+    "name": "Kvartsi",
+    "code": "7820379-1",
+    "lat": 58.3512209,
+    "lon": 26.6886289
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481150",
+    "name": "Raudteejaam III",
+    "code": "7820384-1",
+    "lat": 58.3735,
+    "lon": 26.7079036
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481151",
+    "name": "Raudteejaam IV",
+    "code": "7820385-1",
+    "lat": 58.3735562,
+    "lon": 26.7079272
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481152",
+    "name": "Viljandi maantee",
+    "code": "7820386-1",
+    "lat": 58.3697202,
+    "lon": 26.6910031
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481167",
+    "name": "Kivisäki",
+    "code": "7800262-1",
+    "lat": 58.4262598,
+    "lon": 26.6503755
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481171",
+    "name": "Soomeküla",
+    "code": "7800891-1",
+    "lat": 58.4445904,
+    "lon": 26.6204936
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481173",
+    "name": "Tõnise",
+    "code": "7800984-1",
+    "lat": 58.4346996,
+    "lon": 26.6318033
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481174",
+    "name": "Tõrvandi",
+    "code": "7800991-2",
+    "lat": 58.3222836,
+    "lon": 26.7089769
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481175",
+    "name": "Vahi tööstuspark",
+    "code": "7801031-1",
+    "lat": 58.4176642,
+    "lon": 26.7215993
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481176",
+    "name": "Vahi tööstuspark",
+    "code": "7801031-2",
+    "lat": 58.4176654,
+    "lon": 26.7217503
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481177",
+    "name": "Õssu",
+    "code": "7801161-1",
+    "lat": 58.3633986,
+    "lon": 26.6490777
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481178",
+    "name": "Õssu",
+    "code": "7801161-2",
+    "lat": 58.3634414,
+    "lon": 26.648988
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481179",
+    "name": "Raadiraja",
+    "code": "7801348-1",
+    "lat": 58.3951232,
+    "lon": 26.7544216
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481180",
+    "name": "Raadiraja",
+    "code": "7801349-1",
+    "lat": 58.3953839,
+    "lon": 26.7553274
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481181",
+    "name": "Nõlvakaare",
+    "code": "7801350-1",
+    "lat": 58.406342,
+    "lon": 26.7518523
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481182",
+    "name": "Nõlvakaare",
+    "code": "7801351-1",
+    "lat": 58.4066694,
+    "lon": 26.7510381
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481183",
+    "name": "Erm",
+    "code": "7801359-1",
+    "lat": 58.3940795,
+    "lon": 26.7448456
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481184",
+    "name": "Erm",
+    "code": "7801360-1",
+    "lat": 58.3936179,
+    "lon": 26.7457462
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481185",
+    "name": "Vahipargi",
+    "code": "7801386-1",
+    "lat": 58.4124244,
+    "lon": 26.7180625
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481186",
+    "name": "Vahipargi",
+    "code": "7801387-1",
+    "lat": 58.4125737,
+    "lon": 26.7178001
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481187",
+    "name": "Savimäe",
+    "code": "7801388-1",
+    "lat": 58.4140788,
+    "lon": 26.7188592
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481188",
+    "name": "Savimäe",
+    "code": "7801389-1",
+    "lat": 58.4141361,
+    "lon": 26.7191195
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481189",
+    "name": "Savioja",
+    "code": "7801390-1",
+    "lat": 58.4159686,
+    "lon": 26.7254775
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481190",
+    "name": "Savioja",
+    "code": "7801391-1",
+    "lat": 58.4157219,
+    "lon": 26.7252454
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481191",
+    "name": "Mõisa puiestee",
+    "code": "7801392-1",
+    "lat": 58.4066446,
+    "lon": 26.7211086
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481192",
+    "name": "Mõisa puiestee",
+    "code": "7801393-1",
+    "lat": 58.4070292,
+    "lon": 26.7207681
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481193",
+    "name": "Erminurme",
+    "code": "7801394-1",
+    "lat": 58.3995103,
+    "lon": 26.7546202
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481194",
+    "name": "Erminurme",
+    "code": "7801395-1",
+    "lat": 58.3998005,
+    "lon": 26.754078
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481195",
+    "name": "Järveääre",
+    "code": "7801409-1",
+    "lat": 58.4240219,
+    "lon": 26.765533
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481196",
+    "name": "Aardla",
+    "code": "7820002-1",
+    "lat": 58.3547008,
+    "lon": 26.7227903
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481197",
+    "name": "Aardla",
+    "code": "7820003-1",
+    "lat": 58.3548423,
+    "lon": 26.7229582
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481198",
+    "name": "Aiandi",
+    "code": "7820004-1",
+    "lat": 58.3944035,
+    "lon": 26.7160297
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481199",
+    "name": "Aida",
+    "code": "7820007-1",
+    "lat": 58.373232,
+    "lon": 26.7368342
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481200",
+    "name": "Alasi",
+    "code": "7820008-1",
+    "lat": 58.3478465,
+    "lon": 26.7172679
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481201",
+    "name": "Alasi",
+    "code": "7820009-1",
+    "lat": 58.3479703,
+    "lon": 26.7170395
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481202",
+    "name": "Anne",
+    "code": "7820010-1",
+    "lat": 58.3780764,
+    "lon": 26.7517682
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481203",
+    "name": "Anne",
+    "code": "7820011-1",
+    "lat": 58.3771135,
+    "lon": 26.7507477
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481204",
+    "name": "Annelinna gümnaasium",
+    "code": "7820012-1",
+    "lat": 58.375926,
+    "lon": 26.7704
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481205",
+    "name": "Annelinna gümnaasium",
+    "code": "7820013-1",
+    "lat": 58.3755108,
+    "lon": 26.7696816
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481206",
+    "name": "Annelinna keskus",
+    "code": "7820014-1",
+    "lat": 58.3704532,
+    "lon": 26.7667044
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481207",
+    "name": "Annelinna keskus",
+    "code": "7820015-1",
+    "lat": 58.3695091,
+    "lon": 26.7675426
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481208",
+    "name": "Aura veekeskus",
+    "code": "7820021-1",
+    "lat": 58.3756697,
+    "lon": 26.7330458
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481209",
+    "name": "Autokeskus",
+    "code": "7820022-1",
+    "lat": 58.3553663,
+    "lon": 26.7196715
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481210",
+    "name": "Autokeskus",
+    "code": "7820023-1",
+    "lat": 58.3551196,
+    "lon": 26.7170051
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481211",
+    "name": "Eeden",
+    "code": "7820027-1",
+    "lat": 58.373833,
+    "lon": 26.7513613
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481212",
+    "name": "Eeden",
+    "code": "7820028-1",
+    "lat": 58.3738068,
+    "lon": 26.7523417
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481213",
+    "name": "E-Kaubamaja",
+    "code": "7820032-1",
+    "lat": 58.3590712,
+    "lon": 26.7308899
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481214",
+    "name": "E-Kaubamaja",
+    "code": "7820033-1",
+    "lat": 58.3584934,
+    "lon": 26.7307822
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481215",
+    "name": "Fi",
+    "code": "7820035-1",
+    "lat": 58.3533812,
+    "lon": 26.6810383
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481216",
+    "name": "Kesklinn I",
+    "code": "7820039-1",
+    "lat": 58.3767741,
+    "lon": 26.7268626
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481217",
+    "name": "Herne",
+    "code": "7820041-1",
+    "lat": 58.3859725,
+    "lon": 26.7148557
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481218",
+    "name": "Hiie",
+    "code": "7820042-1",
+    "lat": 58.3831698,
+    "lon": 26.6967341
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481219",
+    "name": "Hiie",
+    "code": "7820043-1",
+    "lat": 58.3829431,
+    "lon": 26.6965884
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481220",
+    "name": "Jannseni",
+    "code": "7820044-1",
+    "lat": 58.3811943,
+    "lon": 26.6949683
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481221",
+    "name": "Jannseni",
+    "code": "7820045-1",
+    "lat": 58.3819429,
+    "lon": 26.693982
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481222",
+    "name": "Hurda",
+    "code": "7820046-1",
+    "lat": 58.3837366,
+    "lon": 26.7085839
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481223",
+    "name": "Hurda",
+    "code": "7820047-1",
+    "lat": 58.3835049,
+    "lon": 26.7096461
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481224",
+    "name": "Ihaste",
+    "code": "7820048-1",
+    "lat": 58.3449341,
+    "lon": 26.7793707
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481225",
+    "name": "Ihaste",
+    "code": "7820049-1",
+    "lat": 58.3448756,
+    "lon": 26.7795839
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481226",
+    "name": "Pallase puiestee",
+    "code": "7820050-1",
+    "lat": 58.3587759,
+    "lon": 26.7842799
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481227",
+    "name": "Pallase puiestee",
+    "code": "7820051-1",
+    "lat": 58.3588864,
+    "lon": 26.7828262
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481228",
+    "name": "Ihaste tee I",
+    "code": "7820052-1",
+    "lat": 58.3648992,
+    "lon": 26.7586572
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481229",
+    "name": "Ihaste tee I",
+    "code": "7820053-1",
+    "lat": 58.3651786,
+    "lon": 26.7587969
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481230",
+    "name": "Ihaste tee II",
+    "code": "7820054-1",
+    "lat": 58.3600697,
+    "lon": 26.759602
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481231",
+    "name": "Ihaste tee II",
+    "code": "7820055-1",
+    "lat": 58.3611697,
+    "lon": 26.7597484
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481232",
+    "name": "Jaama",
+    "code": "7820056-1",
+    "lat": 58.3839401,
+    "lon": 26.7403782
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481233",
+    "name": "Jõe",
+    "code": "7820057-1",
+    "lat": 58.3705689,
+    "lon": 26.73947
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481234",
+    "name": "Kesk kaar",
+    "code": "7820060-1",
+    "lat": 58.365848,
+    "lon": 26.704127
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481235",
+    "name": "Puusepa",
+    "code": "7820062-1",
+    "lat": 58.3666977,
+    "lon": 26.7036461
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481236",
+    "name": "Kalda tee",
+    "code": "7820063-1",
+    "lat": 58.372088,
+    "lon": 26.7596634
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481237",
+    "name": "Kalda tee",
+    "code": "7820064-1",
+    "lat": 58.3725221,
+    "lon": 26.7575157
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481238",
+    "name": "Kanali",
+    "code": "7820067-1",
+    "lat": 58.3758471,
+    "lon": 26.7458952
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481239",
+    "name": "Kanali",
+    "code": "7820068-1",
+    "lat": 58.376694,
+    "lon": 26.7445772
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481240",
+    "name": "Visa hall",
+    "code": "7820070-1",
+    "lat": 58.3788886,
+    "lon": 26.6840274
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481241",
+    "name": "Karete",
+    "code": "7820072-1",
+    "lat": 58.349133,
+    "lon": 26.723408
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481242",
+    "name": "Karete",
+    "code": "7820073-1",
+    "lat": 58.3500228,
+    "lon": 26.7232052
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481243",
+    "name": "Karlova kool",
+    "code": "7820074-1",
+    "lat": 58.3717357,
+    "lon": 26.7329498
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481244",
+    "name": "Kasarmu",
+    "code": "7820075-1",
+    "lat": 58.3865938,
+    "lon": 26.7371989
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481245",
+    "name": "Kasarmu",
+    "code": "7820076-1",
+    "lat": 58.3868514,
+    "lon": 26.7362258
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481246",
+    "name": "Eha",
+    "code": "7820077-1",
+    "lat": 58.3698114,
+    "lon": 26.7277942
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481247",
+    "name": "Kasteheina",
+    "code": "7820080-1",
+    "lat": 58.3492401,
+    "lon": 26.7874891
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481248",
+    "name": "Kaubabaas",
+    "code": "7820082-1",
+    "lat": 58.3856959,
+    "lon": 26.6805719
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481249",
+    "name": "Kaubajaam",
+    "code": "7820083-1",
+    "lat": 58.3697246,
+    "lon": 26.7074461
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481250",
+    "name": "Kesklinn VI",
+    "code": "7820084-1",
+    "lat": 58.3769096,
+    "lon": 26.72651
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481251",
+    "name": "Kesklinn V",
+    "code": "7820085-1",
+    "lat": 58.3774234,
+    "lon": 26.7275562
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481252",
+    "name": "Kesklinn IV",
+    "code": "7820085-2",
+    "lat": 58.3775985,
+    "lon": 26.7279281
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481253",
+    "name": "Kaunase puiestee",
+    "code": "7820086-1",
+    "lat": 58.3715483,
+    "lon": 26.7665181
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481254",
+    "name": "Kaunase puiestee",
+    "code": "7820087-1",
+    "lat": 58.3716627,
+    "lon": 26.7638548
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481255",
+    "name": "Kesklinn II",
+    "code": "7820088-1",
+    "lat": 58.3772402,
+    "lon": 26.7279019
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481256",
+    "name": "Kesklinn",
+    "code": "7820088-2",
+    "lat": 58.3771762,
+    "lon": 26.727765
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481257",
+    "name": "Kesklinn III",
+    "code": "7820089-1",
+    "lat": 58.3775152,
+    "lon": 26.7285696
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481258",
+    "name": "Killustiku",
+    "code": "7820090-1",
+    "lat": 58.3978639,
+    "lon": 26.7333254
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481259",
+    "name": "Kivilinna",
+    "code": "7820094-1",
+    "lat": 58.3801481,
+    "lon": 26.7638494
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481260",
+    "name": "Kivilinna",
+    "code": "7820095-1",
+    "lat": 58.3800279,
+    "lon": 26.7638711
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481261",
+    "name": "Kloostri",
+    "code": "7820096-1",
+    "lat": 58.3840782,
+    "lon": 26.7164925
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481262",
+    "name": "Kopli",
+    "code": "7820098-1",
+    "lat": 58.3485892,
+    "lon": 26.7098912
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481263",
+    "name": "Kopli",
+    "code": "7820099-1",
+    "lat": 58.348631,
+    "lon": 26.7101061
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481264",
+    "name": "Kraavi",
+    "code": "7820100-1",
+    "lat": 58.3537767,
+    "lon": 26.7082036
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481265",
+    "name": "Kraavi",
+    "code": "7820102-1",
+    "lat": 58.3535015,
+    "lon": 26.7075046
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481266",
+    "name": "Kraavikalda",
+    "code": "7820103-1",
+    "lat": 58.3466672,
+    "lon": 26.7739353
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481267",
+    "name": "Kraavikalda",
+    "code": "7820104-1",
+    "lat": 58.3471246,
+    "lon": 26.7732928
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481268",
+    "name": "Kreutzwaldi",
+    "code": "7820105-1",
+    "lat": 58.3856589,
+    "lon": 26.7005575
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481269",
+    "name": "Kreutzwaldi",
+    "code": "7820106-1",
+    "lat": 58.3854715,
+    "lon": 26.7016431
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481270",
+    "name": "Kroonuaia",
+    "code": "7820107-1",
+    "lat": 58.3850985,
+    "lon": 26.7194671
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481271",
+    "name": "Kruusamäe",
+    "code": "7820108-1",
+    "lat": 58.398325,
+    "lon": 26.7236367
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481272",
+    "name": "Kruusamäe",
+    "code": "7820109-1",
+    "lat": 58.3982076,
+    "lon": 26.7245813
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481273",
+    "name": "Kummeli",
+    "code": "7820110-1",
+    "lat": 58.4010944,
+    "lon": 26.7194218
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481274",
+    "name": "Kungla",
+    "code": "7820111-1",
+    "lat": 58.3603288,
+    "lon": 26.7135213
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481275",
+    "name": "Kungla",
+    "code": "7820112-1",
+    "lat": 58.3605213,
+    "lon": 26.7129771
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481276",
+    "name": "Kuperjanovi",
+    "code": "7820113-1",
+    "lat": 58.3759515,
+    "lon": 26.7104388
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481277",
+    "name": "Kuperjanovi",
+    "code": "7820114-1",
+    "lat": 58.3759872,
+    "lon": 26.7103186
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481278",
+    "name": "Kuu",
+    "code": "7820115-1",
+    "lat": 58.3665764,
+    "lon": 26.7362476
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481279",
+    "name": "Kvissentali",
+    "code": "7820116-1",
+    "lat": 58.4063269,
+    "lon": 26.69603
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481280",
+    "name": "Kvissentali",
+    "code": "7820116-2",
+    "lat": 58.406422,
+    "lon": 26.69602
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481281",
+    "name": "Käo",
+    "code": "7820119-1",
+    "lat": 58.3577352,
+    "lon": 26.7039727
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481282",
+    "name": "Külmhoone",
+    "code": "7820120-1",
+    "lat": 58.3675086,
+    "lon": 26.7196834
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481283",
+    "name": "Lai",
+    "code": "7820121-1",
+    "lat": 58.3832965,
+    "lon": 26.7187471
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481284",
+    "name": "Lammi",
+    "code": "7820122-1",
+    "lat": 58.3593554,
+    "lon": 26.7777861
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481285",
+    "name": "Lammi",
+    "code": "7820123-1",
+    "lat": 58.3595404,
+    "lon": 26.7778517
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481286",
+    "name": "Laululava",
+    "code": "7820125-1",
+    "lat": 58.3891952,
+    "lon": 26.7047036
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481287",
+    "name": "Lembitu",
+    "code": "7820126-1",
+    "lat": 58.3692925,
+    "lon": 26.7107381
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481288",
+    "name": "Lemmatsi",
+    "code": "7820127-1",
+    "lat": 58.359238,
+    "lon": 26.7028669
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481289",
+    "name": "Linda",
+    "code": "7820129-1",
+    "lat": 58.3669492,
+    "lon": 26.7296752
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481290",
+    "name": "Ilmatsalu",
+    "code": "7820130-1",
+    "lat": 58.3771345,
+    "lon": 26.6888988
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481291",
+    "name": "Ilmatsalu",
+    "code": "7820131-1",
+    "lat": 58.3767542,
+    "lon": 26.6903543
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481292",
+    "name": "Lootuse",
+    "code": "7820134-1",
+    "lat": 58.3694228,
+    "lon": 26.7215238
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481293",
+    "name": "Luha",
+    "code": "7820135-1",
+    "lat": 58.3722363,
+    "lon": 26.753619
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481294",
+    "name": "Lõkketule",
+    "code": "7820136-1",
+    "lat": 58.3460434,
+    "lon": 26.7827337
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481295",
+    "name": "Lõunakeskus",
+    "code": "7820139-2",
+    "lat": 58.3588991,
+    "lon": 26.6729244
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481296",
+    "name": "Maarjamõisa",
+    "code": "7820141-1",
+    "lat": 58.3699501,
+    "lon": 26.7016504
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481297",
+    "name": "Maaülikool",
+    "code": "7820144-1",
+    "lat": 58.387306,
+    "lon": 26.6965385
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481298",
+    "name": "Mesika",
+    "code": "7820147-1",
+    "lat": 58.3501609,
+    "lon": 26.7071204
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481299",
+    "name": "Mesika",
+    "code": "7820148-1",
+    "lat": 58.3501309,
+    "lon": 26.7076263
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481300",
+    "name": "Muru",
+    "code": "7820149-1",
+    "lat": 58.3996063,
+    "lon": 26.717
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481301",
+    "name": "Muru",
+    "code": "7820150-1",
+    "lat": 58.3998695,
+    "lon": 26.7168757
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481302",
+    "name": "Mõisapargi",
+    "code": "7820153-1",
+    "lat": 58.4008313,
+    "lon": 26.7271943
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481303",
+    "name": "Mõisavahe",
+    "code": "7820155-1",
+    "lat": 58.3695115,
+    "lon": 26.7753096
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481304",
+    "name": "Mõisavahe",
+    "code": "7820156-1",
+    "lat": 58.3693672,
+    "lon": 26.7753533
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481305",
+    "name": "Männimetsa",
+    "code": "7820157-1",
+    "lat": 58.3534028,
+    "lon": 26.7661997
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481306",
+    "name": "Männimetsa",
+    "code": "7820158-1",
+    "lat": 58.3531186,
+    "lon": 26.7665181
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481307",
+    "name": "Triigi",
+    "code": "7820159-1",
+    "lat": 58.3560153,
+    "lon": 26.7889916
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481308",
+    "name": "Triigi",
+    "code": "7820160-1",
+    "lat": 58.3549836,
+    "lon": 26.7888748
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481309",
+    "name": "Narvamäe",
+    "code": "7820161-1",
+    "lat": 58.3888888,
+    "lon": 26.7305139
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481310",
+    "name": "Narvamäe",
+    "code": "7820162-1",
+    "lat": 58.3890734,
+    "lon": 26.7302188
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481311",
+    "name": "Nooruse",
+    "code": "7820163-1",
+    "lat": 58.3664319,
+    "lon": 26.6952715
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481312",
+    "name": "Nurme",
+    "code": "7820164-1",
+    "lat": 58.3933065,
+    "lon": 26.7180432
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481313",
+    "name": "Nõlvaku",
+    "code": "7820165-1",
+    "lat": 58.372206,
+    "lon": 26.7801901
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481314",
+    "name": "Nõlvaku",
+    "code": "7820166-1",
+    "lat": 58.3727583,
+    "lon": 26.7805418
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481315",
+    "name": "Näituse",
+    "code": "7820167-1",
+    "lat": 58.3789342,
+    "lon": 26.7084644
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481316",
+    "name": "Näituse",
+    "code": "7820168-1",
+    "lat": 58.3788895,
+    "lon": 26.7078962
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481317",
+    "name": "Lõuna",
+    "code": "7820170-1",
+    "lat": 58.3748065,
+    "lon": 26.6973526
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481318",
+    "name": "Paju",
+    "code": "7820174-1",
+    "lat": 58.3823356,
+    "lon": 26.7468251
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481319",
+    "name": "Palmihoone",
+    "code": "7820175-1",
+    "lat": 58.3851847,
+    "lon": 26.7228707
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481320",
+    "name": "Palmihoone",
+    "code": "7820176-1",
+    "lat": 58.3836047,
+    "lon": 26.7233927
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481321",
+    "name": "Peetri kirik",
+    "code": "7820179-1",
+    "lat": 58.3899214,
+    "lon": 26.7278263
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481322",
+    "name": "Pepleri",
+    "code": "7820182-1",
+    "lat": 58.3739658,
+    "lon": 26.7194089
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481323",
+    "name": "Pepleri",
+    "code": "7820183-1",
+    "lat": 58.37553,
+    "lon": 26.7180352
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481324",
+    "name": "Visa hall",
+    "code": "7820184-1",
+    "lat": 58.3785467,
+    "lon": 26.6837054
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481325",
+    "name": "Piiri",
+    "code": "7820185-1",
+    "lat": 58.3885167,
+    "lon": 26.708278
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481326",
+    "name": "Pikk",
+    "code": "7820186-1",
+    "lat": 58.3803855,
+    "lon": 26.7378628
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481327",
+    "name": "Pikk",
+    "code": "7820187-1",
+    "lat": 58.3811379,
+    "lon": 26.7369457
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481328",
+    "name": "Polikliiniku",
+    "code": "7820188-1",
+    "lat": 58.3683335,
+    "lon": 26.7033867
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481329",
+    "name": "Puiestee",
+    "code": "7820189-1",
+    "lat": 58.3845182,
+    "lon": 26.7430286
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481330",
+    "name": "Purde",
+    "code": "7820190-1",
+    "lat": 58.3635148,
+    "lon": 26.7305106
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481331",
+    "name": "Põllu",
+    "code": "7820191-1",
+    "lat": 58.398408,
+    "lon": 26.7098437
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481332",
+    "name": "Põllu",
+    "code": "7820192-1",
+    "lat": 58.3987267,
+    "lon": 26.7104336
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481333",
+    "name": "Raadi",
+    "code": "7820193-1",
+    "lat": 58.39664,
+    "lon": 26.7310239
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481334",
+    "name": "Raadi",
+    "code": "7820194-1",
+    "lat": 58.3963332,
+    "lon": 26.732443
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481335",
+    "name": "Raatuse",
+    "code": "7820195-1",
+    "lat": 58.3823387,
+    "lon": 26.7322933
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481336",
+    "name": "Raeplats",
+    "code": "7820196-1",
+    "lat": 58.3811397,
+    "lon": 26.7248057
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481337",
+    "name": "Raeplats",
+    "code": "7820197-1",
+    "lat": 58.3797479,
+    "lon": 26.7257699
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481338",
+    "name": "Rahumäe",
+    "code": "7820198-1",
+    "lat": 58.3786334,
+    "lon": 26.770506
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481339",
+    "name": "Raua",
+    "code": "7820202-1",
+    "lat": 58.363961,
+    "lon": 26.736427
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481340",
+    "name": "Raudtee I",
+    "code": "7820203-1",
+    "lat": 58.3550163,
+    "lon": 26.7076884
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481341",
+    "name": "Raudtee III",
+    "code": "7820204-1",
+    "lat": 58.3546742,
+    "lon": 26.7070841
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481342",
+    "name": "Raudtee II",
+    "code": "7820205-1",
+    "lat": 58.3546445,
+    "lon": 26.7074719
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481343",
+    "name": "Raudtee IV",
+    "code": "7820206-1",
+    "lat": 58.355226,
+    "lon": 26.7075463
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481344",
+    "name": "Raudteejaam",
+    "code": "7820207-1",
+    "lat": 58.3737415,
+    "lon": 26.707197
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481345",
+    "name": "Raudteejaam",
+    "code": "7820208-1",
+    "lat": 58.3739745,
+    "lon": 26.7068214
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481346",
+    "name": "Raudteejaam",
+    "code": "7820208-2",
+    "lat": 58.3740126,
+    "lon": 26.7067425
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481347",
+    "name": "Nisu",
+    "code": "7820212-1",
+    "lat": 58.3727213,
+    "lon": 26.6857876
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481348",
+    "name": "Rebase",
+    "code": "7820214-1",
+    "lat": 58.3673588,
+    "lon": 26.7406918
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481349",
+    "name": "Rebase",
+    "code": "7820215-1",
+    "lat": 58.3692175,
+    "lon": 26.7417275
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481350",
+    "name": "Riia",
+    "code": "7820216-1",
+    "lat": 58.3698686,
+    "lon": 26.7161222
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481351",
+    "name": "Risti",
+    "code": "7820223-1",
+    "lat": 58.3918772,
+    "lon": 26.7220962
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481352",
+    "name": "Risti",
+    "code": "7820224-1",
+    "lat": 58.3920868,
+    "lon": 26.7216749
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481353",
+    "name": "Roopa",
+    "code": "7820225-1",
+    "lat": 58.348722,
+    "lon": 26.6976397
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481354",
+    "name": "Roopa",
+    "code": "7820226-1",
+    "lat": 58.3486841,
+    "lon": 26.6976318
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481355",
+    "name": "Prisma",
+    "code": "7820227-1",
+    "lat": 58.3760942,
+    "lon": 26.7787898
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481356",
+    "name": "Ropkamõisa",
+    "code": "7820228-1",
+    "lat": 58.3556542,
+    "lon": 26.7272105
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481357",
+    "name": "Kesa",
+    "code": "7820229-1",
+    "lat": 58.3485962,
+    "lon": 26.7041746
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481358",
+    "name": "Kesa",
+    "code": "7820229-2",
+    "lat": 58.3485594,
+    "lon": 26.7048929
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481359",
+    "name": "Ropkamõisa",
+    "code": "7820230-1",
+    "lat": 58.3558369,
+    "lon": 26.7289206
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481360",
+    "name": "Salemi",
+    "code": "7820231-1",
+    "lat": 58.3686484,
+    "lon": 26.7343286
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481361",
+    "name": "Sepa turg",
+    "code": "7820235-1",
+    "lat": 58.3497937,
+    "lon": 26.7411376
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481362",
+    "name": "Sepa turg",
+    "code": "7820236-1",
+    "lat": 58.3493904,
+    "lon": 26.7408597
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481363",
+    "name": "Silla I",
+    "code": "7820238-1",
+    "lat": 58.3691032,
+    "lon": 26.7401717
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481364",
+    "name": "Silla II",
+    "code": "7820239-1",
+    "lat": 58.3687858,
+    "lon": 26.7362797
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481365",
+    "name": "Vallikraavi",
+    "code": "7820240-1",
+    "lat": 58.3765878,
+    "lon": 26.7149197
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481366",
+    "name": "Vallikraavi",
+    "code": "7820241-1",
+    "lat": 58.3766212,
+    "lon": 26.7145735
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481367",
+    "name": "Soinaste II",
+    "code": "7820242-1",
+    "lat": 58.3638942,
+    "lon": 26.6974331
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481368",
+    "name": "Soinaste III",
+    "code": "7820244-1",
+    "lat": 58.3635663,
+    "lon": 26.698779
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481369",
+    "name": "Soola",
+    "code": "7820248-1",
+    "lat": 58.3774619,
+    "lon": 26.7301979
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481370",
+    "name": "Soola I",
+    "code": "7820249-1",
+    "lat": 58.3771684,
+    "lon": 26.7300578
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481371",
+    "name": "Soola I",
+    "code": "7820249-2",
+    "lat": 58.377313,
+    "lon": 26.7298244
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481372",
+    "name": "Suur kaar",
+    "code": "7820250-1",
+    "lat": 58.3577432,
+    "lon": 26.7139684
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481373",
+    "name": "Suur kaar",
+    "code": "7820251-1",
+    "lat": 58.3576736,
+    "lon": 26.7136499
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481374",
+    "name": "Vaba",
+    "code": "7820252-1",
+    "lat": 58.3655899,
+    "lon": 26.7344872
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481375",
+    "name": "Sõbra",
+    "code": "7820253-1",
+    "lat": 58.3644963,
+    "lon": 26.7350127
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481376",
+    "name": "Sõpruse puiestee",
+    "code": "7820257-1",
+    "lat": 58.3811681,
+    "lon": 26.7530318
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481377",
+    "name": "Zoomeedikum",
+    "code": "7820258-1",
+    "lat": 58.3931165,
+    "lon": 26.6873756
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481378",
+    "name": "Zoomeedikum",
+    "code": "7820258-2",
+    "lat": 58.3932507,
+    "lon": 26.687403
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481379",
+    "name": "Taara pst.",
+    "code": "7820259-1",
+    "lat": 58.3814078,
+    "lon": 26.7035445
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481380",
+    "name": "Taara pst.",
+    "code": "7820260-1",
+    "lat": 58.3816162,
+    "lon": 26.702713
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481381",
+    "name": "Tamme kool",
+    "code": "7820261-1",
+    "lat": 58.3635769,
+    "lon": 26.7070653
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481382",
+    "name": "Tamme kool",
+    "code": "7820262-1",
+    "lat": 58.3640271,
+    "lon": 26.7065821
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481383",
+    "name": "Tamme puiestee",
+    "code": "7820263-1",
+    "lat": 58.3541417,
+    "lon": 26.6960768
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481384",
+    "name": "Tamme puiestee",
+    "code": "7820264-1",
+    "lat": 58.3541503,
+    "lon": 26.6970706
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481385",
+    "name": "Tarmeko",
+    "code": "7820267-1",
+    "lat": 58.3652096,
+    "lon": 26.7404915
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481386",
+    "name": "Tartu Maja I",
+    "code": "7820269-1",
+    "lat": 58.3827308,
+    "lon": 26.6834147
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481387",
+    "name": "Tartu Maja II",
+    "code": "7820270-1",
+    "lat": 58.3823374,
+    "lon": 26.6836974
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481388",
+    "name": "Tartu Maja III",
+    "code": "7820272-1",
+    "lat": 58.38204,
+    "lon": 26.6856793
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481389",
+    "name": "Tartu Maja IV",
+    "code": "7820273-1",
+    "lat": 58.3818319,
+    "lon": 26.6853927
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481390",
+    "name": "Tartu Näitused",
+    "code": "7820274-1",
+    "lat": 58.3891392,
+    "lon": 26.6944295
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481391",
+    "name": "Tehase",
+    "code": "7820279-1",
+    "lat": 58.3614305,
+    "lon": 26.7339259
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481392",
+    "name": "Tehase",
+    "code": "7820280-1",
+    "lat": 58.3613194,
+    "lon": 26.7347647
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481393",
+    "name": "Televisiooni",
+    "code": "7820282-1",
+    "lat": 58.3611733,
+    "lon": 26.7017863
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481394",
+    "name": "Tervishoiu",
+    "code": "7820283-1",
+    "lat": 58.3731642,
+    "lon": 26.6997552
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481395",
+    "name": "Tervishoiu",
+    "code": "7820284-1",
+    "lat": 58.3724182,
+    "lon": 26.7000216
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481396",
+    "name": "Tref",
+    "code": "7820285-1",
+    "lat": 58.3612567,
+    "lon": 26.7404025
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481397",
+    "name": "Tref",
+    "code": "7820286-1",
+    "lat": 58.3608127,
+    "lon": 26.7403929
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481398",
+    "name": "Turu",
+    "code": "7820289-1",
+    "lat": 58.3780267,
+    "lon": 26.7337157
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481399",
+    "name": "Turu",
+    "code": "7820289-2",
+    "lat": 58.3779208,
+    "lon": 26.7339643
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481400",
+    "name": "Alevi",
+    "code": "7820291-1",
+    "lat": 58.3620185,
+    "lon": 26.730635
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481401",
+    "name": "Vabaduse puiestee",
+    "code": "7820293-1",
+    "lat": 58.3790936,
+    "lon": 26.7272721
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481402",
+    "name": "Vaksali",
+    "code": "7820295-1",
+    "lat": 58.3768482,
+    "lon": 26.7026672
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481403",
+    "name": "Vaksali",
+    "code": "7820296-1",
+    "lat": 58.3772705,
+    "lon": 26.7018397
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481404",
+    "name": "Vangla",
+    "code": "7820297-1",
+    "lat": 58.3452708,
+    "lon": 26.7412838
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481405",
+    "name": "Vangla",
+    "code": "7820298-1",
+    "lat": 58.345246,
+    "lon": 26.7409655
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481406",
+    "name": "Tulbi",
+    "code": "7820303-1",
+    "lat": 58.3712447,
+    "lon": 26.6937599
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481407",
+    "name": "Tulbi",
+    "code": "7820304-1",
+    "lat": 58.3713563,
+    "lon": 26.6944796
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481408",
+    "name": "Jalaka",
+    "code": "7820314-1",
+    "lat": 58.343154,
+    "lon": 26.723528
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481409",
+    "name": "Jalaka",
+    "code": "7820315-1",
+    "lat": 58.3428431,
+    "lon": 26.7238158
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481410",
+    "name": "Ringtee II",
+    "code": "7820318-1",
+    "lat": 58.3423858,
+    "lon": 26.7158962
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481411",
+    "name": "Ringtee",
+    "code": "7820320-1",
+    "lat": 58.3415116,
+    "lon": 26.7161081
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481412",
+    "name": "Turu ring",
+    "code": "7820321-1",
+    "lat": 58.343063,
+    "lon": 26.7369676
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481413",
+    "name": "Turu ring",
+    "code": "7820322-1",
+    "lat": 58.3428079,
+    "lon": 26.7381836
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481414",
+    "name": "Tähe",
+    "code": "7820323-1",
+    "lat": 58.3430672,
+    "lon": 26.7295319
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481415",
+    "name": "Tähe",
+    "code": "7820324-1",
+    "lat": 58.342759,
+    "lon": 26.7302008
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481416",
+    "name": "Võru ring",
+    "code": "7820325-1",
+    "lat": 58.3445811,
+    "lon": 26.7154041
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481417",
+    "name": "Eerika",
+    "code": "7820326-1",
+    "lat": 58.3660779,
+    "lon": 26.6741614
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481418",
+    "name": "Jaama",
+    "code": "7820328-1",
+    "lat": 58.3840735,
+    "lon": 26.7402712
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481419",
+    "name": "Paju",
+    "code": "7820329-1",
+    "lat": 58.3826116,
+    "lon": 26.7457778
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481420",
+    "name": "Viadukti",
+    "code": "7820330-1",
+    "lat": 58.3563166,
+    "lon": 26.7647708
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481421",
+    "name": "Viadukti",
+    "code": "7820331-1",
+    "lat": 58.3547098,
+    "lon": 26.7627042
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481422",
+    "name": "Lammi ring",
+    "code": "7820332-1",
+    "lat": 58.3642418,
+    "lon": 26.769189
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481423",
+    "name": "Lammi ring",
+    "code": "7820333-1",
+    "lat": 58.3617242,
+    "lon": 26.771412
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481424",
+    "name": "Roosi",
+    "code": "7820334-1",
+    "lat": 58.3897867,
+    "lon": 26.7393294
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481425",
+    "name": "Roosi",
+    "code": "7820335-1",
+    "lat": 58.3892422,
+    "lon": 26.7384028
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481426",
+    "name": "Hotell Sophia",
+    "code": "7820340-1",
+    "lat": 58.3567784,
+    "lon": 26.6787166
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481427",
+    "name": "Roheline park",
+    "code": "7820341-1",
+    "lat": 58.3965297,
+    "lon": 26.6853365
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481428",
+    "name": "Roheline park",
+    "code": "7820341-2",
+    "lat": 58.3967052,
+    "lon": 26.6851502
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481429",
+    "name": "Eha",
+    "code": "7820345-1",
+    "lat": 58.3702702,
+    "lon": 26.727561
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481430",
+    "name": "Herne",
+    "code": "7820347-1",
+    "lat": 58.3862746,
+    "lon": 26.7140249
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481431",
+    "name": "Kaubabaas",
+    "code": "7820348-1",
+    "lat": 58.3854552,
+    "lon": 26.6805502
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481432",
+    "name": "Killustiku",
+    "code": "7820349-1",
+    "lat": 58.3973251,
+    "lon": 26.7342705
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481433",
+    "name": "Kroonuaia",
+    "code": "7820350-1",
+    "lat": 58.3859291,
+    "lon": 26.7195258
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481434",
+    "name": "Kummeli",
+    "code": "7820351-1",
+    "lat": 58.4012616,
+    "lon": 26.7210632
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481435",
+    "name": "Laululava",
+    "code": "7820352-1",
+    "lat": 58.3890063,
+    "lon": 26.7049524
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481436",
+    "name": "Lille",
+    "code": "7820353-1",
+    "lat": 58.3736677,
+    "lon": 26.7249005
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481437",
+    "name": "Linda",
+    "code": "7820354-1",
+    "lat": 58.3671024,
+    "lon": 26.729717
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481438",
+    "name": "Linnupargi",
+    "code": "7820355-1",
+    "lat": 58.3663165,
+    "lon": 26.7625864
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481439",
+    "name": "Linnupargi",
+    "code": "7820356-1",
+    "lat": 58.3666717,
+    "lon": 26.761299
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481440",
+    "name": "Melissi",
+    "code": "7820357-1",
+    "lat": 58.4018411,
+    "lon": 26.7222109
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481441",
+    "name": "Melissi",
+    "code": "7820358-1",
+    "lat": 58.4019184,
+    "lon": 26.7213516
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481442",
+    "name": "Mõisapargi",
+    "code": "7820359-1",
+    "lat": 58.3998979,
+    "lon": 26.729291
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481443",
+    "name": "Piiri",
+    "code": "7820360-1",
+    "lat": 58.388259,
+    "lon": 26.7088574
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481444",
+    "name": "Puidu",
+    "code": "7820361-1",
+    "lat": 58.3911417,
+    "lon": 26.6800895
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481445",
+    "name": "Puidu",
+    "code": "7820362-1",
+    "lat": 58.3909365,
+    "lon": 26.6794611
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481446",
+    "name": "Sinepi",
+    "code": "7820363-1",
+    "lat": 58.4026563,
+    "lon": 26.7163669
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481447",
+    "name": "Sinepi",
+    "code": "7820364-1",
+    "lat": 58.4026746,
+    "lon": 26.7159603
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481448",
+    "name": "Teguri",
+    "code": "7820365-1",
+    "lat": 58.3618259,
+    "lon": 26.7212519
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481449",
+    "name": "Teguri",
+    "code": "7820366-1",
+    "lat": 58.3609293,
+    "lon": 26.7212414
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481450",
+    "name": "Välja",
+    "code": "7820368-1",
+    "lat": 58.4000384,
+    "lon": 26.7142733
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481451",
+    "name": "Välja",
+    "code": "7820369-1",
+    "lat": 58.4001663,
+    "lon": 26.714476
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481452",
+    "name": "Saekoja",
+    "code": "7820370-1",
+    "lat": 58.3635531,
+    "lon": 26.7346507
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481453",
+    "name": "Ahhaa",
+    "code": "7820371-1",
+    "lat": 58.3769713,
+    "lon": 26.7335596
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481454",
+    "name": "Ropka tee",
+    "code": "7820372-1",
+    "lat": 58.3559057,
+    "lon": 26.7408544
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481455",
+    "name": "Klaose",
+    "code": "7820374-1",
+    "lat": 58.406409,
+    "lon": 26.7038608
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481456",
+    "name": "Uus-Veeriku",
+    "code": "7820376-1",
+    "lat": 58.3549133,
+    "lon": 26.7924968
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481457",
+    "name": "Raatuse",
+    "code": "7820377-1",
+    "lat": 58.382438,
+    "lon": 26.7324849
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481458",
+    "name": "Kvartsi",
+    "code": "7820378-1",
+    "lat": 58.35183,
+    "lon": 26.68813
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481459",
+    "name": "Lammimõisa",
+    "code": "7820382-1",
+    "lat": 58.3663758,
+    "lon": 26.768107
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481460",
+    "name": "Lammimõisa",
+    "code": "7820383-1",
+    "lat": 58.3672347,
+    "lon": 26.7686437
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481461",
+    "name": "Päevakivi",
+    "code": "7820387-1",
+    "lat": 58.34859,
+    "lon": 26.68802
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481462",
+    "name": "Päevakivi",
+    "code": "7820388-1",
+    "lat": 58.3475563,
+    "lon": 26.6867223
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481463",
+    "name": "Klaose",
+    "code": "7820389-1",
+    "lat": 58.4064285,
+    "lon": 26.7029425
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481464",
+    "name": "Lehe",
+    "code": "7820390-1",
+    "lat": 58.3866749,
+    "lon": 26.7585521
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481465",
+    "name": "Lehe",
+    "code": "7820391-1",
+    "lat": 58.3867105,
+    "lon": 26.7584004
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481466",
+    "name": "Varsa",
+    "code": "7820392-1",
+    "lat": 58.349876,
+    "lon": 26.7680385
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481467",
+    "name": "Varsa",
+    "code": "7820393-1",
+    "lat": 58.3508093,
+    "lon": 26.7675861
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481468",
+    "name": "Tüve",
+    "code": "7820394-1",
+    "lat": 58.384886,
+    "lon": 26.7569505
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481469",
+    "name": "Tüve",
+    "code": "7820395-1",
+    "lat": 58.3849812,
+    "lon": 26.7568456
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481470",
+    "name": "Puiestee",
+    "code": "7820396-1",
+    "lat": 58.3840415,
+    "lon": 26.7440903
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481471",
+    "name": "Aida",
+    "code": "7820397-1",
+    "lat": 58.3731552,
+    "lon": 26.7373111
   }
 ]
