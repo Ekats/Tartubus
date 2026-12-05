@@ -2954,6 +2954,20 @@
     "lon": 26.6965884
   },
   {
+    "gtfsId": "Viro:FTG:Quay:481220",
+    "name": "Jannseni",
+    "code": "7820044-1",
+    "lat": 58.3811943,
+    "lon": 26.6949683
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481221",
+    "name": "Jannseni",
+    "code": "7820045-1",
+    "lat": 58.3819429,
+    "lon": 26.693982
+  },
+  {
     "gtfsId": "Viro:FTG:Quay:481222",
     "name": "Hurda",
     "code": "7820046-1",
@@ -3078,6 +3092,13 @@
     "code": "7820068-1",
     "lat": 58.376694,
     "lon": 26.7445772
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481240",
+    "name": "Visa hall",
+    "code": "7820070-1",
+    "lat": 58.3788886,
+    "lon": 26.6840274
   },
   {
     "gtfsId": "Viro:FTG:Quay:481241",
@@ -3367,6 +3388,13 @@
     "lon": 26.7039727
   },
   {
+    "gtfsId": "Viro:FTG:Quay:481282",
+    "name": "Külmhoone",
+    "code": "7820120-1",
+    "lat": 58.3675086,
+    "lon": 26.7196834
+  },
+  {
     "gtfsId": "Viro:FTG:Quay:481283",
     "name": "Lai",
     "code": "7820121-1",
@@ -3654,6 +3682,13 @@
     "lon": 26.7180352
   },
   {
+    "gtfsId": "Viro:FTG:Quay:481324",
+    "name": "Visa hall",
+    "code": "7820184-1",
+    "lat": 58.3785467,
+    "lon": 26.6837054
+  },
+  {
     "gtfsId": "Viro:FTG:Quay:481325",
     "name": "Piiri",
     "code": "7820185-1",
@@ -3801,6 +3836,13 @@
     "lon": 26.7068214
   },
   {
+    "gtfsId": "Viro:FTG:Quay:481346",
+    "name": "Raudteejaam",
+    "code": "7820208-2",
+    "lat": 58.3740126,
+    "lon": 26.7067425
+  },
+  {
     "gtfsId": "Viro:FTG:Quay:481347",
     "name": "Nisu",
     "code": "7820212-1",
@@ -3820,6 +3862,13 @@
     "code": "7820215-1",
     "lat": 58.3692175,
     "lon": 26.7417275
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481350",
+    "name": "Riia",
+    "code": "7820216-1",
+    "lat": 58.3698686,
+    "lon": 26.7161222
   },
   {
     "gtfsId": "Viro:FTG:Quay:481351",
@@ -4303,6 +4352,34 @@
     "code": "7820329-1",
     "lat": 58.3826116,
     "lon": 26.7457778
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481420",
+    "name": "Viadukti",
+    "code": "7820330-1",
+    "lat": 58.3563166,
+    "lon": 26.7647708
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481421",
+    "name": "Viadukti",
+    "code": "7820331-1",
+    "lat": 58.3547098,
+    "lon": 26.7627042
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481422",
+    "name": "Lammi ring",
+    "code": "7820332-1",
+    "lat": 58.3642418,
+    "lon": 26.769189
+  },
+  {
+    "gtfsId": "Viro:FTG:Quay:481423",
+    "name": "Lammi ring",
+    "code": "7820333-1",
+    "lat": 58.3617242,
+    "lon": 26.771412
   },
   {
     "gtfsId": "Viro:FTG:Quay:481424",
